@@ -1,0 +1,23 @@
+{
+  "preflight": "OK",
+  "mode": "offline",
+  "sample_count": 400,
+  "partial_run": false,
+  "arms": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "entry_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+  "flow_url": "http://127.0.0.1:30845/api/engine/flow",
+  "canvas_tables_prepared": 388,
+  "baseline_rows_matched": 0,
+  "gold_nonempty_where_count": 400,
+  "frozen_sources_checked": 71,
+  "network_requests": 0,
+  "model_calls": 0,
+  "result_files_written": 0,
+  "report_files_written": 0,
+  "output_root": "F:\\Agent_LAB\\RSI\\rsi-data-spring-boot\\engineering-runs\\return",
+  "next": "Review experiment/README.md; add --execute only when starting the experiment yourself."
+}

@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "frozenAlgorithmEntries": 29,
+  "priorAndSkillsUnchanged": true,
+  "prototypeFilesUnchanged": 251,
+  "visualFilesUnchanged": 87,
+  "historicalFilesUnchanged": 2914,
+  "existingFrontendFilesUnchanged": 89,
+  "existingFilesChanged": [
+    "RSI/rsi-data-platform/src/xpages/Login/index.tsx",
+    "RSI/rsi-data-platform/next.config.ts"
+  ],
+  "backendJarUnchanged": true,
+  "originalDatasetUnchanged": true,
+  "formalResultAndReportDirectoriesEmpty": true
+}

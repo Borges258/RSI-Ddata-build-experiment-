@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "packageRoot": "F:\\Agent_LAB\\delivery\\ten check\\RSI",
+  "sourceFilesMatchWorkspace": 274,
+  "localDependencyLinks": 2062,
+  "runtimesAndJarHashVerified": true,
+  "noAuthorEnv": true,
+  "frontendMode": "real Next dev source runtime",
+  "actualPageButtonClicked": true,
+  "disabledModelBlocksExperiment": true,
+  "officialStartupFlowResult": "5.0",
+  "browserVersion": "158.0.4370.45",
+  "pageUrl": "http://127.0.0.1:3000/",
+  "httpStatus": 200,
+  "modelCalls": 0
+}

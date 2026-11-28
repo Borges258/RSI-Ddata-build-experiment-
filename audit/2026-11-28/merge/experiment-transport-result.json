@@ -1,0 +1,47 @@
+{
+  "callsToProvider": 0,
+  "checks": [
+    {
+      "cohort": "formal",
+      "arm": "E1",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    },
+    {
+      "cohort": "formal",
+      "arm": "E2",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    },
+    {
+      "cohort": "formal",
+      "arm": "E3",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    },
+    {
+      "cohort": "return",
+      "arm": "E1",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    },
+    {
+      "cohort": "return",
+      "arm": "E2",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    },
+    {
+      "cohort": "return",
+      "arm": "E3",
+      "officialFlowRun": true,
+      "frozenPayloadEqual": true,
+      "responseCompatible": true
+    }
+  ]
+}

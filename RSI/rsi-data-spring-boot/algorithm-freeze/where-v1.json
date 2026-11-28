@@ -1,0 +1,182 @@
+{
+  "version": "where-formal-experiment-2026-11-28",
+  "baselineManifestSha256": "de9f6689b475ee3e849dc31fe749b8c41df6a88be797c9539bf04762fd791626",
+  "policy": "No knowledge, prompts, atomic skills, stage order, inference or experiment changes; transport integration only",
+  "files": [
+    {
+      "path": "../rsi-data-platform/src/xpages/Login/test/wikisql_where_knowledge.tsx",
+      "frozenSha256": "a3856011b1e56bb37fb1d54d7c927b9b7c02a1e6ccff235fc90de24c26371302",
+      "integratedSha256": "a3856011b1e56bb37fb1d54d7c927b9b7c02a1e6ccff235fc90de24c26371302",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereColumnMatch.java",
+      "frozenSha256": "ad211723c7be122186e6ec389028c42bc430fac40984bccdd7c7610c1302b4c9",
+      "integratedSha256": "ad211723c7be122186e6ec389028c42bc430fac40984bccdd7c7610c1302b4c9",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereCompletenessCheck.java",
+      "frozenSha256": "19de7a4031989549529aae341c8d5951e4054f72ef53bcd5676a316163f94d39",
+      "integratedSha256": "19de7a4031989549529aae341c8d5951e4054f72ef53bcd5676a316163f94d39",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionAssemble.java",
+      "frozenSha256": "a42b040494fd8a03a799efebf05df0d67f4a21c4de5785f84cc2d055a26349b2",
+      "integratedSha256": "a42b040494fd8a03a799efebf05df0d67f4a21c4de5785f84cc2d055a26349b2",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionExtract.java",
+      "frozenSha256": "dda253f3dfe026cc4254f95281ec38115b32240d6888421f78071a6e4bfd6b45",
+      "integratedSha256": "dda253f3dfe026cc4254f95281ec38115b32240d6888421f78071a6e4bfd6b45",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionValidate.java",
+      "frozenSha256": "c09f680d575c68c49e2e654cbcfcc4b18fe0393d72557fe3768afce4087e462a",
+      "integratedSha256": "c09f680d575c68c49e2e654cbcfcc4b18fe0393d72557fe3768afce4087e462a",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereLlmSkillClient.java",
+      "frozenSha256": "d82088139481427e6896108cc3eed0183ccc7740de3cdc0dabcb9feb06ce02d4",
+      "integratedSha256": "7c376530bf7bd80c30ef63f38f6a443b2ea3280b4e80c6d087eaf78003ab192c",
+      "permittedChange": "Only post(ObjectNode) transport method; frozen prefix verified separately"
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereMultiConditionExtract.java",
+      "frozenSha256": "7436ec4fc048ac76cf94de7da77cbf9f526b393433cd2e6e72b15514a277c439",
+      "integratedSha256": "7436ec4fc048ac76cf94de7da77cbf9f526b393433cd2e6e72b15514a277c439",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereOperatorRecognize.java",
+      "frozenSha256": "2db19a34386abc2b69ce67dff6b8c9326a4eb2807bbe03f12453fc48882c5b0f",
+      "integratedSha256": "2db19a34386abc2b69ce67dff6b8c9326a4eb2807bbe03f12453fc48882c5b0f",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereRequestMerge.java",
+      "frozenSha256": "42bf5dd350ece8b35916c6f987f2d17def377a9de207cd8f598fea27a0c1cf78",
+      "integratedSha256": "42bf5dd350ece8b35916c6f987f2d17def377a9de207cd8f598fea27a0c1cf78",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereSchemaValueMatch.java",
+      "frozenSha256": "5073cd096dd9d3a69988193b8be886d868a26521df92281bff719112df00b3ff",
+      "integratedSha256": "5073cd096dd9d3a69988193b8be886d868a26521df92281bff719112df00b3ff",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereSkillSupport.java",
+      "frozenSha256": "ad5903300d3bc77427a852cd6137f8432d290f40d76bf5ea9fe0758952a3a774",
+      "integratedSha256": "ad5903300d3bc77427a852cd6137f8432d290f40d76bf5ea9fe0758952a3a774",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueExtract.java",
+      "frozenSha256": "9358212660faf413748caf93eb3a4e03fd21601833f90bbca483cc168d1966a3",
+      "integratedSha256": "9358212660faf413748caf93eb3a4e03fd21601833f90bbca483cc168d1966a3",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueNormalize.java",
+      "frozenSha256": "45f6d607434b715a0ae6be97e538821dbfccd469072f59532627566278ae8694",
+      "integratedSha256": "45f6d607434b715a0ae6be97e538821dbfccd469072f59532627566278ae8694",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereWikiSqlOperatorAdapter.java",
+      "frozenSha256": "34315f2d5f1d0c71196f99cee89d7e319957543bd9c88b0a1d0f69495581087c",
+      "integratedSha256": "34315f2d5f1d0c71196f99cee89d7e319957543bd9c88b0a1d0f69495581087c",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-column-match.json",
+      "frozenSha256": "f81a10f5c8428976f217471593622127548eaa7f23b75ce253b70546440b5b17",
+      "integratedSha256": "f81a10f5c8428976f217471593622127548eaa7f23b75ce253b70546440b5b17",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-completeness-check.json",
+      "frozenSha256": "af6848f0cee627cc49d8dc964515b2267c3f19c8a8f36992a31dde6794fcdb85",
+      "integratedSha256": "af6848f0cee627cc49d8dc964515b2267c3f19c8a8f36992a31dde6794fcdb85",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-condition-assemble.json",
+      "frozenSha256": "387ba64fc5e3a25465768e61d127359abfdf6ae64df54222cad11b77624f9618",
+      "integratedSha256": "387ba64fc5e3a25465768e61d127359abfdf6ae64df54222cad11b77624f9618",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-condition-extract.json",
+      "frozenSha256": "0be424844efb2f470e0f04a55fc745229876bfdc770b4cbb36ab0ef2b598ea89",
+      "integratedSha256": "0be424844efb2f470e0f04a55fc745229876bfdc770b4cbb36ab0ef2b598ea89",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-condition-validate.json",
+      "frozenSha256": "1b144f75f44865b06c418f330e90480ea27d2ec96a95267f459d562dc3d897b0",
+      "integratedSha256": "1b144f75f44865b06c418f330e90480ea27d2ec96a95267f459d562dc3d897b0",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-multi-condition-extract.json",
+      "frozenSha256": "2e6172f8a318425b51cb9f4d970ecbfa37b08fa49cd8d02c9d17a8a3161bbd7f",
+      "integratedSha256": "2e6172f8a318425b51cb9f4d970ecbfa37b08fa49cd8d02c9d17a8a3161bbd7f",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-operator-recognize.json",
+      "frozenSha256": "af98a61baeb904cdbcef3fd4fcf8563c05488d83749248c3ecf20066ee4c3cc1",
+      "integratedSha256": "af98a61baeb904cdbcef3fd4fcf8563c05488d83749248c3ecf20066ee4c3cc1",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-schema-value-match.json",
+      "frozenSha256": "78f387637e7f6fe257ddd3d0a089a848ac167eaafbd6b100a42eaabc2560c71a",
+      "integratedSha256": "78f387637e7f6fe257ddd3d0a089a848ac167eaafbd6b100a42eaabc2560c71a",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-value-extract.json",
+      "frozenSha256": "cb5c6997d91047ba9e080f236f491e957dac2dceafcc53c01671b628e037656e",
+      "integratedSha256": "cb5c6997d91047ba9e080f236f491e957dac2dceafcc53c01671b628e037656e",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-where-value-normalize.json",
+      "frozenSha256": "082a8bf12d11d5e2ede1231ae56e34e8d579137e85c3c30dfa98cb6c622480e4",
+      "integratedSha256": "082a8bf12d11d5e2ede1231ae56e34e8d579137e85c3c30dfa98cb6c622480e4",
+      "permittedChange": null
+    },
+    {
+      "path": "core-flow/src/main/resources/flow/Where/flow-wikisql-where-generation.json",
+      "frozenSha256": "50a5a1e24cf601b588cb381ed9bb31ae212abd877670e532bcc177d1130c1091",
+      "integratedSha256": "50a5a1e24cf601b588cb381ed9bb31ae212abd877670e532bcc177d1130c1091",
+      "permittedChange": null
+    },
+    {
+      "path": "../../audit/2026-11-28/merge/frozen/RSI/rsi-data-spring-boot/where-prior/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorController.java",
+      "frozenSha256": "616fbeedd50ae454d1d5e207740eb189039204fd573718aec1a8556c952071d4",
+      "integratedSha256": "616fbeedd50ae454d1d5e207740eb189039204fd573718aec1a8556c952071d4",
+      "permittedChange": "Path relocation only: removed standalone deployment; immutable baseline snapshot retains identical bytes",
+      "archivedFrom": "where-prior/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorController.java"
+    },
+    {
+      "path": "core-integration/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorController.java",
+      "frozenSha256": "616fbeedd50ae454d1d5e207740eb189039204fd573718aec1a8556c952071d4",
+      "integratedSha256": "616fbeedd50ae454d1d5e207740eb189039204fd573718aec1a8556c952071d4",
+      "permittedChange": null
+    },
+    {
+      "path": "core-test/src/test/resources/where/knowledge-view.json",
+      "frozenSha256": "af7946499f7a29b884f0fdfe8a17d14f7e02d7d4a82274df39733edbff7092d4",
+      "integratedSha256": "af7946499f7a29b884f0fdfe8a17d14f7e02d7d4a82274df39733edbff7092d4",
+      "permittedChange": null
+    }
+  ]
+}

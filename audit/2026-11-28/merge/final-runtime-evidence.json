@@ -1,0 +1,15 @@
+{
+  "officialExecutableSha256": "9a7ad0e631b0a181d1aaf0a41eb6febf04a279e500ac5f48408a2cab3d8ba26d",
+  "genericFlowThroughPlatform": "5.0",
+  "E1FlowRegistered": true,
+  "E1ModelDisabled": true,
+  "graphOnlyStatus": "INPUT_REQUIRED",
+  "retiredBusinessRoutes": {
+    "parse": 404,
+    "prepare": 404,
+    "skill": 404
+  },
+  "obsoleteFilesAbsent": 39,
+  "standalone18086Listening": false,
+  "additionalProviderCalls": 0
+}

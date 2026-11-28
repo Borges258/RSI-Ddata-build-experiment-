@@ -1,0 +1,91 @@
+src/components/StandardModelEntity/types.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntity/wrapper.tsx(5,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntity/wrapper.tsx(32,42): error TS2339: Property 'pendant' does not exist on type 'StandardModelEntityWrapperProps'.
+src/components/StandardModelEntity/wrapper.tsx(34,11): error TS2339: Property 'pendant' does not exist on type 'StandardModelEntityWrapperProps'.
+src/components/StandardModelEntity/wrapper.tsx(36,11): error TS2339: Property 'element' does not exist on type 'StandardModelEntityWrapperProps'.
+src/components/StandardModelEntity/wrapper.tsx(38,11): error TS2339: Property 'onElementChange' does not exist on type 'StandardModelEntityWrapperProps'.
+src/components/StandardModelEntityContent/setter.tsx(5,50): error TS2304: Cannot find name 'FieldVisual'.
+src/components/StandardModelEntityContent/types.tsx(1,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntityContent/types.tsx(10,11): error TS2304: Cannot find name 'FieldVisual'.
+src/components/StandardModelEntityContent/types.tsx(11,23): error TS2304: Cannot find name 'FieldVisual'.
+src/components/StandardModelEntityContent/wrapper.tsx(29,40): error TS2304: Cannot find name 'FieldVisual'.
+src/components/StandardModelEntitySingleItem/actions/div/index.tsx(5,29): error TS2307: Cannot find module '@/standard/VisualModel/FieldVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/actions/div/index.tsx(6,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/actions/div/onEndDrawingLine.tsx(3,29): error TS2307: Cannot find module '@/standard/VisualModel/FieldVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/actions/div/onEndDrawingLine.tsx(4,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/actions/div/onStartDrawingLine.tsx(3,29): error TS2307: Cannot find module '@/standard/VisualModel/FieldVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/actions/div/onStartDrawingLine.tsx(4,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/types.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelEntitySingleItem/types.tsx(3,29): error TS2307: Cannot find module '@/standard/VisualModel/FieldVisual' or its corresponding type declarations.
+src/components/StandardModelEntityTitle/types.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/components/StandardModelLink/components/components/Arrow/index.tsx(8,36): error TS2503: Cannot find namespace 'JSX'.
+src/components/StandardModelLink/wrapper.tsx(32,27): error TS2339: Property 'link' does not exist on type 'StandardModelLinkWrapperProps'.
+src/components/StandardModelLink/wrapper.tsx(34,28): error TS2339: Property 'link' does not exist on type 'StandardModelLinkWrapperProps'.
+src/components/StandardModelLink/wrapper.tsx(36,26): error TS2339: Property 'link' does not exist on type 'StandardModelLinkWrapperProps'.
+src/components/StandardModelLink/wrapper.tsx(39,15): error TS2339: Property 'pendant' does not exist on type 'StandardModelLinkWrapperProps'.
+src/components/StandardModelLink/wrapper.tsx(40,22): error TS2304: Cannot find name 'PendantData'.
+src/components/StandardModelLink/wrapper.tsx(42,23): error TS2339: Property 'link' does not exist on type 'StandardModelLinkWrapperProps'.
+src/components/StandardModelLink/wrapper.tsx(44,13): error TS2339: Property 'pendant' does not exist on type 'StandardModelLinkWrapperProps'.
+src/utils/axios/index.ts(2,16): error TS7016: Could not find a declaration file for module 'qs'. 'F:/Agent_LAB/RSI/rsi-data-platform/node_modules/.pnpm/qs@6.17.1/node_modules/qs/lib/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/qs` if it exists or add a new declaration (.d.ts) file containing `declare module 'qs';`
+src/utils/axios/index.ts(41,5): error TS2345: Argument of type '(value: { data: StandardResponse; }) => StandardResponse<any> | Promise<AxiosResponse<any, any, {}, any>>' is not assignable to parameter of type 'AxiosInterceptorFulfilled<AxiosResponse<any, any, {}, any>>'.
+  Type 'StandardResponse<any> | Promise<AxiosResponse<any, any, {}, any>>' is not assignable to type 'AxiosResponse<any, any, {}, any> | Promise<AxiosResponse<any, any, {}, any>>'.
+    Type 'StandardResponse<any>' is not assignable to type 'AxiosResponse<any, any, {}, any> | Promise<AxiosResponse<any, any, {}, any>>'.
+      Type 'StandardResponse<any>' is missing the following properties from type 'AxiosResponse<any, any, {}, any>': statusText, headers, config
+src/utils/design/Point.ts(11,22): error TS1205: Re-exporting a type when 'isolatedModules' is enabled requires using 'export type'.
+src/utils/design/Size.ts(11,21): error TS1205: Re-exporting a type when 'isolatedModules' is enabled requires using 'export type'.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(1,64): error TS2307: Cannot find module '@/standard/AppStandard/InitApp' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(2,31): error TS2307: Cannot find module '@/standard/CodeStandard/ModelStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(3,50): error TS2307: Cannot find module '@/standard/VisualModel/FamilyVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(4,50): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(5,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(6,35): error TS2307: Cannot find module '@/standard/VisualStandard/ComponentStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(10,30): error TS2307: Cannot find module 'lodash' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelCreate.tsx(36,29): error TS7006: Parameter 'field' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(4,8): error TS2307: Cannot find module '@/standard/VisualModel/FamilyVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(5,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(6,32): error TS2307: Cannot find module '@/standard/VisualModel/RelationVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(7,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(8,24): error TS2307: Cannot find module 'lodash' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleModelDelete.tsx(24,41): error TS7006: Parameter 'relation' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(1,50): error TS2307: Cannot find module '@/pages/Model/models/action' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(5,8): error TS2307: Cannot find module '@/standard/CodeStandard/RelationStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(6,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(7,56): error TS2307: Cannot find module '@/standard/VisualModel/RelationVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(8,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(9,52): error TS2307: Cannot find module '@/standard/VisualStandard/LinkStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(34,45): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/handleRelationCreate.tsx(35,46): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/handleRelationDelete.tsx(1,42): error TS2307: Cannot find module '@/standard/VisualModel/FamilyVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationDelete.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/ModelVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationDelete.tsx(3,32): error TS2307: Cannot find module '@/standard/VisualModel/RelationVisual' or its corresponding type declarations.
+src/xpages/Login/handler/handler/handleRelationDelete.tsx(4,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/config.tsx(6,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/config.tsx(13,24): error TS2307: Cannot find module '../../setter' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/config.tsx(14,22): error TS2307: Cannot find module '@/types/com.horsecoder.identity/sys/User' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(1,43): error TS2307: Cannot find module '@/pages/Model/logic' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(2,32): error TS2307: Cannot find module '@/standard/AppStandard/AppStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(3,31): error TS2307: Cannot find module '@/standard/request/model' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(5,21): error TS7016: Could not find a declaration file for module 'js-cookie'. 'F:/Agent_LAB/RSI/rsi-data-platform/node_modules/.pnpm/js-cookie@3.0.8/node_modules/js-cookie/dist/js.cookie.mjs' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/js-cookie` if it exists or add a new declaration (.d.ts) file containing `declare module 'js-cookie';`
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(8,22): error TS2307: Cannot find module '@/types/com.horsecoder.identity/sys/User' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(9,54): error TS2307: Cannot find module '@/pages/Model/models/action' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx(17,32): error TS7006: Parameter 'lockedByUser' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/toolbar/handlePlus.tsx(1,50): error TS2307: Cannot find module '@/pages/Model/models/action' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handlePlus.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleReuseModel.tsx(1,50): error TS2307: Cannot find module '@/pages/Model/models/action' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleReuseModel.tsx(2,29): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleReuseModel.tsx(5,44): error TS2307: Cannot find module '@/standard/CodeStandard/ModelStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx(1,32): error TS2307: Cannot find module '@/standard/AppStandard/AppStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx(2,33): error TS2307: Cannot find module '@/standard/request/model' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx(4,21): error TS7016: Could not find a declaration file for module 'js-cookie'. 'F:/Agent_LAB/RSI/rsi-data-platform/node_modules/.pnpm/js-cookie@3.0.8/node_modules/js-cookie/dist/js.cookie.mjs' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/js-cookie` if it exists or add a new declaration (.d.ts) file containing `declare module 'js-cookie';`
+src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx(6,54): error TS2307: Cannot find module '@/pages/Model/models/action' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx(9,32): error TS7006: Parameter 'lockedByUser' implicitly has an 'any' type.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(1,59): error TS2307: Cannot find module '@/standard/AppStandard/AppBridge' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(2,27): error TS2307: Cannot find module '@/standard/AppStandard/AppStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(3,33): error TS2307: Cannot find module '@/standard/AppStandard/AppVisualStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(4,30): error TS2307: Cannot find module '@/standard/CodeStandard/AppFamilyStandard' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(5,58): error TS2307: Cannot find module '@/standard/VisualModel/VisualModel' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(8,20): error TS2307: Cannot find module '@/types/com.horsecoder.identity/sys/User' or its corresponding type declarations.
+src/xpages/Login/handler/handler/toolbar/handleUpload.tsx(37,23): error TS7006: Parameter 'family' implicitly has an 'any' type.

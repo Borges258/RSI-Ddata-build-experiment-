@@ -1,0 +1,15 @@
+{
+  "frozenEntries": 29,
+  "clientAlgorithmPrefixUnchanged": true,
+  "onlyTransportReplaced": true,
+  "experimentFilesUnchanged": 2914,
+  "archivedExperimentRoot": "dataset/WikiSQL_Where_bak",
+  "prototypeFilesUnchanged": 251,
+  "visualFilesUnchanged": 87,
+  "frontendSourceFilesMatchPrototype": 87,
+  "pageOnlyKnowledgeReplacement": true,
+  "flows": 25,
+  "events": 25,
+  "duplicateRegistrations": 0,
+  "danglingReferences": 0
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+**/.standalone/
+**/node_modules/
+**/.next/
+**/target/
+**/__pycache__/
+**/.runtime/
+*.pyc
+*.tsbuildinfo

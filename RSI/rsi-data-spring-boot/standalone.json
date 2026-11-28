@@ -1,0 +1,24 @@
+{
+  "component": "backend",
+  "platform": "Windows 10/11 x64",
+  "bundles": [
+    {
+      "id": "backend-jar",
+      "file": "bundled/core-starter.jar",
+      "sha256": "e972457b9024a9f9cb544febbaa0633efdd24fd856ef0280ed30bd354f408bf3",
+      "probe": "bundled/core-starter.jar"
+    },
+    {
+      "id": "java",
+      "file": "bundled/java8-win-x64.zip",
+      "sha256": "9b788348f81f1e2c956e202f33f4a44d4de26fcfe92f30112c619b1f662bcda9",
+      "probe": ".standalone/java/bin/java.exe"
+    },
+    {
+      "id": "database",
+      "file": "bundled/mariadb-win-x64.zip",
+      "sha256": "8021184cb0c76e4d948309f17651dbc8e8f03fe8d064a767d23bf6a70d41637b",
+      "probe": ".standalone/database/bin/mysqld.exe"
+    }
+  ]
+}

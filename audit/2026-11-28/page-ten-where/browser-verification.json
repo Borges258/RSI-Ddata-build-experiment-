@@ -1,0 +1,126 @@
+{
+  "result": "PASS",
+  "browserVersion": "158.0.4370.45",
+  "pageUrl": "http://127.0.0.1:3000",
+  "actualPageButtonClicked": true,
+  "modelDisabledGateBlocksAllTasks": true,
+  "realBackendTest": {
+    "readinessGetOverriddenForTestOnly": true,
+    "providerActuallyDisabled": true,
+    "endpoint": "http://127.0.0.1:3000/dataTesting-core/api/engine/flow",
+    "officialFlowRequests": 10,
+    "outcomes": "10 FLOW_ERROR / LLM_DISABLED; 0 successful inference",
+    "samples": [
+      {
+        "exampleId": "test:1:1-11827596-2",
+        "requestSha256": "f18cf19c4d7b0c6fae62cc2e0a84b13694b696060b3c89c00de54184de5bc811",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:14:1-14977252-2",
+        "requestSha256": "bdf44635fd7160f2071d057c7b16c661b8cdb352a9f691ae198196f25b36c05c",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:204:2-1859-1",
+        "requestSha256": "3a07dea5c21c3825120335057b22b89a7fa8cf53bd874f072c1b5cf751340bd6",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:117:2-169523-2",
+        "requestSha256": "dc444d6d129d11238069d73eaf673f82c63ddfc58300d0eab9bfbeba5d41fd54",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:12:1-14242137-4",
+        "requestSha256": "840b9949974b0b91aafac960f848f0b42e941aae871c29ecc0ecdeec4aac76ce",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:188:2-10516034-1",
+        "requestSha256": "434755877845c6fcebc75cfee7943bd1880251242daf03f1e61e44960e29549f",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:196:2-17010918-3",
+        "requestSha256": "6e16a5b03d920f00367c3ee3924d6f18cdded170857d940e7ee013c888a2a9c3",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:80:2-14139408-1",
+        "requestSha256": "a6a93451340e1cfad882b5c24a292eb0ba06dc816cc6760e935cee9c4f27cf04",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:292:2-15611271-20",
+        "requestSha256": "83685955db28eef9734b0bdf4e7c703571ee1e6127ad425378250f5963224cc1",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      },
+      {
+        "exampleId": "test:212:2-12962193-3",
+        "requestSha256": "315a1d45ff590ab0a857a168fb8d7b280b0e0a813d6cb25ba1002caa5685244b",
+        "httpStatus": 200,
+        "resourceType": "xhr",
+        "status": "FLOW_ERROR",
+        "stage": "WHERE_CONDITION_EXTRACT",
+        "frontendKnowledgeReceivedByBackend": true,
+        "modelCalls": 0
+      }
+    ]
+  },
+  "successUiTest": {
+    "responseSource": "synthetic route fixtures",
+    "requests": 10,
+    "duplicateClickIgnored": true,
+    "resultsShown": true,
+    "jsonDownloadVerified": true
+  },
+  "pageErrors": [],
+  "realModelCalls": 0,
+  "formalExperimentsStarted": 0
+}

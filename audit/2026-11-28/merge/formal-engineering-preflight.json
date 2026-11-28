@@ -1,0 +1,16 @@
+{
+  "preflight": "OK",
+  "run_id": "engineering_preflight",
+  "count": 410,
+  "arms": [
+    "E0",
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "gold_nonempty_where_count": 405,
+  "canvas_tables_prepared": 358,
+  "calls_made": 0,
+  "next": "python scripts/run-where-experiment.py formal --run-id NEW_ID --execute",
+  "entry": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN"
+}

@@ -1,0 +1,17 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0">
+  <offline>true</offline>
+  <localRepository>F:/Agent_LAB/.m2/repository</localRepository>
+  <!-- Match existing cache provenance. This settings file is offline only. -->
+  <mirrors><mirror><id>maven-default-http-blocker</id><mirrorOf>unused-offline-repository</mirrorOf><url>http://0.0.0.0/</url></mirror></mirrors>
+  <profiles><profile><id>cached-repositories</id>
+    <repositories>
+      <repository><id>releases</id><url>http://central.horsecoder.com:8081/repository/maven-releases/</url></repository>
+      <repository><id>alimaven</id><url>https://maven.aliyun.com/repository/public</url></repository>
+    </repositories>
+    <pluginRepositories>
+      <pluginRepository><id>releases</id><url>http://central.horsecoder.com:8081/repository/maven-releases/</url></pluginRepository>
+      <pluginRepository><id>alimaven</id><url>https://maven.aliyun.com/repository/public</url></pluginRepository>
+    </pluginRepositories>
+  </profile></profiles>
+  <activeProfiles><activeProfile>cached-repositories</activeProfile></activeProfiles>
+</settings>

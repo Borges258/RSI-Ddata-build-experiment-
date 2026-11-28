@@ -1,0 +1,228 @@
+Compiled from "FlowExecutable.java"
+public class cc.eamon.open.flow.core.stereotype.execute.FlowExecutable implements cc.eamon.open.flow.core.stereotype.execute.Executable {
+  private static org.slf4j.Logger logger;
+
+  private cc.eamon.open.flow.config.flow.FlowNodeConfig flowNodeConfig;
+
+  private cc.eamon.open.flow.core.stereotype.execute.holder.FlowHolder flowHolder;
+
+  public java.util.List<cc.eamon.open.flow.model.enums.TypeEnums> getParamsTypes();
+    Code:
+       0: aload_0
+       1: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+       4: ifnonnull     27
+       7: aload_0
+       8: getstatic     #2                  // Field cc/eamon/open/flow/core/context/InitializerEnums.DEFAULT:Lcc/eamon/open/flow/core/context/InitializerEnums;
+      11: invokevirtual #3                  // Method cc/eamon/open/flow/core/context/InitializerEnums.getInitializer:()Lcc/eamon/open/flow/core/context/Initializer;
+      14: aload_0
+      15: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+      18: invokevirtual #5                  // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getReference:()Ljava/lang/String;
+      21: invokevirtual #6                  // Method cc/eamon/open/flow/core/context/Initializer.getFlowHolder:(Ljava/lang/String;)Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      24: putfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      27: aload_0
+      28: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      31: ifnonnull     49
+      34: new           #7                  // class cc/eamon/open/flow/core/error/FlowNotFoundException
+      37: dup
+      38: aload_0
+      39: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+      42: invokevirtual #5                  // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getReference:()Ljava/lang/String;
+      45: invokespecial #8                  // Method cc/eamon/open/flow/core/error/FlowNotFoundException."<init>":(Ljava/lang/String;)V
+      48: athrow
+      49: aload_0
+      50: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      53: invokevirtual #9                  // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder.getParamsTypes:()Ljava/util/List;
+      56: areturn
+
+  public cc.eamon.open.flow.core.stereotype.execute.FlowExecutable(cc.eamon.open.flow.config.flow.FlowNodeConfig);
+    Code:
+       0: aload_0
+       1: invokespecial #10                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+       9: aload_0
+      10: getstatic     #2                  // Field cc/eamon/open/flow/core/context/InitializerEnums.DEFAULT:Lcc/eamon/open/flow/core/context/InitializerEnums;
+      13: invokevirtual #3                  // Method cc/eamon/open/flow/core/context/InitializerEnums.getInitializer:()Lcc/eamon/open/flow/core/context/Initializer;
+      16: aload_1
+      17: invokevirtual #5                  // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getReference:()Ljava/lang/String;
+      20: invokevirtual #6                  // Method cc/eamon/open/flow/core/context/Initializer.getFlowHolder:(Ljava/lang/String;)Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      23: putfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      26: return
+
+  public void execute() throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+       4: invokevirtual #5                  // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getReference:()Ljava/lang/String;
+       7: astore_1
+       8: aload_0
+       9: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      12: ifnonnull     45
+      15: aload_0
+      16: getstatic     #2                  // Field cc/eamon/open/flow/core/context/InitializerEnums.DEFAULT:Lcc/eamon/open/flow/core/context/InitializerEnums;
+      19: invokevirtual #3                  // Method cc/eamon/open/flow/core/context/InitializerEnums.getInitializer:()Lcc/eamon/open/flow/core/context/Initializer;
+      22: aload_1
+      23: invokevirtual #6                  // Method cc/eamon/open/flow/core/context/Initializer.getFlowHolder:(Ljava/lang/String;)Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      26: putfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      29: aload_0
+      30: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      33: ifnonnull     45
+      36: new           #7                  // class cc/eamon/open/flow/core/error/FlowNotFoundException
+      39: dup
+      40: aload_1
+      41: invokespecial #8                  // Method cc/eamon/open/flow/core/error/FlowNotFoundException."<init>":(Ljava/lang/String;)V
+      44: athrow
+      45: invokestatic  #11                 // Method cc/eamon/open/flow/core/FlowEngine.instance:()Lcc/eamon/open/flow/core/FlowEngine;
+      48: aload_1
+      49: invokevirtual #12                 // Method cc/eamon/open/flow/core/FlowEngine.setFlowScope:(Ljava/lang/String;)V
+      52: iconst_0
+      53: istore_2
+      54: iload_2
+      55: aload_0
+      56: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+      59: invokevirtual #13                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getParams:()Ljava/util/List;
+      62: invokeinterface #14,  1           // InterfaceMethod java/util/List.size:()I
+      67: if_icmpge     223
+      70: aload_0
+      71: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+      74: invokevirtual #13                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getParams:()Ljava/util/List;
+      77: iload_2
+      78: invokeinterface #15,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      83: checkcast     #16                 // class cc/eamon/open/flow/config/flow/node/FlowParamConfig
+      86: astore_3
+      87: aload_0
+      88: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+      91: invokevirtual #17                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder.getParams:()Ljava/util/List;
+      94: iload_2
+      95: invokeinterface #15,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     100: checkcast     #18                 // class cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder
+     103: astore        4
+     105: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     108: aload_3
+     109: invokevirtual #20                 // Method cc/eamon/open/flow/config/flow/node/FlowParamConfig.getScope:()Ljava/lang/String;
+     112: aload_3
+     113: invokevirtual #21                 // Method cc/eamon/open/flow/config/flow/node/FlowParamConfig.getName:()Ljava/lang/String;
+     116: invokevirtual #22                 // Method cc/eamon/open/flow/core/context/FlowContext.retrieveVariable:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     119: astore        5
+     121: aload_3
+     122: invokevirtual #21                 // Method cc/eamon/open/flow/config/flow/node/FlowParamConfig.getName:()Ljava/lang/String;
+     125: aload_3
+     126: invokevirtual #23                 // Method cc/eamon/open/flow/config/flow/node/FlowParamConfig.getType:()Ljava/lang/String;
+     129: aload         5
+     131: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     134: aload_1
+     135: invokevirtual #24                 // Method cc/eamon/open/flow/core/context/FlowContext.retrieveVariables:(Ljava/lang/String;)Ljava/util/Map;
+     138: invokestatic  #25                 // Method cc/eamon/open/flow/model/ModelEngine.build:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;)Ljava/lang/Object;
+     141: astore        6
+     143: aload         6
+     145: ifnonnull     199
+     148: aload         4
+     150: invokevirtual #26                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getNotNull:()Ljava/lang/Boolean;
+     153: invokevirtual #27                 // Method java/lang/Boolean.booleanValue:()Z
+     156: ifeq          184
+     159: new           #28                 // class cc/eamon/open/flow/core/error/FlowNestParamNotExistException
+     162: dup
+     163: aload_0
+     164: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+     167: invokevirtual #29                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getId:()Ljava/lang/String;
+     170: aload         4
+     172: invokevirtual #30                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getScope:()Ljava/lang/String;
+     175: aload         4
+     177: invokevirtual #31                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getName:()Ljava/lang/String;
+     180: invokespecial #32                 // Method cc/eamon/open/flow/core/error/FlowNestParamNotExistException."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     183: athrow
+     184: aload         4
+     186: invokevirtual #33                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getDefaultValue:()Ljava/lang/Object;
+     189: ifnull        217
+     192: aload         4
+     194: invokevirtual #33                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getDefaultValue:()Ljava/lang/Object;
+     197: astore        6
+     199: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     202: aload         4
+     204: invokevirtual #30                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getScope:()Ljava/lang/String;
+     207: aload         4
+     209: invokevirtual #31                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowParamHolder.getName:()Ljava/lang/String;
+     212: aload         6
+     214: invokevirtual #34                 // Method cc/eamon/open/flow/core/context/FlowContext.registerVariable:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+     217: iinc          2, 1
+     220: goto          54
+     223: aload_0
+     224: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+     227: invokevirtual #35                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder.execute:()V
+     230: iconst_0
+     231: istore_2
+     232: iload_2
+     233: aload_0
+     234: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+     237: invokevirtual #36                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getResults:()Ljava/util/List;
+     240: invokeinterface #14,  1           // InterfaceMethod java/util/List.size:()I
+     245: if_icmpge     388
+     248: aload_0
+     249: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+     252: invokevirtual #36                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getResults:()Ljava/util/List;
+     255: iload_2
+     256: invokeinterface #15,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     261: checkcast     #37                 // class cc/eamon/open/flow/config/flow/node/FlowResultConfig
+     264: astore_3
+     265: aload_0
+     266: getfield      #1                  // Field flowHolder:Lcc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder;
+     269: invokevirtual #38                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowHolder.getResults:()Ljava/util/List;
+     272: iload_2
+     273: invokeinterface #15,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     278: checkcast     #39                 // class cc/eamon/open/flow/core/stereotype/execute/holder/FlowResultHolder
+     281: astore        4
+     283: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     286: aload         4
+     288: invokevirtual #40                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowResultHolder.getScope:()Ljava/lang/String;
+     291: aload         4
+     293: invokevirtual #41                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowResultHolder.getName:()Ljava/lang/String;
+     296: invokevirtual #22                 // Method cc/eamon/open/flow/core/context/FlowContext.retrieveVariable:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     299: astore        5
+     301: aload_3
+     302: invokevirtual #42                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getName:()Ljava/lang/String;
+     305: aload_3
+     306: invokevirtual #43                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getType:()Ljava/lang/String;
+     309: aload         5
+     311: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     314: aload_3
+     315: invokevirtual #44                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getScope:()Ljava/lang/String;
+     318: invokevirtual #24                 // Method cc/eamon/open/flow/core/context/FlowContext.retrieveVariables:(Ljava/lang/String;)Ljava/util/Map;
+     321: invokestatic  #25                 // Method cc/eamon/open/flow/model/ModelEngine.build:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;)Ljava/lang/Object;
+     324: astore        6
+     326: aconst_null
+     327: aload         6
+     329: if_acmpne     366
+     332: aload         4
+     334: invokevirtual #45                 // Method cc/eamon/open/flow/core/stereotype/execute/holder/FlowResultHolder.getNotNull:()Ljava/lang/Boolean;
+     337: invokevirtual #27                 // Method java/lang/Boolean.booleanValue:()Z
+     340: ifeq          382
+     343: new           #28                 // class cc/eamon/open/flow/core/error/FlowNestParamNotExistException
+     346: dup
+     347: aload_0
+     348: getfield      #4                  // Field flowNodeConfig:Lcc/eamon/open/flow/config/flow/FlowNodeConfig;
+     351: invokevirtual #29                 // Method cc/eamon/open/flow/config/flow/FlowNodeConfig.getId:()Ljava/lang/String;
+     354: aload_3
+     355: invokevirtual #44                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getScope:()Ljava/lang/String;
+     358: aload_3
+     359: invokevirtual #42                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getName:()Ljava/lang/String;
+     362: invokespecial #32                 // Method cc/eamon/open/flow/core/error/FlowNestParamNotExistException."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     365: athrow
+     366: invokestatic  #19                 // Method cc/eamon/open/flow/core/context/FlowContextHolder.get:()Lcc/eamon/open/flow/core/context/FlowContext;
+     369: aload_3
+     370: invokevirtual #44                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getScope:()Ljava/lang/String;
+     373: aload_3
+     374: invokevirtual #42                 // Method cc/eamon/open/flow/config/flow/node/FlowResultConfig.getName:()Ljava/lang/String;
+     377: aload         6
+     379: invokevirtual #34                 // Method cc/eamon/open/flow/core/context/FlowContext.registerVariable:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+     382: iinc          2, 1
+     385: goto          232
+     388: return
+
+  static {};
+    Code:
+       0: ldc           #46                 // class cc/eamon/open/flow/core/stereotype/execute/FlowExecutable
+       2: invokestatic  #47                 // Method org/slf4j/LoggerFactory.getLogger:(Ljava/lang/Class;)Lorg/slf4j/Logger;
+       5: putstatic     #48                 // Field logger:Lorg/slf4j/Logger;
+       8: return
+}

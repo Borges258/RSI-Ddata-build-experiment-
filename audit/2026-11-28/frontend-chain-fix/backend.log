@@ -1,0 +1,158 @@
+Starting official AppStarter on port 30845, profile dev; LLM enabled: False
+2026-11-28 17:42:11.255  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$be908dae] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::        (v2.1.9.RELEASE)
+
+2026-11-28 17:42:11.628  INFO 31144 --- [           main] c.h.common.whuTalent.core.AppStarter     : The following profiles are active: dev
+2026-11-28 17:42:12.016  WARN 31144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core.datainterface]' package. Please check your configuration.
+2026-11-28 17:42:12.103  WARN 31144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core]' package. Please check your configuration.
+2026-11-28 17:42:12.291  INFO 31144 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=195f4518-4c22-3574-8948-b0120fbc9125
+2026-11-28 17:42:12.304  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'cc.eamon.open.flow.spring.config.FlowAutoConfiguration' of type [cc.eamon.open.flow.spring.config.FlowAutoConfiguration$$EnhancerBySpringCGLIB$$7093c29c] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 17:42:12.306  INFO 31144 --- [           main] cc.eamon.open.flow.core.utils.LogoUtil   : 
+================================================================================================
+		 _____ _     _____        __
+		|  ___| |   / _ \ \      / /
+		| |_  | |  | | | \ \ /\ / / 
+		|  _| | |__| |_| |\ V  V /  
+		|_|   |_____\___/  \_/\_/   
+
+		(^ v ^) Code hard, play harder.
+================================================================================================
+
+2026-11-28 17:42:12.352  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.horsecoder.common.whuTalent.core.flow.domain.FlowEngineFacade' of type [org.springframework.cloud.openfeign.FeignClientFactoryBean] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 17:42:12.371  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'authAdvice' of type [com.horsecoder.common.whuTalent.core.config.AuthAdvice] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 17:42:12.396  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$a2768ab1] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 17:42:12.437  INFO 31144 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$be908dae] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 17:42:17.691  INFO 31144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 30845 (http)
+2026-11-28 17:42:17.709  INFO 31144 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28 17:42:17.709  INFO 31144 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.26]
+2026-11-28 17:42:17.772  INFO 31144 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28 17:42:17.772  INFO 31144 --- [           main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 6126 ms
+2026-11-28 17:42:17.879  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueNormalize] has been found
+2026-11-28 17:42:17.881  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAbs] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAdd] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [wherePriorParseFlow] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeConcat] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeDivide] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeIsBlank] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeLength] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMax] has been found
+2026-11-28 17:42:17.882  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMultiply] has been found
+2026-11-28 17:42:17.887  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeRun] has been found
+2026-11-28 17:42:17.887  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeSubtract] has been found
+2026-11-28 17:42:17.888  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereColumnMatch] has been found
+2026-11-28 17:42:17.888  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeTrim] has been found
+2026-11-28 17:42:17.888  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereCompletenessCheck] has been found
+2026-11-28 17:42:17.890  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionAssemble] has been found
+2026-11-28 17:42:17.890  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeUppercase] has been found
+2026-11-28 17:42:17.890  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionExtract] has been found
+2026-11-28 17:42:17.891  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionValidate] has been found
+2026-11-28 17:42:17.891  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereMultiConditionExtract] has been found
+2026-11-28 17:42:17.891  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereOperatorRecognize] has been found
+2026-11-28 17:42:17.892  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereRequestMerge] has been found
+2026-11-28 17:42:17.893  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereSchemaValueMatch] has been found
+2026-11-28 17:42:17.893  INFO 31144 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueExtract] has been found
+2026-11-28 17:42:18.226  INFO 31144 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-11-28 17:42:18.244  WARN 31144 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 17:42:18.244  INFO 31144 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 17:42:18.248  WARN 31144 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 17:42:18.248  INFO 31144 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 17:42:18.381  INFO 31144 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-11-28 17:42:18.550  INFO 31144 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-11-28 17:42:18.780  INFO 31144 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-11-28 17:42:19.566  INFO 31144 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2026-11-28 17:42:19.585  INFO 31144 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-11-28 17:42:19.609  INFO 31144 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-11-28 17:42:19.714  INFO 31144 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: flowEntranceUsingPOST_1
+2026-11-28 17:42:19.771  INFO 31144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 30845 (http) with context path ''
+2026-11-28 17:42:20.033  INFO 31144 --- [           main] c.h.common.whuTalent.core.AppStarter     : Started AppStarter in 9.583 seconds (JVM running for 9.876)
+2026-11-28 17:42:20.033  INFO 31144 --- [           main] c.e.o.f.c.c.pipeline.ConfigLoadPipeline  : 执行ConfigLoadPipeline组装过程
+2026-11-28 17:42:20.119  INFO 31144 --- [           main] c.e.o.f.c.s.support.load.JarLoader       : syntax error, expect {, actual error, pos 0, fastjson-version 1.2.60
+2026-11-28 17:42:20.119  INFO 31144 --- [           main] c.e.o.f.c.c.pipeline.CodeLoadPipeline    : 执行CodeLoadPipeline组装过程
+2026-11-28 17:42:20.151  WARN 31144 --- [           main] org.apache.velocity.deprecation          : configuration key 'runtime.log.invalid.references' has been deprecated in favor of 'runtime.log.log_invalid_references'
+2026-11-28 17:42:20.188  INFO 31144 --- [           main] c.e.o.f.c.c.pipeline.ModelLoadPipeline   : 执行ModelLoadPipeline组装过程
+2026-11-28 17:42:20.188  INFO 31144 --- [           main] c.e.o.f.m.s.support.load.ResourceLoader  : resource包中未找到名为model的model包
+2026-11-28 17:42:20.191  INFO 31144 --- [           main] c.e.o.f.s.c.p.SpringComponentPipeline    : 执行SpringComponentPipeline组装过程
+2026-11-28 17:42:20.196  INFO 31144 --- [           main] c.e.o.f.c.c.p.FlowAssemblyPipeline       : 执行FlowAssemblyPipeline组装过程
+2026-11-28 17:42:20.200  INFO 31144 --- [           main] c.e.open.flow.core.context.Initializer   : 流程配置信息装配完成
+2026-11-28 17:44:04.194  INFO 31144 --- [io-30845-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28 17:44:04.195  INFO 31144 --- [io-30845-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28 17:44:04.199  INFO 31144 --- [io-30845-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-11-28 17:44:04.215  INFO 31144 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.215  INFO 31144 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.215  INFO 31144 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 62bc20dc38ac457dbfc5e7282882841b-START
+2026-11-28 17:44:04.215  INFO 31144 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-62bc20dc38ac457dbfc5e7282882841b::CHAIN-SPAN-ID-62bc20dc38ac457dbfc5e7282882841b
+2026-11-28 17:44:04.333  INFO 31144 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.333  INFO 31144 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.333  INFO 31144 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ce97a1c3d5a7401d8cf67dc70b896173-START
+2026-11-28 17:44:04.333  INFO 31144 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ce97a1c3d5a7401d8cf67dc70b896173::CHAIN-SPAN-ID-ce97a1c3d5a7401d8cf67dc70b896173
+2026-11-28 17:44:04.473  INFO 31144 --- [io-30845-exec-3] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:44:04.508  INFO 31144 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 17:44:04.508  INFO 31144 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 17:44:04.512  INFO 31144 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 17 ms.
+2026-11-28 17:44:04.530  INFO 31144 --- [io-30845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.530  INFO 31144 --- [io-30845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.530  INFO 31144 --- [io-30845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 3c3e78d6e7db4409a5b14b63f2e70955-START
+2026-11-28 17:44:04.530  INFO 31144 --- [io-30845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-3c3e78d6e7db4409a5b14b63f2e70955::CHAIN-SPAN-ID-3c3e78d6e7db4409a5b14b63f2e70955
+2026-11-28 17:44:04.532  INFO 31144 --- [io-30845-exec-8] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:44:04.532  INFO 31144 --- [io-30845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 0 ms.
+2026-11-28 17:44:04.547  INFO 31144 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.547  INFO 31144 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.547  INFO 31144 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => fcbd1f26b9084ff5ad99ee2e2b012e78-START
+2026-11-28 17:44:04.547  INFO 31144 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-fcbd1f26b9084ff5ad99ee2e2b012e78::CHAIN-SPAN-ID-fcbd1f26b9084ff5ad99ee2e2b012e78
+2026-11-28 17:44:04.548  INFO 31144 --- [io-30845-exec-4] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:44:04.550  INFO 31144 --- [io-30845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 17:44:04.555  INFO 31144 --- [io-30845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.556  INFO 31144 --- [io-30845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.556  INFO 31144 --- [io-30845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 515975def04d4b9aaa6ad95ddd2d2cca-START
+2026-11-28 17:44:04.556  INFO 31144 --- [io-30845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-515975def04d4b9aaa6ad95ddd2d2cca::CHAIN-SPAN-ID-515975def04d4b9aaa6ad95ddd2d2cca
+2026-11-28 17:44:04.556  INFO 31144 --- [io-30845-exec-4] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 17:44:04.556  INFO 31144 --- [io-30845-exec-4] c.e.o.f.c.s.s.execute.EventExecutable    : 流程节点：NODE_WHERE_CONDITION_EXTRACT 执行错误，错误信息为:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 17:44:04.557  INFO 31144 --- [io-30845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 9 ms.
+2026-11-28 17:44:04.559  INFO 31144 --- [io-30845-exec-6] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:44:04.564  INFO 31144 --- [io-30845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.adapter.WherePriorParseFlow executed 1 ms.
+2026-11-28 17:44:04.565  INFO 31144 --- [io-30845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 5 ms.
+2026-11-28 17:44:04.587  INFO 31144 --- [io-30845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:44:04 CST 2026
+2026-11-28 17:44:04.587  INFO 31144 --- [io-30845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:44:04.587  INFO 31144 --- [io-30845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 0a37b53f72e04f2f864c963a31a74834-START
+2026-11-28 17:44:04.587  INFO 31144 --- [io-30845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-0a37b53f72e04f2f864c963a31a74834::CHAIN-SPAN-ID-0a37b53f72e04f2f864c963a31a74834
+2026-11-28 17:44:04.591  INFO 31144 --- [io-30845-exec-7] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:44:04.601  INFO 31144 --- [io-30845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 3 ms.
+2026-11-28 17:44:04.602  INFO 31144 --- [io-30845-exec-7] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 17:44:04.602  INFO 31144 --- [io-30845-exec-7] c.e.o.f.c.s.s.execute.EventExecutable    : 流程节点：NODE_WHERE_CONDITION_EXTRACT 执行错误，错误信息为:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 17:44:04.602  INFO 31144 --- [io-30845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 10 ms.
+2026-11-28 17:45:23.414  INFO 31144 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:45:23 CST 2026
+2026-11-28 17:45:23.414  INFO 31144 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:45:23.414  INFO 31144 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => deee7aa68da949c2b8f37cd375694445-START
+2026-11-28 17:45:23.414  INFO 31144 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-deee7aa68da949c2b8f37cd375694445::CHAIN-SPAN-ID-deee7aa68da949c2b8f37cd375694445
+2026-11-28 17:45:23.447  INFO 31144 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:45:23 CST 2026
+2026-11-28 17:45:23.447  INFO 31144 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:45:23.447  INFO 31144 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => df9fde8b0ea74dc493e61a5557e3c73e-START
+2026-11-28 17:45:23.447  INFO 31144 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-df9fde8b0ea74dc493e61a5557e3c73e::CHAIN-SPAN-ID-df9fde8b0ea74dc493e61a5557e3c73e
+2026-11-28 17:45:23.450  INFO 31144 --- [io-30845-exec-9] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:45:23.451  INFO 31144 --- [io-30845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 17:45:23.453  INFO 31144 --- [io-30845-exec-9] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 17:45:23.453  INFO 31144 --- [io-30845-exec-9] c.e.o.f.c.s.s.execute.EventExecutable    : 流程节点：NODE_WHERE_CONDITION_EXTRACT 执行错误，错误信息为:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 17:45:23.453  INFO 31144 --- [io-30845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 3 ms.
+2026-11-28 17:45:23.486  INFO 31144 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:45:23 CST 2026
+2026-11-28 17:45:23.486  INFO 31144 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 17:45:23 CST 2026
+2026-11-28 17:45:23.486  INFO 31144 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:45:23.486  INFO 31144 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 17:45:23.486  INFO 31144 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 37c97a3998cc423f9579e5f69b87928c-START
+2026-11-28 17:45:23.488  INFO 31144 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-37c97a3998cc423f9579e5f69b87928c::CHAIN-SPAN-ID-37c97a3998cc423f9579e5f69b87928c
+2026-11-28 17:45:23.488  INFO 31144 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => e7f1b9fc32ef4d3aa39ef5519fe3e7e0-START
+2026-11-28 17:45:23.488  INFO 31144 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-e7f1b9fc32ef4d3aa39ef5519fe3e7e0::CHAIN-SPAN-ID-e7f1b9fc32ef4d3aa39ef5519fe3e7e0
+2026-11-28 17:45:23.490  INFO 31144 --- [o-30845-exec-10] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:45:23.492  INFO 31144 --- [o-30845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.adapter.WherePriorParseFlow executed 0 ms.
+2026-11-28 17:45:23.493  INFO 31144 --- [io-30845-exec-5] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 17:45:23.493  INFO 31144 --- [o-30845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 2 ms.
+2026-11-28 17:45:23.496  INFO 31144 --- [io-30845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 17:45:23.498  INFO 31144 --- [io-30845-exec-5] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 17:45:23.498  INFO 31144 --- [io-30845-exec-5] c.e.o.f.c.s.s.execute.EventExecutable    : 流程节点：NODE_WHERE_CONDITION_EXTRACT 执行错误，错误信息为:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 17:45:23.500  INFO 31144 --- [io-30845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 7 ms.

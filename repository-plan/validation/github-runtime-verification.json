@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "startup": "complete publication project.ps1 up",
+  "frontend": "real Next dev source / HTTP 200",
+  "browser": "158.0.4370.45",
+  "pageErrors": [],
+  "route": "browser -> /dataTesting-core/api/engine/flow -> /api/engine/flow -> FLOW_RUN",
+  "genericFlowResult": "5.0",
+  "llmEnabled": false,
+  "realModelCalls": 0,
+  "runButtonClicked": false,
+  "formalExperimentsStarted": 0
+}

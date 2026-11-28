@@ -1,0 +1,46 @@
+16:56:38.474 [main] INFO ch.vorburger.mariadb4j.DB - Installing a new embedded database to: F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin
+16:56:38.492 [main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql_install_db.exe, --datadir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\data] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin)
+16:56:39.343 [main] INFO ch.vorburger.exec.ManagedProcess - Thread is now going to wait for this process to terminate itself: Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql_install_db.exe, --datadir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\data] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin)
+16:56:39.505 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysql_install_db.exe: Running bootstrap
+16:56:39.826 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysql_install_db.exe: 2026-11-28 16:56:39 25956 [Note] F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe (mysqld 10.2.11-MariaDB) starting as process 22620 ...
+16:56:40.128 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysql_install_db.exe: Removing default user
+16:56:41.319 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysql_install_db.exe: Creating my.ini file
+16:56:41.321 [Exec Default Executor] INFO ch.vorburger.exec.ManagedProcess - mysql_install_db.exe: Creation of the database was successfull
+16:56:41.321 [Exec Default Executor] INFO ch.vorburger.exec.LoggingExecuteResultHandler - Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql_install_db.exe, --datadir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\data] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin) just exited, with value 0
+16:56:41.334 [main] INFO ch.vorburger.mariadb4j.DB - Installation complete.
+16:56:41.334 [main] INFO ch.vorburger.mariadb4j.DB - Starting up the database...
+16:56:41.334 [main] INFO ch.vorburger.mariadb4j.DB - mysqld executable: F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe
+16:56:41.334 [main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe, --no-defaults, --console, --skip-grant-tables, --max_allowed_packet=64M, --basedir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin, --datadir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\data, --port=40846] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin)
+16:56:41.334 [main] INFO ch.vorburger.exec.ManagedProcess - Thread will wait for "mysqld.exe: ready for connections." to appear in Console output of process Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe, --no-defaults, --console, --skip-grant-tables, --max_allowed_packet=64M, --basedir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin, --datadir=F:\Agent_LAB\audit\2026-11-28\merge\local-db\data, --port=40846] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin) for max. 30000ms
+16:56:42.650 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe (mysqld 10.2.11-MariaDB) starting as process 32604 ...
+16:56:42.660 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+16:56:42.661 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Uses event mutexes
+16:56:42.661 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Compressed tables use zlib 1.2.3
+16:56:42.661 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Number of pools: 1
+16:56:42.661 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Using SSE2 crc32 instructions
+16:56:42.664 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+16:56:42.667 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Completed initialization of buffer pool
+16:56:42.670 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Highest supported file format is Barracuda.
+16:56:42.691 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: 128 out of 128 rollback segments are active.
+16:56:42.691 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Creating shared tablespace for temporary tables
+16:56:42.691 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+16:56:42.691 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+16:56:42.695 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: Waiting for purge to start
+16:56:42.751 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] InnoDB: 5.7.20 started; log sequence number 1620034
+16:56:42.751 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 33308 [Note] InnoDB: Loading buffer pool(s) from F:\Agent_LAB\audit\2026-11-28\merge\local-db\data\ib_buffer_pool
+16:56:42.752 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 33308 [Note] InnoDB: Buffer pool(s) load completed at 261128 16:56:42
+16:56:42.752 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] Plugin 'FEEDBACK' is disabled.
+16:56:42.757 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] Server socket created on IP: '::'.
+16:56:42.787 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] Reading of all Master_info entries succeded
+16:56:42.788 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] Added new Master_info '' to hash table
+16:56:42.788 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:56:42 26312 [Note] F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe: ready for connections.
+16:56:42.788 [Exec Stream Pumper] INFO ch.vorburger.exec.ManagedProcess - mysqld.exe: Version: '10.2.11-MariaDB'  socket: ''  port: 40846  mariadb.org binary distribution
+16:56:42.835 [main] INFO ch.vorburger.mariadb4j.DB - Database startup complete.
+16:56:42.838 [main] INFO ch.vorburger.mariadb4j.DB - Running a command: create database if not exists `where_engineering_verify`;
+16:56:42.839 [main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql.exe, --port=40846] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin)
+16:56:43.782 [main] INFO ch.vorburger.exec.ManagedProcess - Thread is now going to wait for this process to terminate itself: Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql.exe, --port=40846] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin)
+16:56:44.001 [Exec Default Executor] INFO ch.vorburger.exec.LoggingExecuteResultHandler - Program [F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysql.exe, --port=40846] (in working directory F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin) just exited, with value 0
+16:56:44.011 [main] INFO ch.vorburger.mariadb4j.DB - Successfully ran the command: create database if not exists `where_engineering_verify`;
+VERIFICATION_DATABASE_READY 5.5.5-10.2.11-MariaDB
+16:58:28.577 [Exec Stream Pumper] ERROR ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:58:28 39184 [Warning] Aborted connection 10 to db: 'where_engineering_verify' user: 'root' host: '' (Got an error reading communication packets)
+16:58:28.577 [Exec Stream Pumper] ERROR ch.vorburger.exec.ManagedProcess - mysqld.exe: 2026-11-28 16:58:28 23572 [Warning] Aborted connection 11 to db: 'where_engineering_verify' user: 'root' host: '' (Got an error reading communication packets)

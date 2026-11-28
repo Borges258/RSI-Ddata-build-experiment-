@@ -1,0 +1,63 @@
+========================================================================
+ 基座环境依赖与启动命令（Quick Start）
+ 适用：Windows + PowerShell 5
+ 仓库：rsi-data-spring-boot / rsi-data-platform / rsi-data-visual
+========================================================================
+
+一、依赖清单
+ 组件          版本         安装位置（本机实测）                      用途
+ JDK           1.8.0_512    F:\Agent_LAB\tools\jdk8                   后端编译/运行
+ Maven         3.9.9        %TEMP%\agent_lab_tools\maven\apache-maven-3.9.9   后端构建
+ Maven 本地库  640 个 jar   F:\Agent_LAB\.m2\repository               依赖来源
+ Maven 配置    -            F:\Agent_LAB\.m2\settings.xml             离线+仓库路径
+ MySQL         8.0          127.0.0.1:3306 / 库 test / root:***自己设    数据源
+ Node.js       24.18.0      C:\Program Files\nodejs                   platform
+ Node.js       16.20.2      %TEMP%\agent_lab_tools\node16             visual用的node版本低，高版本不向下兼容
+ Yarn          1.22.22      随 Node 全局安装                          前端包管理
+
+ 下载地址
+ - JDK 8       https://adoptium.net/temurin/releases/?version=8
+ - Maven 3.9.9 https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip
+ - Node 24.18  https://nodejs.org/dist/v24.18.0/node-v24.18.0-win-x64.zip
+ - Node 16.20  https://nodejs.org/dist/v16.20.2/node-v16.20.2-win-x64.zip
+ - MySQL 8.0   https://dev.mysql.com/downloads/installer/
+ - Yarn 1      npm install -g yarn@1.22.22
+
+二、启动命令（PowerShell）
+ 启动顺序：MySQL -> visual 构建 dist -> 后端 -> platform
+ Mysql默认自启动，没改过设置开机就是启动的
+
+ 公共变量（这是我自己的，你不一定这样放，不建议你这样放，放%Temp%目录下可能会被清理）
+   $env:JAVA_HOME = "F:\Agent_LAB\tools\jdk8"
+   $MVN    = "$env:TEMP\agent_lab_tools\maven\apache-maven-3.9.9\bin\mvn.cmd"
+   $NODE16 = "$env:TEMP\agent_lab_tools\node16"
+
+ 3.1 visual：构建 dist（platform 的前置条件，仅源码改动后需要）
+   $env:PATH = "$NODE16;$env:PATH"
+   cd F:\Agent_LAB\RSI\rsi-data-visual
+   yarn install
+   yarn build
+ 3.2 后端：构建
+   & $MVN -o -s F:\Agent_LAB\.m2\settings.xml `
+     -f F:\Agent_LAB\RSI\rsi-data-spring-boot\pom.xml `
+     -pl core-starter -am -DskipTests package
+ 3.3 后端：启动（remote profile + 本机 MySQL）
+   cd F:\Agent_LAB\RSI\rsi-data-spring-boot
+   & "F:\Agent_LAB\tools\jdk8\bin\java.exe" `
+     -jar core-starter\target\core-starter-1.0.0-executable.jar `
+     --spring.profiles.active=remote `
+     --spring.datasource.url="jdbc:mysql://127.0.0.1:3306/test?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai" `
+     --spring.datasource.username=root `
+     --spring.datasource.password=123456
+ 3.4 platform：启动（使用系统 Node 24，勿沿用 Node16 的 PATH）
+   cd F:\Agent_LAB\RSI\rsi-data-platform
+   yarn install
+   yarn dev
+ 3.5 visual：独立调试（可选，Parcel 端口 1234）
+   $env:PATH = "$NODE16;$env:PATH"
+   cd F:\Agent_LAB\RSI\rsi-data-visual
+   yarn start
+
+ 实际命令只需要
+ 后端rsi-data-spring-boot在IDEA里面配好编译器，Meaven有图形化按钮直接构建编译启动
+ 前端rsi-data-platform在控制台 pnpm dev 启动

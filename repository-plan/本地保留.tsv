@@ -1,0 +1,61 @@
+﻿repository	action	source	destination	bytes	reason
+full	LOCAL	.agentlab-run/	.agentlab-run/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	.env	.env	133	真实环境配置或用途未确认文件，不上传
+full	LOCAL	.git/	.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	.json	.json	5914	真实环境配置或用途未确认文件，不上传
+full	LOCAL	.m2/	.m2/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	.next/	.next/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	.pnpm-store/	.pnpm-store/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	.screenshots/	.screenshots/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	Absolute_Prototype/rsi-data-platform/.git/	Absolute_Prototype/rsi-data-platform/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	Absolute_Prototype/rsi-data-spring-boot/.git/	Absolute_Prototype/rsi-data-spring-boot/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	Absolute_Prototype/rsi-data-visual/.git/	Absolute_Prototype/rsi-data-visual/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	RSI/rsi-data-platform/.git/	RSI/rsi-data-platform/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	RSI/rsi-data-platform/.idea/	RSI/rsi-data-platform/.idea/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-platform/.next/	RSI/rsi-data-platform/.next/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-platform/next-env.d.ts	RSI/rsi-data-platform/next-env.d.ts	257	本机状态或自动生成文件
+full	LOCAL	RSI/rsi-data-platform/node_modules/	RSI/rsi-data-platform/node_modules/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-platform/out/	RSI/rsi-data-platform/out/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-platform/tsconfig.tsbuildinfo	RSI/rsi-data-platform/tsconfig.tsbuildinfo	355760	本机状态或自动生成文件
+full	LOCAL	RSI/rsi-data-spring-boot/.git/	RSI/rsi-data-spring-boot/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	RSI/rsi-data-spring-boot/.idea/	RSI/rsi-data-spring-boot/.idea/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-common/target/	RSI/rsi-data-spring-boot/core-common/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-core/target/	RSI/rsi-data-spring-boot/core-core/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-dal/target/	RSI/rsi-data-spring-boot/core-dal/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-domain/target/	RSI/rsi-data-spring-boot/core-domain/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-flow/target/	RSI/rsi-data-spring-boot/core-flow/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-flow-common/target/	RSI/rsi-data-spring-boot/core-flow-common/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-flow-domain/target/	RSI/rsi-data-spring-boot/core-flow-domain/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-integration/target/	RSI/rsi-data-spring-boot/core-integration/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-starter/target/	RSI/rsi-data-spring-boot/core-starter/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-test/target/	RSI/rsi-data-spring-boot/core-test/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/core-web/target/	RSI/rsi-data-spring-boot/core-web/target/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-spring-boot/scripts/__pycache__/	RSI/rsi-data-spring-boot/scripts/__pycache__/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-visual/.cache/	RSI/rsi-data-visual/.cache/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-visual/.git/	RSI/rsi-data-visual/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	RSI/rsi-data-visual/.idea/	RSI/rsi-data-visual/.idea/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	RSI/rsi-data-visual/deploy/	RSI/rsi-data-visual/deploy/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	RSI/rsi-data-visual/node_modules/	RSI/rsi-data-visual/node_modules/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	audit/2026-11-28/classes/	audit/2026-11-28/classes/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	audit/2026-11-28/frontend-chain-fix/db.pid	audit/2026-11-28/frontend-chain-fix/db.pid	7	本机状态或自动生成文件
+full	LOCAL	audit/2026-11-28/frontend-chain-fix/platform.pid	audit/2026-11-28/frontend-chain-fix/platform.pid	7	本机状态或自动生成文件
+full	LOCAL	audit/2026-11-28/merge/LocalVerificationDatabase.class	audit/2026-11-28/merge/LocalVerificationDatabase.class	3172	本机状态或自动生成文件
+full	LOCAL	audit/2026-11-28/merge/baseline-classes/	audit/2026-11-28/merge/baseline-classes/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	audit/2026-11-28/merge/local-db/	audit/2026-11-28/merge/local-db/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	audit/2026-11-28/merge/runtime/	audit/2026-11-28/merge/runtime/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	audit/2026-11-28/merge/test-classpath.jar	audit/2026-11-28/merge/test-classpath.jar	4734	审计时的 classpath/编译辅助包，非交付运行入口
+full	LOCAL	dataset/WikiSQL/.git/	dataset/WikiSQL/.git/		嵌套 Git 元数据；整体仓库应保存普通源码文件，不能直接加入为 gitlink
+full	LOCAL	dataset/WikiSQL/archive/runtime_cache/	dataset/WikiSQL/archive/runtime_cache/		数据库/运行状态/编译缓存；所需运行时由免安装包或 REPRO_* 路径提供
+full	LOCAL	dataset/WikiSQL/experiment/__pycache__/	dataset/WikiSQL/experiment/__pycache__/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	dataset/WikiSQL_Where_Testline/__pycache__/	dataset/WikiSQL_Where_Testline/__pycache__/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	dataset/WikiSQL_Where_bak/experiment/__pycache__/	dataset/WikiSQL_Where_bak/experiment/__pycache__/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	dataset/WikiSQL_Where_return/experiment/__pycache__/	dataset/WikiSQL_Where_return/experiment/__pycache__/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	delivery/relocation test/	delivery/relocation test/		交付包解压验证副本，包含重复源码、依赖和数据库
+full	LOCAL	delivery/ten check/	delivery/ten check/		交付包解压验证副本，包含重复源码、依赖和数据库
+full	LOCAL	delivery/unzip check/	delivery/unzip check/		交付包解压验证副本，包含重复源码、依赖和数据库
+full	LOCAL	ps1/	ps1/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	publication/	publication/		两个独立仓库的发布目录，分别按组件清单纳入，不在整体仓库重复嵌套
+full	LOCAL	reproduce/.runtime/	reproduce/.runtime/		本机依赖、生成物、IDE 或运行目录；可执行 JAR 单列为 Release
+full	LOCAL	test-output/	test-output/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	tools/	tools/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口
+full	LOCAL	归档/	归档/		本机工具、缓存、重复项目或旧启动入口；本地保留，不作为当前仓库入口

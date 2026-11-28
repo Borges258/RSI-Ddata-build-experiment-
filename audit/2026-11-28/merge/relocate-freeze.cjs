@@ -1,0 +1,18 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const crypto=require('node:crypto');
+const backend=path.resolve(__dirname,'../../../RSI/rsi-data-spring-boot');
+const file=path.join(backend,'algorithm-freeze/where-v1.json');
+const original=fs.readFileSync(file);
+const manifest=JSON.parse(original);
+const entry=manifest.files.find(e=>e.path==='where-prior/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorController.java');
+assert.ok(entry,'Relocation must be performed exactly once');
+const archived=path.join(__dirname,'frozen/RSI/rsi-data-spring-boot',entry.path);
+assert.equal(crypto.createHash('sha256').update(fs.readFileSync(archived)).digest('hex'),entry.frozenSha256);
+fs.writeFileSync(path.join(__dirname,'where-v1-before-cleanup.json'),original,{flag:'wx'});
+entry.archivedFrom=entry.path;
+entry.path=path.relative(backend,archived).replaceAll('\\','/');
+entry.permittedChange='Path relocation only: removed standalone deployment; immutable baseline snapshot retains identical bytes';
+fs.writeFileSync(file,JSON.stringify(manifest,null,2)+'\n');
+console.log('Preserved all 29 frozen digests; standalone source now checked in immutable baseline snapshot');

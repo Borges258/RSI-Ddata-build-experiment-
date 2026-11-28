@@ -1,0 +1,167 @@
+{
+  "current_transport": {
+    "default_url": "http://127.0.0.1:30845/api/engine/flow",
+    "function": "urllib.request.urlopen",
+    "frontend_client_executed_by_runner": false,
+    "frontend_proxy_used_by_default": false
+  },
+  "url_validation_proves_server_identity": false,
+  "live_arm_contracts": {
+    "E1": {
+      "outer_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+      "selected_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_PRIOR_PARSE",
+      "outer_canvas_empty": true,
+      "task_created_in_python": true
+    },
+    "E2": {
+      "outer_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+      "selected_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+      "outer_canvas_empty": true,
+      "task_created_in_python": true
+    },
+    "E3": {
+      "outer_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+      "selected_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+      "outer_canvas_empty": true,
+      "task_created_in_python": true
+    }
+  },
+  "preflight": {
+    "preflight": "OK",
+    "mode": "offline",
+    "sample_count": 410,
+    "partial_run": false,
+    "arms": [
+      "E0",
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "entry_flow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+    "flow_url": "http://127.0.0.1:30845/api/engine/flow",
+    "canvas_tables_prepared": 358,
+    "baseline_rows_matched": 410,
+    "gold_nonempty_where_count": 405,
+    "frozen_sources_checked": 71,
+    "network_requests": 0,
+    "model_calls": 0,
+    "result_files_written": 0,
+    "report_files_written": 0,
+    "output_root": "F:\\Agent_LAB\\dataset\\WikiSQL_Where",
+    "next": "Review experiment/README.md; add --execute only when starting the experiment yourself."
+  },
+  "E0": {
+    "source": "historical E4 predictions",
+    "executes_current_frontend": false,
+    "executes_current_backend": false
+  },
+  "existing_experiment_tests": {
+    "passed": 9,
+    "scope": "Python request/evaluation contract; no frontend/backend integration execution"
+  },
+  "integrity": {
+    "frozenEntries": 29,
+    "clientAlgorithmPrefixUnchanged": true,
+    "onlyTransportReplaced": true,
+    "experimentFilesUnchanged": 2914,
+    "archivedExperimentRoot": "dataset/WikiSQL_Where_bak",
+    "prototypeFilesUnchanged": 251,
+    "visualFilesUnchanged": 87,
+    "frontendSourceFilesMatchPrototype": 87,
+    "pageOnlyKnowledgeReplacement": true,
+    "flows": 25,
+    "events": 25,
+    "duplicateRegistrations": 0,
+    "danglingReferences": 0
+  },
+  "frontend_offline_contract": {
+    "scope": "real frontend TypeScript flowRun + actual Axios interceptors, in Node with an in-memory transport",
+    "assertionsPassed": [
+      "client identical to prototype",
+      "Axios identical to prototype",
+      "standard request envelope",
+      "standard response interceptor",
+      "Facade unwrap",
+      "failure envelope rejection"
+    ],
+    "interceptedRequests": 3,
+    "networkRequests": 0,
+    "modelCalls": 0,
+    "visualPackageRealPath": "F:\\Agent_LAB\\RSI\\rsi-data-platform\\node_modules\\.pnpm\\@horsecoder+visual-core@fil_3abd72a11d494624e9ea587e32b4a210\\node_modules\\@horsecoder\\visual-core",
+    "visualInstalledEntryMatchesLocalDist": true,
+    "visualEntrySha256": "6eca58ca582d395722bb2b50a611a2d5490e03209edc4c55224ff93dbc0539a9",
+    "visualSerializerOutputKeys": [
+      "id",
+      "elements",
+      "links"
+    ],
+    "visualSerializerPreservesTopLevelExecution": false,
+    "currentKnowledgeFixtureContainsExecution": false,
+    "browserPageExecuted": false,
+    "proxyExecuted": false,
+    "backendExecuted": false,
+    "provesCurrentExperimentUsesFrontend": false
+  },
+  "backend_source_and_prior_evidence": {
+    "controller_matches_prototype_except_cors": true,
+    "component_scan_root": "com.horsecoder.common.whuTalent.core",
+    "frozen_provider_package_outside_scan": "com.horsecoder.agentlab.whereprior",
+    "source_controllers_under_scan": {
+      "core-web/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineController.java": [
+        "api/engine/flow"
+      ],
+      "core-web/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineFacadeImpl.java": [
+        "facade/engine/flow"
+      ],
+      "core-web/src/main/java/com/horsecoder/common/whuTalent/core/where/WhereProviderHealthController.java": [
+        "/api/where-prior/health"
+      ]
+    },
+    "obsolete_files_still_absent": 39,
+    "module_dependencies": {
+      "core-starter": [
+        "core-web"
+      ],
+      "core-web": [
+        "core-core",
+        "core-flow"
+      ],
+      "core-flow": [
+        "core-core",
+        "core-flow-common",
+        "core-flow-domain"
+      ],
+      "core-core": [
+        "core-dal",
+        "core-integration",
+        "core-domain"
+      ],
+      "core-integration": [
+        "core-common"
+      ]
+    },
+    "jar_sha256": "9a7ad0e631b0a181d1aaf0a41eb6febf04a279e500ac5f48408a2cab3d8ba26d",
+    "jar_matches_prior_runtime_evidence": true,
+    "prior_runtime_evidence": "audit/2026-11-28/merge/final-runtime-evidence.json",
+    "backend_executed_during_this_audit": false,
+    "runtime_artifact_identity_attested_by_current_experiment": false
+  },
+  "data_integrity": {
+    "backup_unchanged_files": 1685,
+    "copied_data_unchanged_files": 9
+  },
+  "side_effects": {
+    "audited_files_unchanged": 2304,
+    "result_empty": true,
+    "reports_empty": true,
+    "network_requests": 0,
+    "model_calls": 0,
+    "experiments_started": 0
+  },
+  "strict_frontend_backend_acceptance": "FAIL",
+  "blocking_reasons": [
+    "Live experiment calls backend directly via urllib, never the official frontend client or page",
+    "Unchanged prototype page submits knowledge only, without execution task; visual serializer exports only id/elements/links"
+  ],
+  "coverage_exception": "Default E0 is historical replay; it cannot be labelled a fresh run through the current frontend/backend"
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.standalone/
+node_modules/
+.next/
+out/
+.idea/
+**/target/
+*.tsbuildinfo
+next-env.d.ts

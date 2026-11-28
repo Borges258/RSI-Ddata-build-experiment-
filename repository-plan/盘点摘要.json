@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-28",
+  "scope": "local publication inventory only; no Git changes or experiments",
+  "stats": {
+    "platform": {
+      "GIT": {
+        "entries": 217,
+        "file_bytes": 2242026
+      },
+      "LOCAL": {
+        "entries": 4,
+        "file_bytes": 257
+      },
+      "LFS": {
+        "entries": 2,
+        "file_bytes": 239107045
+      },
+      "RELEASE": {
+        "entries": 2,
+        "file_bytes": 241396026
+      }
+    },
+    "backend": {
+      "GIT": {
+        "entries": 166,
+        "file_bytes": 1055761
+      },
+      "LOCAL": {
+        "entries": 12,
+        "file_bytes": 0
+      },
+      "LFS": {
+        "entries": 3,
+        "file_bytes": 113287154
+      },
+      "RELEASE": {
+        "entries": 2,
+        "file_bytes": 114383528
+      }
+    },
+    "full": {
+      "LOCAL": {
+        "entries": 60,
+        "file_bytes": 369984
+      },
+      "GIT": {
+        "entries": 4005,
+        "file_bytes": 185272308
+      },
+      "REVIEW": {
+        "entries": 5,
+        "file_bytes": 15125312
+      },
+      "LFS": {
+        "entries": 66,
+        "file_bytes": 548824338
+      },
+      "RELEASE_REVIEW": {
+        "entries": 3,
+        "file_bytes": 756691837
+      }
+    }
+  },
+  "credential_findings": [
+    {
+      "path": "Absolute_Prototype/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+      "findings": [
+        "第 18 行存在非空凭据字段，值不展示"
+      ]
+    },
+    {
+      "path": "Absolute_Prototype/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml",
+      "findings": [
+        "第 18 行存在非空凭据字段，值不展示"
+      ]
+    },
+    {
+      "path": "RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+      "findings": [
+        "第 18 行存在非空凭据字段，值不展示"
+      ]
+    },
+    {
+      "path": "RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml",
+      "findings": [
+        "第 18 行存在非空凭据字段，值不展示"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "RSI/rsi-data-spring-boot/core-starter/target/core-starter-1.0.0-executable.jar",
+      "bytes": 61839924,
+      "sha256": "9a7ad0e631b0a181d1aaf0a41eb6febf04a279e500ac5f48408a2cab3d8ba26d",
+      "credential_config_findings": [
+        {
+          "entry": "BOOT-INF/classes/application-remote.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "BOOT-INF/classes/application-test.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        }
+      ]
+    },
+    {
+      "path": "delivery/RSI-Source-Base-Windows-x64.zip",
+      "bytes": 347421473,
+      "sha256": "938cb2ec23fea3fbed928fec9ba2553c0b38f257d04344daf846852818103ddc",
+      "credential_config_findings": [
+        {
+          "entry": "RSI/RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/backend/core-starter.jar!/BOOT-INF/classes/application-remote.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/backend/core-starter.jar!/BOOT-INF/classes/application-test.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        }
+      ]
+    },
+    {
+      "path": "delivery/RSI-WhereTen-Windows-x64.zip",
+      "bytes": 347430440,
+      "sha256": "2bf38f6786effec3e13672bec6e5cd7ceb30125711500b65560a8632adbc6523",
+      "credential_config_findings": [
+        {
+          "entry": "RSI/RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/backend/core-starter.jar!/BOOT-INF/classes/application-remote.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        },
+        {
+          "entry": "RSI/backend/core-starter.jar!/BOOT-INF/classes/application-test.yaml",
+          "line": 18,
+          "finding": "非空凭据字段，值不展示"
+        }
+      ]
+    },
+    {
+      "path": "publication/packages/rsi-data-platform-Windows-x64.zip",
+      "bytes": 241395925,
+      "sha256": "ea16807f80061acfbe08f5889fd3e92b06c543a3a095e0ab42b461a2a88598cc",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/packages/rsi-data-spring-boot-Windows-x64.zip",
+      "bytes": 114383424,
+      "sha256": "523f5b2367e3e2152acaa6d7144269b5eb28cca7bccae4525ce87ca45891ef7f",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/rsi-data-platform/bundled/frontend-dependencies-win-x64.zip",
+      "bytes": 203321322,
+      "sha256": "1f0019fe72e9ddf9a7bd926c8ebc7304112b2e7a666c2476bd73a66515bf51d5",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/rsi-data-platform/bundled/node-win-x64.zip",
+      "bytes": 35785723,
+      "sha256": "af9b0517feee729f4e3427b1945e835cb8c42405776551559922bd6ac26fd7d9",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/rsi-data-spring-boot/bundled/core-starter.jar",
+      "bytes": 61838396,
+      "sha256": "e972457b9024a9f9cb544febbaa0633efdd24fd856ef0280ed30bd354f408bf3",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/rsi-data-spring-boot/bundled/java8-win-x64.zip",
+      "bytes": 40925335,
+      "sha256": "9b788348f81f1e2c956e202f33f4a44d4de26fcfe92f30112c619b1f662bcda9",
+      "credential_config_findings": []
+    },
+    {
+      "path": "publication/rsi-data-spring-boot/bundled/mariadb-win-x64.zip",
+      "bytes": 10523423,
+      "sha256": "8021184cb0c76e4d948309f17651dbc8e8f03fe8d064a767d23bf6a70d41637b",
+      "credential_config_findings": []
+    }
+  ],
+  "historical_manifest_entries": 2914,
+  "historical_entries_not_in_git_or_lfs": [],
+  "new_formal_results_empty": true,
+  "new_formal_reports_empty": true,
+  "review_note": "REVIEW/RELEASE_REVIEW 不能直接上传；目录排除条目不展开缓存。扫描包括根 env 凭据匹配、文本疑似密钥、配置凭据字段及附件内配置；不等同完整安全审计，未检查 Git 历史。"
+}

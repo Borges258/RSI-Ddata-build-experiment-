@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "result": "PASS",
+  "protectedProductionAndArchiveFilesUnchanged": 2298,
+  "environmentSourceHashesVerified": 29,
+  "powershellFilesParsed": 4,
+  "formalPreflightSamples": 410,
+  "returnPreflightSamples": 400,
+  "existingContractTestsPassed": 12,
+  "productionIntegrityCheck": "PASS",
+  "realBrowserCheck": "validation/browser-chain.json",
+  "stackInitialStartupAndRestart": "PASS with LLM disabled",
+  "stop": "PASS; sandbox-external process termination authorized",
+  "trackedStatePresent": false,
+  "portsListening": {
+    "3000": false,
+    "30845": false,
+    "40846": false
+  },
+  "modelCalls": 0,
+  "formalExperimentSamples": 0,
+  "formalResultEntries": 0,
+  "formalReportEntries": 0,
+  "omitted": [
+    "live LLM execution",
+    "dependency installation",
+    "Maven rebuild",
+    "visual rebuild"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "preflight": "OK",
+  "count": 400,
+  "arms": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "gold_nonempty_where_count": 400,
+  "canvas_tables_prepared": 388,
+  "calls_made": 0,
+  "entry": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+  "next": "python scripts/run-where-experiment.py return --run-id NEW_ID --execute"
+}

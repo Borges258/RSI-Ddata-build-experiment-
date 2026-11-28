@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Command line suite" duration-ms="6196" started-at="2026-11-28T08:54:45Z" finished-at="2026-11-28T08:54:51Z">
+    <groups>
+    </groups>
+    <test name="Command line test" duration-ms="6196" started-at="2026-11-28T08:54:45Z" finished-at="2026-11-28T08:54:51Z">
+      <class name="com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest">
+        <test-method status="PASS" signature="springTestContextBeforeTestClass()[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="springTestContextBeforeTestClass" is-config="true" duration-ms="8" started-at="2026-11-28T08:54:45Z" finished-at="2026-11-28T08:54:45Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- springTestContextBeforeTestClass -->
+        <test-method status="PASS" signature="springTestContextPrepareTestInstance()[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="springTestContextPrepareTestInstance" is-config="true" duration-ms="4575" started-at="2026-11-28T08:54:45Z" depends-on-methods="org.springframework.test.context.testng.AbstractTestNGSpringContextTests.springTestContextBeforeTestClass" finished-at="2026-11-28T08:54:49Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- springTestContextPrepareTestInstance -->
+        <test-method status="PASS" signature="configureProvider()[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="configureProvider" is-config="true" duration-ms="3" started-at="2026-11-28T08:54:49Z" finished-at="2026-11-28T08:54:49Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureProvider -->
+        <test-method status="PASS" signature="springTestContextBeforeTestMethod(java.lang.reflect.Method)[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="springTestContextBeforeTestMethod" is-config="true" duration-ms="1" started-at="2026-11-28T08:54:49Z" finished-at="2026-11-28T08:54:49Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest.officialScaffoldAndFrozenWhereContracts() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- springTestContextBeforeTestMethod -->
+        <test-method status="PASS" signature="officialScaffoldAndFrozenWhereContracts()[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="officialScaffoldAndFrozenWhereContracts" duration-ms="1599" started-at="2026-11-28T08:54:49Z" finished-at="2026-11-28T08:54:51Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- officialScaffoldAndFrozenWhereContracts -->
+        <test-method status="PASS" signature="springTestContextAfterTestMethod(java.lang.reflect.Method)[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="springTestContextAfterTestMethod" is-config="true" duration-ms="0" started-at="2026-11-28T08:54:51Z" finished-at="2026-11-28T08:54:51Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest.officialScaffoldAndFrozenWhereContracts() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- springTestContextAfterTestMethod -->
+        <test-method status="PASS" signature="springTestContextAfterTestClass()[pri:0, instance:com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@2e32ccc5]" name="springTestContextAfterTestClass" is-config="true" duration-ms="0" started-at="2026-11-28T08:54:51Z" finished-at="2026-11-28T08:54:51Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- springTestContextAfterTestClass -->
+      </class> <!-- com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>

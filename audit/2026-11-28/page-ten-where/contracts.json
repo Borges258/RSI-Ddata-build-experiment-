@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "samples": 10,
+  "distinctTypes": 10,
+  "requestsSequential": true,
+  "goldAbsentFromTask": true,
+  "frozenKnowledgeEquivalentToExistingE3": true,
+  "rejectsIncompleteStagesAndWrongModel": true,
+  "failedStageContinues": true,
+  "transportFailureStopsWithoutRetry": true,
+  "disabledModelBlocksStart": true,
+  "actualModelCalls": 0,
+  "realExperimentsStarted": 0,
+  "responseSource": "synthetic test fixtures"
+}

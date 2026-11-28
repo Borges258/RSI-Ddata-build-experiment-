@@ -1,0 +1,11 @@
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 569ms
+
+ GET / 200 in 449ms (next.js: 140ms, application-code: 309ms)
+ GET / 200 in 28ms (next.js: 3ms, application-code: 25ms)
+ GET / 200 in 28ms (next.js: 2ms, application-code: 26ms)
+ GET / 200 in 30ms (next.js: 3ms, application-code: 27ms)
+ GET / 200 in 25ms (next.js: 1881µs, application-code: 23ms)
+ GET / 200 in 29ms (next.js: 4ms, application-code: 25ms)

@@ -1,0 +1,23 @@
+{
+  "equal": true,
+  "scenarios": [
+    "strict",
+    "two",
+    "zero",
+    "inclusive",
+    "or",
+    "grounding",
+    "canonicalHeaderAdapter",
+    "currentKnowledge",
+    "prepare",
+    "parse",
+    "disabled",
+    "malformed",
+    "providerFailure",
+    "afterFailure",
+    "invalidQuestion"
+  ],
+  "providerCalls": 60,
+  "payloadSha256": "0da087e1a881818c21479fa3fd2d706a614736f56c1bce1814539029e4f40389",
+  "scope": "Real AppStarter and Flow events. Baseline uses all original frozen Where classes and HTTP transport; integrated uses in-process gateway. Provider and DB are deterministic test doubles."
+}

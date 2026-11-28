@@ -1,0 +1,10 @@
+{
+  "nodeCount": 24,
+  "linkCount": 26,
+  "atoms": 14,
+  "patterns": 10,
+  "knowledgeVersion": "wikisql-where-prior-v1",
+  "allNodesSupplyStandardRendererFields": true,
+  "allLinksSupplyVisualEndpoints": true,
+  "knowledgeEdgesAreExecutionRoutes": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_PRIOR_PARSE",
+  "name": "WHERE_PRIOR_PARSE",
+  "type": "flow",
+  "title": "冻结的先验知识实验能力",
+  "params": [{"type":"String","notnull":true,"name":"request"}],
+  "results": [{"type":"String","notnull":true,"name":"result"}],
+  "nodes": [{
+    "id":"NODE_WHERE_PRIOR_PARSE","type":"event","reference":"WHERE_PRIOR_PARSE",
+    "params":[{"type":"String","notnull":true,"name":"request"}],
+    "results":[{"type":"String","notnull":true,"name":"result"}]
+  }],
+  "routes": [
+    {"source":"start","target":"NODE_WHERE_PRIOR_PARSE","condition":"true"},
+    {"source":"NODE_WHERE_PRIOR_PARSE","target":"end","condition":"true"}
+  ]
+}

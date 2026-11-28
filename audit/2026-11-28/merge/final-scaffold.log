@@ -1,0 +1,135 @@
+Starting official AppStarter on port 30845, profile dev; LLM enabled: False
+2026-11-28 16:56:51.663  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$aa284ef7] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::        (v2.1.9.RELEASE)
+
+2026-11-28 16:56:52.034  INFO 4972 --- [           main] c.h.common.whuTalent.core.AppStarter     : The following profiles are active: dev
+2026-11-28 16:56:52.459  WARN 4972 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core.datainterface]' package. Please check your configuration.
+2026-11-28 16:56:52.548  WARN 4972 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core]' package. Please check your configuration.
+2026-11-28 16:56:52.701  INFO 4972 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=195f4518-4c22-3574-8948-b0120fbc9125
+2026-11-28 16:56:52.715  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'cc.eamon.open.flow.spring.config.FlowAutoConfiguration' of type [cc.eamon.open.flow.spring.config.FlowAutoConfiguration$$EnhancerBySpringCGLIB$$5c2b83e5] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:56:52.718  INFO 4972 --- [           main] cc.eamon.open.flow.core.utils.LogoUtil   : 
+================================================================================================
+		 _____ _     _____        __
+		|  ___| |   / _ \ \      / /
+		| |_  | |  | | | \ \ /\ / / 
+		|  _| | |__| |_| |\ V  V /  
+		|_|   |_____\___/  \_/\_/   
+
+		(^ v ^) Code hard, play harder.
+================================================================================================
+
+2026-11-28 16:56:52.753  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.horsecoder.common.whuTalent.core.flow.domain.FlowEngineFacade' of type [org.springframework.cloud.openfeign.FeignClientFactoryBean] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:56:52.774  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'authAdvice' of type [com.horsecoder.common.whuTalent.core.config.AuthAdvice] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:56:52.800  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$8e0e4bfa] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:56:52.835  INFO 4972 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$aa284ef7] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:56:58.087  INFO 4972 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 30845 (http)
+2026-11-28 16:56:58.101  INFO 4972 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28 16:56:58.101  INFO 4972 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.26]
+2026-11-28 16:56:58.167  INFO 4972 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28 16:56:58.167  INFO 4972 --- [           main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 6116 ms
+2026-11-28 16:56:58.263  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueNormalize] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAbs] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAdd] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [wherePriorParseFlow] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeConcat] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeDivide] has been found
+2026-11-28 16:56:58.265  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeIsBlank] has been found
+2026-11-28 16:56:58.268  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeLength] has been found
+2026-11-28 16:56:58.268  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMax] has been found
+2026-11-28 16:56:58.268  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMultiply] has been found
+2026-11-28 16:56:58.270  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeRun] has been found
+2026-11-28 16:56:58.270  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeSubtract] has been found
+2026-11-28 16:56:58.270  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereColumnMatch] has been found
+2026-11-28 16:56:58.270  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeTrim] has been found
+2026-11-28 16:56:58.270  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereCompletenessCheck] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionAssemble] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeUppercase] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionExtract] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionValidate] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereMultiConditionExtract] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereOperatorRecognize] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereRequestMerge] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereSchemaValueMatch] has been found
+2026-11-28 16:56:58.272  INFO 4972 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueExtract] has been found
+2026-11-28 16:56:58.544  INFO 4972 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-11-28 16:56:58.564  WARN 4972 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 16:56:58.564  INFO 4972 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 16:56:58.567  WARN 4972 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 16:56:58.568  INFO 4972 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 16:56:58.681  INFO 4972 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-11-28 16:56:58.865  INFO 4972 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-11-28 16:56:59.045  INFO 4972 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-11-28 16:56:59.894  INFO 4972 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2026-11-28 16:56:59.916  INFO 4972 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-11-28 16:56:59.941  INFO 4972 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-11-28 16:57:00.071  INFO 4972 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: flowEntranceUsingPOST_1
+2026-11-28 16:57:00.114  INFO 4972 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 30845 (http) with context path ''
+2026-11-28 16:57:00.402  INFO 4972 --- [           main] c.h.common.whuTalent.core.AppStarter     : Started AppStarter in 9.47 seconds (JVM running for 9.736)
+2026-11-28 16:57:00.406  INFO 4972 --- [           main] c.e.o.f.c.c.pipeline.ConfigLoadPipeline  : 执行ConfigLoadPipeline组装过程
+2026-11-28 16:57:00.499  INFO 4972 --- [           main] c.e.o.f.c.s.support.load.JarLoader       : syntax error, expect {, actual error, pos 0, fastjson-version 1.2.60
+2026-11-28 16:57:00.499  INFO 4972 --- [           main] c.e.o.f.c.c.pipeline.CodeLoadPipeline    : 执行CodeLoadPipeline组装过程
+2026-11-28 16:57:00.532  WARN 4972 --- [           main] org.apache.velocity.deprecation          : configuration key 'runtime.log.invalid.references' has been deprecated in favor of 'runtime.log.log_invalid_references'
+2026-11-28 16:57:00.574  INFO 4972 --- [           main] c.e.o.f.c.c.pipeline.ModelLoadPipeline   : 执行ModelLoadPipeline组装过程
+2026-11-28 16:57:00.574  INFO 4972 --- [           main] c.e.o.f.m.s.support.load.ResourceLoader  : resource包中未找到名为model的model包
+2026-11-28 16:57:00.578  INFO 4972 --- [           main] c.e.o.f.s.c.p.SpringComponentPipeline    : 执行SpringComponentPipeline组装过程
+2026-11-28 16:57:00.585  INFO 4972 --- [           main] c.e.o.f.c.c.p.FlowAssemblyPipeline       : 执行FlowAssemblyPipeline组装过程
+2026-11-28 16:57:00.590  INFO 4972 --- [           main] c.e.open.flow.core.context.Initializer   : 流程配置信息装配完成
+2026-11-28 16:57:30.073  INFO 4972 --- [io-30845-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28 16:57:30.073  INFO 4972 --- [io-30845-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28 16:57:30.081  INFO 4972 --- [io-30845-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+2026-11-28 16:57:30.100  INFO 4972 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.100  INFO 4972 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.100  INFO 4972 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => dce77fd0711d4ac0a1f13ca95734c11c-START
+2026-11-28 16:57:30.100  INFO 4972 --- [io-30845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-dce77fd0711d4ac0a1f13ca95734c11c::CHAIN-SPAN-ID-dce77fd0711d4ac0a1f13ca95734c11c
+2026-11-28 16:57:30.151  INFO 4972 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.151  INFO 4972 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.152  INFO 4972 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => d6ea4ed0b7aa4d17a4df8757111385a8-START
+2026-11-28 16:57:30.152  INFO 4972 --- [io-30845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-d6ea4ed0b7aa4d17a4df8757111385a8::CHAIN-SPAN-ID-d6ea4ed0b7aa4d17a4df8757111385a8
+2026-11-28 16:57:30.201  INFO 4972 --- [io-30845-exec-3] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 16:57:30.342  INFO 4972 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:57:30.342  INFO 4972 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:57:30.345  INFO 4972 --- [io-30845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 115 ms.
+2026-11-28 16:57:30.358  INFO 4972 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.358  INFO 4972 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.358  INFO 4972 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => a66f8b0b58564ab290ae16ad7deeeb8b-START
+2026-11-28 16:57:30.358  INFO 4972 --- [io-30845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-a66f8b0b58564ab290ae16ad7deeeb8b::CHAIN-SPAN-ID-a66f8b0b58564ab290ae16ad7deeeb8b
+2026-11-28 16:57:30.359  INFO 4972 --- [io-30845-exec-4] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 16:57:30.363  INFO 4972 --- [io-30845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.adapter.WherePriorParseFlow executed 2 ms.
+2026-11-28 16:57:30.365  INFO 4972 --- [io-30845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 4 ms.
+2026-11-28 16:57:30.373  INFO 4972 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.374  INFO 4972 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.374  INFO 4972 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => eeebe54210874a9cb8e4a361ee390a36-START
+2026-11-28 16:57:30.374  INFO 4972 --- [io-30845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-eeebe54210874a9cb8e4a361ee390a36::CHAIN-SPAN-ID-eeebe54210874a9cb8e4a361ee390a36
+2026-11-28 16:57:30.375  INFO 4972 --- [io-30845-exec-5] cc.eamon.open.flow.core.FlowEngine       : 初始化流程引擎完成
+2026-11-28 16:57:30.375  INFO 4972 --- [io-30845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 0 ms.
+2026-11-28 16:57:30.386  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.386  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.386  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ccd444e2c1f34d02a9d68508299fb77c-START
+2026-11-28 16:57:30.386  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ccd444e2c1f34d02a9d68508299fb77c::CHAIN-SPAN-ID-ccd444e2c1f34d02a9d68508299fb77c
+2026-11-28 16:57:30.445  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.445  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.445  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 87ccc1f88f7f46b1a8422c87319909ba-START
+2026-11-28 16:57:30.445  INFO 4972 --- [io-30845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-87ccc1f88f7f46b1a8422c87319909ba::CHAIN-SPAN-ID-87ccc1f88f7f46b1a8422c87319909ba
+2026-11-28 16:57:30.453  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.453  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.453  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 274faf0118934dfc8f613c2499a57289-START
+2026-11-28 16:57:30.453  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-274faf0118934dfc8f613c2499a57289::CHAIN-SPAN-ID-274faf0118934dfc8f613c2499a57289
+2026-11-28 16:57:30.456  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.456  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.456  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 5e6b4f8d40854b22ae85c4d2a09d578a-START
+2026-11-28 16:57:30.456  INFO 4972 --- [io-30845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-5e6b4f8d40854b22ae85c4d2a09d578a::CHAIN-SPAN-ID-5e6b4f8d40854b22ae85c4d2a09d578a
+2026-11-28 16:57:30.461  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.461  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.461  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 4ef778840e6e42f1a9c216864c6f967f-START
+2026-11-28 16:57:30.461  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-4ef778840e6e42f1a9c216864c6f967f::CHAIN-SPAN-ID-4ef778840e6e42f1a9c216864c6f967f
+2026-11-28 16:57:30.462  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:57:30 CST 2026
+2026-11-28 16:57:30.462  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:57:30.462  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => feaabbf1a10c4dc98c7a724e2d086dcc-START
+2026-11-28 16:57:30.462  INFO 4972 --- [o-30845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-feaabbf1a10c4dc98c7a724e2d086dcc::CHAIN-SPAN-ID-feaabbf1a10c4dc98c7a724e2d086dcc

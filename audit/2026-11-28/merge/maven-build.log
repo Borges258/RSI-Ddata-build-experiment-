@@ -1,0 +1,367 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.horsecoder.common.whuTalent:core-domain:jar:1.0.0
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 77, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.horsecoder.common.whuTalent:core-flow-domain:jar:1.0.0
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 84, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] dataTesting-core                                                   [pom]
+[INFO] core-common                                                        [jar]
+[INFO] core-domain                                                        [jar]
+[INFO] core-integration                                                   [jar]
+[INFO] core-dal                                                           [jar]
+[INFO] core-core                                                          [jar]
+[INFO] core-flow-common                                                   [jar]
+[INFO] core-flow-domain                                                   [jar]
+[INFO] core-flow                                                          [jar]
+[INFO] core-web                                                           [jar]
+[INFO] core-starter                                                       [jar]
+[INFO] core-test                                                          [jar]
+[INFO] 
+[INFO] ----------------< com.horsecoder.common.whuTalent:core >----------------
+[INFO] Building dataTesting-core 1.0.0                                   [1/12]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-common >-------------
+[INFO] Building core-common 1.0.0                                        [2/12]
+[INFO]   from core-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-common ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-common ---
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-domain >-------------
+[INFO] Building core-domain 1.0.0                                        [3/12]
+[INFO]   from core-domain\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ core-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ core-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ core-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ core-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ core-domain ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ core-domain ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] 
+[INFO] >>> source:3.0.1:jar (attach-sources) > generate-sources @ core-domain >>>
+[INFO] 
+[INFO] <<< source:3.0.1:jar (attach-sources) < generate-sources @ core-domain <<<
+[INFO] 
+[INFO] 
+[INFO] --- source:3.0.1:jar (attach-sources) @ core-domain ---
+[INFO] No sources in project. Archive not created.
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-integration >----------
+[INFO] Building core-integration 1.0.0                                   [4/12]
+[INFO]   from core-integration\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-integration ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-integration ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 2 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-integration ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-integration ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-integration ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-integration ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\target\core-integration-1.0.0.jar
+[INFO] 
+[INFO] --------------< com.horsecoder.common.whuTalent:core-dal >--------------
+[INFO] Building core-dal 1.0.0                                           [5/12]
+[INFO]   from core-dal\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-dal ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-dal ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-dal ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-dal ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-dal ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-dal ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-core >--------------
+[INFO] Building core-core 1.0.0                                          [6/12]
+[INFO]   from core-core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-core ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-core ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-core ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-flow-common >----------
+[INFO] Building core-flow-common 1.0.0                                   [7/12]
+[INFO]   from core-flow-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow-common ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-flow-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-flow-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-flow-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-flow-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-flow-common ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-flow-common ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-flow-domain >----------
+[INFO] Building core-flow-domain 1.0.0                                   [8/12]
+[INFO]   from core-flow-domain\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\main\resources
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ core-flow-domain ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ core-flow-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ core-flow-domain ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ core-flow-domain ---
+[INFO] 
+[INFO] >>> source:3.0.1:jar (attach-sources) > generate-sources @ core-flow-domain >>>
+[INFO] 
+[INFO] <<< source:3.0.1:jar (attach-sources) < generate-sources @ core-flow-domain <<<
+[INFO] 
+[INFO] 
+[INFO] --- source:3.0.1:jar (attach-sources) @ core-flow-domain ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\target\core-flow-domain-1.0.0-sources.jar
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-flow >--------------
+[INFO] Building core-flow 1.0.0                                          [9/12]
+[INFO]   from core-flow\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow ---
+[INFO] Writing META-INF/maven/remote-resources.xml descriptor with 24 entries
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-flow ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Copying 24 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-flow ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 35 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-flow ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-flow ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-flow ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-flow ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\target\core-flow-1.0.0.jar
+[INFO] 
+[INFO] --------------< com.horsecoder.common.whuTalent:core-web >--------------
+[INFO] Building core-web 1.0.0                                          [10/12]
+[INFO]   from core-web\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-web ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-web ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-web ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-web ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-web ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-web ---
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-starter >------------
+[INFO] Building core-starter 1.0.0                                      [11/12]
+[INFO]   from core-starter\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- remote-resources:1.6.0:process (default) @ core-starter ---
+[INFO] Preparing remote bundle com.horsecoder.common.whuTalent:core-flow:1.0.0
+[INFO] Preparing remote bundle com.horsecoder.common.whuTalent:core-flow-common:1.0.0
+[INFO] Copying 24 resources from 1 bundle.
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-starter ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 0 resource
+[INFO] Copying 25 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-starter ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-starter ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\src\test\resources
+[INFO] Copying 25 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-starter ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-starter ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-starter ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target\core-starter-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:2.1.9.RELEASE:repackage (repackage) @ core-starter ---
+[INFO] Attaching repackaged archive F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target\core-starter-1.0.0-executable.jar with classifier executable
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-test >--------------
+[INFO] Building core-test 1.0.0                                         [12/12]
+[INFO]   from core-test\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-test ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-test ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-test ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-test ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-test ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-test ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for dataTesting-core 1.0.0:
+[INFO] 
+[INFO] dataTesting-core ................................... SUCCESS [  0.000 s]
+[INFO] core-common ........................................ SUCCESS [  0.872 s]
+[INFO] core-domain ........................................ SUCCESS [  0.863 s]
+[INFO] core-integration ................................... SUCCESS [  1.332 s]
+[INFO] core-dal ........................................... SUCCESS [  0.094 s]
+[INFO] core-core .......................................... SUCCESS [  0.115 s]
+[INFO] core-flow-common ................................... SUCCESS [  0.174 s]
+[INFO] core-flow-domain ................................... SUCCESS [  0.224 s]
+[INFO] core-flow .......................................... SUCCESS [  1.684 s]
+[INFO] core-web ........................................... SUCCESS [  0.120 s]
+[INFO] core-starter ....................................... SUCCESS [  0.706 s]
+[INFO] core-test .......................................... SUCCESS [  0.149 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.494 s
+[INFO] Finished at: 2026-11-28T16:02:17+08:00
+[INFO] ------------------------------------------------------------------------

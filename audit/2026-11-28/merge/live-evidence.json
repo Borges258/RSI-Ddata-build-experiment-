@@ -1,0 +1,79 @@
+{
+  "endpoint": "http://127.0.0.1:3000/dataTesting-core/api/engine/flow",
+  "outerFlow": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+  "taskFlow": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+  "status": "SUCCEEDED",
+  "completed": true,
+  "conds": [
+    [
+      1,
+      1,
+      100
+    ]
+  ],
+  "stages": [
+    "WHERE_CONDITION_EXTRACT",
+    "WHERE_MULTI_CONDITION_EXTRACT",
+    "WHERE_COMPLETENESS_CHECK",
+    "WHERE_COLUMN_MATCH",
+    "WHERE_OPERATOR_RECOGNIZE",
+    "WHERE_VALUE_EXTRACT",
+    "WHERE_SCHEMA_VALUE_MATCH",
+    "WHERE_VALUE_NORMALIZE",
+    "WHERE_CONDITION_VALIDATE",
+    "WHERE_CONDITION_ASSEMBLE"
+  ],
+  "calls": [
+    {
+      "stage": "WHERE_CONDITION_EXTRACT",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "prompt_tokens": 7894,
+        "completion_tokens": 17,
+        "total_tokens": 7911,
+        "prompt_tokens_details": {
+          "cached_tokens": 4224
+        }
+      }
+    },
+    {
+      "stage": "WHERE_COLUMN_MATCH",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "prompt_tokens": 7924,
+        "completion_tokens": 38,
+        "total_tokens": 7962,
+        "prompt_tokens_details": {
+          "cached_tokens": 7680
+        }
+      }
+    },
+    {
+      "stage": "WHERE_OPERATOR_RECOGNIZE",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "prompt_tokens": 7986,
+        "completion_tokens": 10,
+        "total_tokens": 7996,
+        "prompt_tokens_details": {
+          "cached_tokens": 7680
+        }
+      }
+    },
+    {
+      "stage": "WHERE_VALUE_EXTRACT",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "prompt_tokens": 7937,
+        "completion_tokens": 9,
+        "total_tokens": 7946,
+        "prompt_tokens_details": {
+          "cached_tokens": 4224
+        }
+      }
+    }
+  ],
+  "elapsedMs": 9643,
+  "database": "real local MariaDB 10.2.11; official transactional controller",
+  "standalone18086Used": false
+}

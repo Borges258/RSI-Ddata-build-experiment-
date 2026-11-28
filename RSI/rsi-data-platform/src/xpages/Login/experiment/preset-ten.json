@@ -1,0 +1,1659 @@
+{
+  "id": "wikisql-where-historical-success-ten-types-v1",
+  "arm": "E3",
+  "expectedModel": "gpt-5.6-sol",
+  "selection": "Ten distinct WHERE shapes; historical E3 safe completion, strict gold match and selected-row match; unchanged current gold",
+  "sourceSha256": {
+    "dataset/WikiSQL_Where/data/test.jsonl": "9a5f2e2901a7964c09f39d73223dad96bfc303d66b23ff8e0bc1472e4b587f1a",
+    "dataset/WikiSQL_Where/data/test.tables.jsonl": "3f89e6c626961c12d806dfa28a5c3be2f8a648460a4286c9cd36bd30b2aa0b48"
+  },
+  "historyEvaluation": {
+    "path": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/evaluated.jsonl",
+    "sha256": "7ecff5b176269020ab07e71f0af580cc218506876e39104e6c925cb57258fa79"
+  },
+  "samples": [
+    {
+      "position": 1,
+      "exampleId": "test:1:1-11827596-2",
+      "question": "who is the music director for the song \"jekhanete jaai ami 1\"?",
+      "tableId": "1-11827596-2",
+      "goldSql": {
+        "sel": 4,
+        "conds": [
+          [
+            1,
+            0,
+            "\"Jekhanete Jaai Ami 1\""
+          ]
+        ],
+        "agg": 0
+      },
+      "questionType": "单文本等值",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/001.json",
+        "recordSha256": "e0aeeb03df5ef8fbeefa5e61519cb9db41640ceb5e42e202f3c230400c2c32b1",
+        "exampleId": "test:354:1-11827596-2",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 14,
+      "exampleId": "test:14:1-14977252-2",
+      "question": "Name the jury of 10 points",
+      "tableId": "1-14977252-2",
+      "goldSql": {
+        "sel": 5,
+        "conds": [
+          [
+            4,
+            0,
+            10
+          ]
+        ],
+        "agg": 0
+      },
+      "questionType": "单数值等值",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/016.json",
+        "recordSha256": "57fe680927a10b9b736b242f77e9db59ec2be15c801928f666380fb00d249a5a",
+        "exampleId": "test:1160:1-14977252-2",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 204,
+      "exampleId": "test:204:2-1859-1",
+      "question": "Which 2009 has a 2012 larger than 9,265?",
+      "tableId": "2-1859-1",
+      "goldSql": {
+        "sel": 3,
+        "conds": [
+          [
+            0,
+            1,
+            "9,265"
+          ]
+        ],
+        "agg": 1
+      },
+      "questionType": "单条件大于",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/240.json",
+        "recordSha256": "9eb3407fa788e18538282b232554594abe532641d168ab7a4c4700589e6af514",
+        "exampleId": "test:13432:2-1859-1",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 117,
+      "exampleId": "test:117:2-169523-2",
+      "question": "Round 3 with less than 54 for Round 4?",
+      "tableId": "2-169523-2",
+      "goldSql": {
+        "sel": 3,
+        "conds": [
+          [
+            4,
+            2,
+            "54"
+          ]
+        ],
+        "agg": 0
+      },
+      "questionType": "单条件小于",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/127.json",
+        "recordSha256": "0f571d588e8c26f67705afff9a74abd0d648cb999efe5741dcc7b42c19d67cf8",
+        "exampleId": "test:9286:2-169523-2",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 12,
+      "exampleId": "test:12:1-14242137-4",
+      "question": "Name the oberliga for where tsv 1860 munich and borussia neunkirchen",
+      "tableId": "1-14242137-4",
+      "goldSql": {
+        "sel": 3,
+        "conds": [
+          [
+            1,
+            0,
+            "TSV 1860 Munich"
+          ],
+          [
+            4,
+            0,
+            "Borussia Neunkirchen"
+          ]
+        ],
+        "agg": 0
+      },
+      "questionType": "双文本等值",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/014.json",
+        "recordSha256": "60f201c6976006550d243a4201a05bc290b90884713aef92f643f28030ca916b",
+        "exampleId": "test:969:1-14242137-4",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 188,
+      "exampleId": "test:188:2-10516034-1",
+      "question": "What is the highest number of losses with 23 points and 22 plays?",
+      "tableId": "2-10516034-1",
+      "goldSql": {
+        "sel": 5,
+        "conds": [
+          [
+            2,
+            0,
+            23
+          ],
+          [
+            3,
+            0,
+            22
+          ]
+        ],
+        "agg": 1
+      },
+      "questionType": "双数值等值",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/210.json",
+        "recordSha256": "61b75ed2113948f82148e91c2e965940e2631039e15a98f9530f17980257956d",
+        "exampleId": "test:4884:2-10516034-1",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 196,
+      "exampleId": "test:196:2-17010918-3",
+      "question": "How many Gold for the Nation in Rank 15 with 0 Silver?",
+      "tableId": "2-17010918-3",
+      "goldSql": {
+        "sel": 2,
+        "conds": [
+          [
+            0,
+            0,
+            "15"
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ],
+        "agg": 1
+      },
+      "questionType": "文本与数值等值",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/229.json",
+        "recordSha256": "656362bf9a4096c549471091acf66f3aa4a5b39e849d0b52b96fba2281430c37",
+        "exampleId": "test:9990:2-17010918-3",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 80,
+      "exampleId": "test:80:2-14139408-1",
+      "question": "Which Poles has a Wins larger than 0, and a Podiums smaller than 17?",
+      "tableId": "2-14139408-1",
+      "goldSql": {
+        "sel": 4,
+        "conds": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            17
+          ]
+        ],
+        "agg": 0
+      },
+      "questionType": "大于与小于组合",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/088.json",
+        "recordSha256": "d923918e7686adfc586bdc1e26931dd2a09e086934c100516d4b33505c0f5c30",
+        "exampleId": "test:5473:2-14139408-1",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 292,
+      "exampleId": "test:292:2-15611271-20",
+      "question": "What is the total number of avg/g with a long of 50, a gp-gs of 3-0, and 926 yards?",
+      "tableId": "2-15611271-20",
+      "goldSql": {
+        "sel": 4,
+        "conds": [
+          [
+            3,
+            0,
+            50
+          ],
+          [
+            1,
+            0,
+            "3-0"
+          ],
+          [
+            2,
+            0,
+            926
+          ]
+        ],
+        "agg": 3
+      },
+      "questionType": "三条件等值组合",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/369.json",
+        "recordSha256": "702b4c631beb487ce9f289b8c462022012cf9e601319064821aa0c4e6ebc1157",
+        "exampleId": "test:7092:2-15611271-20",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    },
+    {
+      "position": 212,
+      "exampleId": "test:212:2-12962193-3",
+      "question": "what is the highest top-5 when the top-25 is less than 4, cuts made is more than 3 and wins is 0?",
+      "tableId": "2-12962193-3",
+      "goldSql": {
+        "sel": 2,
+        "conds": [
+          [
+            3,
+            2,
+            4
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "agg": 1
+      },
+      "questionType": "三条件等值与大小比较",
+      "history": {
+        "recordPath": "dataset/WikiSQL_Where_bak/result/formal_where_20261127/E3/257.json",
+        "recordSha256": "d8e8ac7711a85e69807ba690bcc4ce7709b472b5501aceee3a307af5dcabd58e",
+        "exampleId": "test:15870:2-12962193-3",
+        "safe_completed": true,
+        "exact": true,
+        "normalized": true,
+        "where_execution_match": true
+      }
+    }
+  ],
+  "tables": {
+    "1-11827596-2": {
+      "header": [
+        "Year",
+        "Song name",
+        "Film name",
+        "Co-singer",
+        "Music director",
+        "Lyricist",
+        "Language"
+      ],
+      "page_title": "Hemlata",
+      "types": [
+        "real",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "id": "1-11827596-2",
+      "section_title": "2000s",
+      "caption": "2000s",
+      "rows": [
+        [
+          2000,
+          "\"Man Saari Umar\"",
+          "Ganga Kare Insaaf",
+          "Solo",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Bhojpuri"
+        ],
+        [
+          1999,
+          "\"Shono Chandannagare\"",
+          "Tomay Pabo Bole",
+          "Bappi Lahiri",
+          "Bappi Lahiri",
+          "Pulak Bandopadhyay",
+          "Bengali"
+        ],
+        [
+          1997,
+          "\"Dekho Ji\"",
+          "Mohabbat Kya Hai",
+          "Vinod Rathod",
+          "Rajan Bawa",
+          "Rajan Bawa",
+          "Hindi"
+        ],
+        [
+          1997,
+          "\"Bigadi Ke Banane Mein\"",
+          "Shaan-e-khwaja – 2",
+          "Solo",
+          "Mami Bhachu",
+          "Anwar Farrukhabadi",
+          "Urdu"
+        ],
+        [
+          1995,
+          "\"Shyam Baba\"",
+          "Kalyug Ke Avtaar",
+          "Mohammad Aziz",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1995,
+          "\"Saj Ke Aayi\"",
+          "Parbatiya Banal Panditayain Bitiya Bhail",
+          "Usha Mangeshkar",
+          "Chitragupta",
+          "Anjaan",
+          "Bhojpuri"
+        ],
+        [
+          1995,
+          "\"Jekhanete Jaai Ami 1\"",
+          "Bhagya Debata",
+          "Abhijeet",
+          "Madhu Burman",
+          "Pulak Bandopadhyay",
+          "Bengali"
+        ],
+        [
+          1995,
+          "\"Jekhanete Jaai Ami 2\"",
+          "Bhagya Debata",
+          "Solo",
+          "Madhu Burman",
+          "Pulak Bandopadhyay",
+          "Bengali"
+        ],
+        [
+          1995,
+          "\"E Raat Jeno Kichhu Balte Chay\"",
+          "Bhagya Debata",
+          "Udit Narayan",
+          "Madhu Burman",
+          "Pulak Bandopadhyay",
+          "Bengali"
+        ],
+        [
+          1995,
+          "\"Rimjhim Rimjhim\"",
+          "Tera Dukh Mera Dukh",
+          "Suresh Wadkar",
+          "Rajan-Arvind",
+          "Rajan",
+          "Hindi"
+        ],
+        [
+          1995,
+          "\"Itni Khushiyaan Jaaneman\"",
+          "Tera Dukh Mera Dukh",
+          "Vinod Rathod",
+          "Rajan-Arvind",
+          "Rajan",
+          "Hindi"
+        ],
+        [
+          1995,
+          "\"Tera Dukh Mera Dukh (female)\"",
+          "Tera Dukh Mera Dukh",
+          "Solo",
+          "Rajan-Arvind",
+          "Rajan",
+          "Hindi"
+        ],
+        [
+          1994,
+          "\"Jitani Door Nayan Se Sapna\"",
+          "Kokh",
+          "Solo",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1993,
+          "\"Sun Re Sajjan\", \"Hai Main Hairat Mein Pad Gayi\"",
+          "Kaal Bhairav",
+          "K. J. Yesudas",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1993,
+          "\"Main Hun Misri Ki Rani\"",
+          "Jaan Pe Khelkar",
+          "Suresh Wadkar , Mohammad Aziz",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1993,
+          "\"Mera Wada Hua\"",
+          "Jaan Pe Khelkar",
+          "Suresh Wadkar",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1993,
+          "\"Chod Desh Chali\"",
+          "Gouri",
+          "Solo",
+          "Jugal Kishore-Tilak Raj",
+          "Kusum Joshi",
+          "Rajasthani"
+        ],
+        [
+          1993,
+          "\"Savan Aayo Re\"",
+          "Gouri",
+          "Jayshri Shivram",
+          "Jugal Kishore – Tilak Raj",
+          "Kusum Joshi",
+          "Rajasthani"
+        ],
+        [
+          1992,
+          "\"Aey Sanam Ye Bataa\"",
+          "Rajoo Dada",
+          "Suresh Wadkar",
+          "Usha Khanna",
+          "Sajan Dehlvi",
+          "Hindi"
+        ],
+        [
+          1992,
+          "\"Aaj Hum Aapke Makaan Main Hain\"",
+          "Rajoo Dada",
+          "Manhar Udhas",
+          "Usha Khanna",
+          "Asad Bhopali",
+          "Hindi"
+        ],
+        [
+          1992,
+          "\"Meri Khushi Ko Loota Nazar Se Ghira Diya\"",
+          "Rajoo Dada",
+          "Solo",
+          "Usha Khanna",
+          "Sajan Dehlvi",
+          "Hindi"
+        ],
+        [
+          1991,
+          "\"Haath Ki Safai Ka\"",
+          "Princess From Kathmandu",
+          "Suresh Wadkar",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1991,
+          "\"Sakhi Re Main To\"",
+          "Pyar Ka Sawan",
+          "Anup Jalota",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ],
+        [
+          1991,
+          "\"Neele Neele Neel Gagan\"",
+          "Prem Daan",
+          "Vivek Sharma",
+          "Ravindra Jain",
+          "Ravindra Jain",
+          "Hindi"
+        ]
+      ],
+      "name": "table_11827596_2"
+    },
+    "1-14977252-2": {
+      "id": "1-14977252-2",
+      "header": [
+        "Draw",
+        "Artist",
+        "Song",
+        "Televote",
+        "Points",
+        "Professional Jury",
+        "TRM Committee",
+        "Total",
+        "Place"
+      ],
+      "types": [
+        "real",
+        "text",
+        "text",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "rows": [
+        [
+          1,
+          "Liusia Znamensky",
+          "\"Don't deceive my heart\"",
+          410,
+          0,
+          3,
+          2,
+          5,
+          11
+        ],
+        [
+          2,
+          "Elena Dermidjean",
+          "\"Living creatures\"",
+          1350,
+          7,
+          5,
+          10,
+          22,
+          5
+        ],
+        [
+          3,
+          "Scroom",
+          "\"Jane\"",
+          458,
+          0,
+          1,
+          4,
+          5,
+          12
+        ],
+        [
+          4,
+          "Galina Scoda",
+          "\"Your own vision\"",
+          1329,
+          6,
+          6,
+          12,
+          24,
+          4
+        ],
+        [
+          5,
+          "Dana Marchitan",
+          "\"Your name\"",
+          1223,
+          5,
+          4,
+          3,
+          12,
+          8
+        ],
+        [
+          6,
+          "Jay Mon",
+          "\"Point of view\"",
+          773,
+          2,
+          2,
+          6,
+          10,
+          9
+        ],
+        [
+          7,
+          "Catrina Pislaru",
+          "\"Dance with me\"",
+          644,
+          1,
+          7,
+          5,
+          13,
+          7
+        ],
+        [
+          8,
+          "Cristina Rujitcaia",
+          "\"You make me feel crazy\"",
+          829,
+          3,
+          3,
+          2,
+          8,
+          10
+        ],
+        [
+          9,
+          "Geta Burlacu",
+          "\" A Century of Love \"",
+          4293,
+          10,
+          12,
+          8,
+          30,
+          1
+        ],
+        [
+          10,
+          "Edict",
+          "\"I believe\"",
+          1124,
+          4,
+          6,
+          7,
+          17,
+          6
+        ],
+        [
+          11,
+          "Alexa",
+          "\"We are one\"",
+          7665,
+          12,
+          8,
+          7,
+          27,
+          3
+        ]
+      ],
+      "name": "table_14977252_2"
+    },
+    "2-1859-1": {
+      "header": [
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008"
+      ],
+      "page_title": "Arizona State University",
+      "types": [
+        "real",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 1859,
+      "id": "2-1859-1",
+      "section_title": "Admissions",
+      "rows": [
+        [
+          "30,696",
+          "29,722",
+          "29,785",
+          "28,304",
+          "27,089"
+        ],
+        [
+          "26,986",
+          "26,452",
+          "25,795",
+          "25,616",
+          "24,473"
+        ],
+        [
+          "87.9",
+          "88.9",
+          "86.6",
+          "90.5",
+          "90.3"
+        ],
+        [
+          "9,265",
+          "9,254",
+          "9,544",
+          "9,344",
+          "9,707"
+        ],
+        [
+          "3.42",
+          "3.41",
+          "3.39",
+          "3.38",
+          "3.41"
+        ]
+      ],
+      "caption": "Admissions"
+    },
+    "2-169523-2": {
+      "header": [
+        "City",
+        "Round 1",
+        "Round 2",
+        "Round 3",
+        "Round 4"
+      ],
+      "page_title": "Bids for the 2012 Summer Olympics",
+      "types": [
+        "text",
+        "real",
+        "text",
+        "text",
+        "text"
+      ],
+      "page_id": 169523,
+      "id": "2-169523-2",
+      "section_title": "Final selection process",
+      "rows": [
+        [
+          "London",
+          "22",
+          "27",
+          "39",
+          "54"
+        ],
+        [
+          "Paris",
+          "21",
+          "25",
+          "33",
+          "50"
+        ],
+        [
+          "Madrid",
+          "20",
+          "32",
+          "31",
+          "—"
+        ],
+        [
+          "New York City",
+          "19",
+          "16",
+          "—",
+          "—"
+        ],
+        [
+          "Moscow",
+          "15",
+          "—",
+          "—",
+          "—"
+        ]
+      ],
+      "caption": "2012 Host City Election – ballot results"
+    },
+    "1-14242137-4": {
+      "header": [
+        "Season",
+        "Oberliga Bayern",
+        "Oberliga Hessen",
+        "Oberliga Baden-Württemberg",
+        "Oberliga Südwest"
+      ],
+      "page_title": "Promotion to the 2. Bundesliga",
+      "types": [
+        "text",
+        "text",
+        "text",
+        "text",
+        "text"
+      ],
+      "id": "1-14242137-4",
+      "section_title": "Southern Germany 1982-94",
+      "caption": "Southern Germany 1982-94",
+      "rows": [
+        [
+          "1981-82",
+          "FC Augsburg",
+          "FSV Frankfurt",
+          "SSV Ulm 1846",
+          "FC Homburg"
+        ],
+        [
+          "1982-83",
+          "SpVgg Unterhaching",
+          "VfR Oli Bürstadt",
+          "SSV Ulm 1846",
+          "1. FC Saarbrücken"
+        ],
+        [
+          "1983-84",
+          "TSV 1860 Munich",
+          "VfR Oli Bürstadt",
+          "Freiburger FC",
+          "FC Homburg"
+        ],
+        [
+          "1984-85",
+          "SpVgg Bayreuth",
+          "Viktoria Aschaffenburg",
+          "SV Sandhausen",
+          "FSV Salmrohr"
+        ],
+        [
+          "1985-86",
+          "TSV 1860 Munich",
+          "Kickers Offenbach",
+          "SSV Ulm 1846",
+          "FSV Salmrohr"
+        ],
+        [
+          "1986-87",
+          "SpVgg Bayreuth",
+          "Kickers Offenbach",
+          "SV Sandhausen",
+          "Eintracht Trier"
+        ],
+        [
+          "1987-88",
+          "SpVgg Unterhaching",
+          "Viktoria Aschaffenburg",
+          "FV 09 Weinheim",
+          "FSV Mainz 05"
+        ],
+        [
+          "1988-89",
+          "SpVgg Unterhaching",
+          "Hessen Kassel",
+          "SSV Reutlingen",
+          "SV Edenkoben"
+        ],
+        [
+          "1989-90",
+          "FC Schweinfurt 05",
+          "Rot-Weiß Frankfurt",
+          "SSV Reutlingen",
+          "FSV Mainz 05"
+        ],
+        [
+          "1990-91",
+          "TSV 1860 Munich",
+          "Hessen Kassel",
+          "1. FC Pforzheim",
+          "Borussia Neunkirchen"
+        ],
+        [
+          "1991-92",
+          "SpVgg Unterhaching",
+          "Viktoria Aschaffenburg",
+          "SSV Reutlingen",
+          "FSV Salmrohr"
+        ],
+        [
+          "1992-93",
+          "TSV 1860 Munich",
+          "Kickers Offenbach",
+          "SSV Ulm 1846",
+          "Eintracht Trier"
+        ]
+      ],
+      "name": "table_14242137_4"
+    },
+    "2-10516034-1": {
+      "header": [
+        "Place",
+        "Team",
+        "Points",
+        "Played",
+        "Drawn",
+        "Lost",
+        "Goals For",
+        "Goals Against"
+      ],
+      "page_title": "Libyan Premier League 1968–69",
+      "types": [
+        "real",
+        "text",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 10516034,
+      "id": "2-10516034-1",
+      "section_title": "Classification",
+      "rows": [
+        [
+          "1.",
+          "Al Ittihad",
+          "35",
+          "22",
+          "5",
+          "1",
+          "45",
+          "13"
+        ],
+        [
+          "2.",
+          "Al Ahly Benghazi",
+          "34",
+          "22",
+          "4",
+          "3",
+          "51",
+          "12"
+        ],
+        [
+          "3.",
+          "Al Ahly Tripoli",
+          "30",
+          "22",
+          "4",
+          "5",
+          "49",
+          "23"
+        ],
+        [
+          "4.",
+          "Al Najma",
+          "30",
+          "22",
+          "8",
+          "3",
+          "42",
+          "23"
+        ],
+        [
+          "5.",
+          "Al Hilal",
+          "30",
+          "22",
+          "8",
+          "3",
+          "37",
+          "20"
+        ],
+        [
+          "6.",
+          "Al Shorta",
+          "23",
+          "22",
+          "7",
+          "7",
+          "35",
+          "23"
+        ],
+        [
+          "7.",
+          "Al Madina",
+          "21",
+          "22",
+          "3",
+          "10",
+          "40",
+          "34"
+        ],
+        [
+          "8.",
+          "Al Afriqi",
+          "20",
+          "22",
+          "6",
+          "9",
+          "36",
+          "34"
+        ],
+        [
+          "9.",
+          "Darnes",
+          "20",
+          "22",
+          "4",
+          "10",
+          "38",
+          "37"
+        ],
+        [
+          "10.",
+          "Al Wahda",
+          "15",
+          "22",
+          "3",
+          "13",
+          "36",
+          "43"
+        ],
+        [
+          "11.",
+          "Al Nahtha",
+          "5",
+          "22",
+          "1",
+          "19",
+          "14",
+          "92"
+        ],
+        [
+          "12.",
+          "Al Qurthabia",
+          "1",
+          "22",
+          "1",
+          "21",
+          "27",
+          "96"
+        ]
+      ],
+      "caption": "Classification"
+    },
+    "2-17010918-3": {
+      "header": [
+        "Rank",
+        "Nation",
+        "Gold",
+        "Silver",
+        "Bronze",
+        "Total"
+      ],
+      "page_title": "2005 World Taekwondo Championships",
+      "types": [
+        "text",
+        "text",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 17010918,
+      "id": "2-17010918-3",
+      "section_title": "Medal table",
+      "rows": [
+        [
+          "1",
+          "South Korea",
+          "7",
+          "3",
+          "2",
+          "12"
+        ],
+        [
+          "2",
+          "United States",
+          "3",
+          "0",
+          "1",
+          "4"
+        ],
+        [
+          "3",
+          "Spain",
+          "2",
+          "2",
+          "4",
+          "8"
+        ],
+        [
+          "4",
+          "Iran",
+          "1",
+          "3",
+          "1",
+          "5"
+        ],
+        [
+          "5",
+          "Brazil",
+          "1",
+          "1",
+          "0",
+          "2"
+        ],
+        [
+          "6",
+          "China",
+          "1",
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "6",
+          "Mexico",
+          "1",
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "8",
+          "France",
+          "0",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "8",
+          "Russia",
+          "0",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "8",
+          "Turkey",
+          "0",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "11",
+          "Chinese Taipei",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "11",
+          "Great Britain",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "11",
+          "Morocco",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "11",
+          "Puerto Rico",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "15",
+          "Australia",
+          "0",
+          "0",
+          "2",
+          "2"
+        ],
+        [
+          "15",
+          "Canada",
+          "0",
+          "0",
+          "2",
+          "2"
+        ],
+        [
+          "15",
+          "Thailand",
+          "0",
+          "0",
+          "2",
+          "2"
+        ],
+        [
+          "18",
+          "Austria",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Belgium",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Croatia",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Cuba",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Egypt",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Germany",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Israel",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Italy",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Japan",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Netherlands",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Senegal",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Venezuela",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "18",
+          "Vietnam",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "Total",
+          "Total",
+          "16",
+          "16",
+          "32",
+          "64"
+        ]
+      ],
+      "caption": "Medal table"
+    },
+    "2-14139408-1": {
+      "header": [
+        "Season",
+        "Races",
+        "Wins",
+        "Podiums",
+        "Poles",
+        "Fastest Laps"
+      ],
+      "page_title": "Simone Corsi",
+      "types": [
+        "text",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 14139408,
+      "id": "2-14139408-1",
+      "section_title": "By seasons and teams",
+      "rows": [
+        [
+          "2002",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2003",
+          "14",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2004",
+          "16",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "2005",
+          "16",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2006",
+          "14",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2007",
+          "17",
+          "1",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2008",
+          "17",
+          "4",
+          "7",
+          "3",
+          "2"
+        ],
+        [
+          "2009",
+          "16",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2010",
+          "17",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2011",
+          "17",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2012",
+          "17",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "2013",
+          "16",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "Total",
+          "178",
+          "5",
+          "17",
+          "4",
+          "2"
+        ]
+      ],
+      "caption": "By seasons and teams"
+    },
+    "2-15611271-20": {
+      "header": [
+        "Name",
+        "GP-GS",
+        "Yards",
+        "Long",
+        "Avg/G"
+      ],
+      "page_title": "2008 Virginia Tech Hokies football team",
+      "types": [
+        "text",
+        "text",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 15611271,
+      "id": "2-15611271-20",
+      "section_title": "Rushing",
+      "rows": [
+        [
+          "Darren Evans",
+          "3-0",
+          "926",
+          "50",
+          "84.2"
+        ],
+        [
+          "Tyrod Taylor",
+          "7-4",
+          "524",
+          "50",
+          "61.6"
+        ],
+        [
+          "Kenny Lewis",
+          "3-3",
+          "199",
+          "24",
+          "39.8"
+        ],
+        [
+          "Jahre Cheeseman",
+          "2-0",
+          "21",
+          "12",
+          "10.5"
+        ],
+        [
+          "Dustin Pickle",
+          "3-0",
+          "18",
+          "8",
+          "6.0"
+        ],
+        [
+          "Josh Oglesby",
+          "2-0",
+          "7",
+          "5",
+          "3.5"
+        ],
+        [
+          "Greg Boone",
+          "3-3",
+          "4",
+          "3",
+          "1.3"
+        ],
+        [
+          "Sean Glennon",
+          "2-2",
+          "2",
+          "8",
+          "1.0"
+        ],
+        [
+          "Kenny Jefferson",
+          "3-0",
+          "2",
+          "2",
+          "0.7"
+        ],
+        [
+          "Total",
+          "3",
+          "564",
+          "50",
+          "188.0"
+        ],
+        [
+          "Opponents",
+          "3",
+          "470",
+          "36",
+          "156.7"
+        ]
+      ],
+      "caption": "Rushing"
+    },
+    "2-12962193-3": {
+      "header": [
+        "Tournament",
+        "Wins",
+        "Top-5",
+        "Top-25",
+        "Events",
+        "Cuts made"
+      ],
+      "page_title": "Ross Fisher",
+      "types": [
+        "text",
+        "real",
+        "real",
+        "real",
+        "real",
+        "real"
+      ],
+      "page_id": 12962193,
+      "id": "2-12962193-3",
+      "section_title": "Summary",
+      "rows": [
+        [
+          "Masters Tournament",
+          "0",
+          "0",
+          "1",
+          "4",
+          "3"
+        ],
+        [
+          "U.S. Open",
+          "0",
+          "1",
+          "1",
+          "3",
+          "1"
+        ],
+        [
+          "The Open Championship",
+          "0",
+          "0",
+          "1",
+          "6",
+          "4"
+        ],
+        [
+          "PGA Championship",
+          "0",
+          "0",
+          "1",
+          "4",
+          "2"
+        ],
+        [
+          "Totals",
+          "0",
+          "1",
+          "4",
+          "17",
+          "10"
+        ]
+      ],
+      "caption": "Summary"
+    }
+  }
+}

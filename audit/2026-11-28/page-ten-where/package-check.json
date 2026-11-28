@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "baseZipSha256Verified": true,
+  "sourceHashesVerifiedDuringWrite": true,
+  "backendAndRuntimesInheritedUnchanged": true,
+  "originalPageExperimentSourceIncluded": true,
+  "credentialsIncluded": false,
+  "historicalPredictionsIncluded": false,
+  "realModelCalls": 0,
+  "realInferenceQualityVerified": false,
+  "zip": "F:\\Agent_LAB\\delivery\\RSI-WhereTen-Windows-x64.zip",
+  "bytes": 347430440,
+  "entries": 55375,
+  "sha256": "2bf38f6786effec3e13672bec6e5cd7ceb30125711500b65560a8632adbc6523",
+  "crcVerified": true,
+  "sourceFilesVerified": 274
+}

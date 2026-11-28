@@ -1,0 +1,39 @@
+{
+  "backendAlone": {
+    "modelCalls": 0,
+    "officialFlowResult": "5.0",
+    "health": "READY",
+    "frontendAbsent": true,
+    "sourceBuild": "mvn clean verify PASS"
+  },
+  "frontendAlone": {
+    "result": "PASS",
+    "backendAbsent": true,
+    "pageStatus": 200,
+    "runButtonPresent": true,
+    "svgCount": 4,
+    "pageErrors": [],
+    "runButtonClicked": false,
+    "realModelCalls": 0,
+    "browser": "158.0.4370.45"
+  },
+  "bothComponents": {
+    "officialFlowResult": "5.0",
+    "route": "/dataTesting-core/api/engine/flow -> /api/engine/flow -> FLOW_RUN",
+    "modelCalls": 0,
+    "proxyHealth": "READY"
+  },
+  "historicalFilesUnchanged": 2914,
+  "sourceBuildAfterAllFreezeInputsEmbedded": "PASS",
+  "finalListeningPorts": {
+    "3000": false,
+    "30845": false,
+    "40846": false,
+    "31845": false
+  },
+  "realModelCalls": 0,
+  "formalExperimentsStarted": 0,
+  "gitMutations": 0,
+  "localDependencyLinksVerified": 2062,
+  "relocatedShimVersionCheck": "Next.js v16.2.6 PASS"
+}

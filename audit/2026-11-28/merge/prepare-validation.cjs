@@ -1,0 +1,15 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const Module = require('node:module');
+const root = path.resolve(__dirname,'../../..');
+const runtime = path.join(root,'RSI/rsi-data-spring-boot/core-starter/target/where-audit-runtime');
+const savedRuntime = path.join(__dirname,'runtime');
+if (!fs.existsSync(savedRuntime)) fs.cpSync(runtime,savedRuntime,{recursive:true});
+const platform = path.join(root,'RSI/rsi-data-platform');
+const ts = require(path.join(platform,'node_modules/typescript'));
+const source = path.join(platform,'src/xpages/Login/test/wikisql_where_knowledge.tsx');
+const compiled = ts.transpileModule(fs.readFileSync(source,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;
+const fixture = new Module(source,module); fixture.filename = source; fixture.paths = Module._nodeModulePaths(path.dirname(source));
+fixture._compile(compiled,source);
+fs.writeFileSync(path.join(__dirname,'knowledge-view.json'),JSON.stringify(fixture.exports.wikisql_where_knowledge));
+console.log('Saved runtime dependencies outside build targets; extracted byte-frozen current knowledge fixture.');

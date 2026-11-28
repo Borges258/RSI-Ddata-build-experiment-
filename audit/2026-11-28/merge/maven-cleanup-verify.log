@@ -1,0 +1,1205 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.horsecoder.common.whuTalent:core-domain:jar:1.0.0
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 77, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.horsecoder.common.whuTalent:core-flow-domain:jar:1.0.0
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 84, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] dataTesting-core                                                   [pom]
+[INFO] core-common                                                        [jar]
+[INFO] core-domain                                                        [jar]
+[INFO] core-integration                                                   [jar]
+[INFO] core-dal                                                           [jar]
+[INFO] core-core                                                          [jar]
+[INFO] core-flow-common                                                   [jar]
+[INFO] core-flow-domain                                                   [jar]
+[INFO] core-flow                                                          [jar]
+[INFO] core-web                                                           [jar]
+[INFO] core-starter                                                       [jar]
+[INFO] core-test                                                          [jar]
+[INFO] 
+[INFO] ----------------< com.horsecoder.common.whuTalent:core >----------------
+[INFO] Building dataTesting-core 1.0.0                                   [1/12]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core ---
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-common >-------------
+[INFO] Building core-common 1.0.0                                        [2/12]
+[INFO]   from core-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-common ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-common\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-common ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-common ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-common\target\core-common-1.0.0.jar
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-domain >-------------
+[INFO] Building core-domain 1.0.0                                        [3/12]
+[INFO]   from core-domain\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ core-domain ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ core-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ core-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ core-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ core-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ core-domain ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ core-domain ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-domain\target\core-domain-1.0.0.jar
+[INFO] 
+[INFO] >>> source:3.0.1:jar (attach-sources) > generate-sources @ core-domain >>>
+[INFO] 
+[INFO] <<< source:3.0.1:jar (attach-sources) < generate-sources @ core-domain <<<
+[INFO] 
+[INFO] 
+[INFO] --- source:3.0.1:jar (attach-sources) @ core-domain ---
+[INFO] No sources in project. Archive not created.
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-integration >----------
+[INFO] Building core-integration 1.0.0                                   [4/12]
+[INFO]   from core-integration\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-integration ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-integration ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-integration ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 2 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-integration ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-integration ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-integration ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-integration ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-integration\target\core-integration-1.0.0.jar
+[INFO] 
+[INFO] --------------< com.horsecoder.common.whuTalent:core-dal >--------------
+[INFO] Building core-dal 1.0.0                                           [5/12]
+[INFO]   from core-dal\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-dal ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-dal ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-dal ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-dal ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-dal ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-dal ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-dal ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-dal\target\core-dal-1.0.0.jar
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-core >--------------
+[INFO] Building core-core 1.0.0                                          [6/12]
+[INFO]   from core-core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-core ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-core ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-core ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-core ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-core ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-core\target\core-core-1.0.0.jar
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-flow-common >----------
+[INFO] Building core-flow-common 1.0.0                                   [7/12]
+[INFO]   from core-flow-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-flow-common ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\target
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow-common ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-flow-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-flow-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-flow-common ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-flow-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-flow-common ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-flow-common ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-common\target\core-flow-common-1.0.0.jar
+[INFO] 
+[INFO] ----------< com.horsecoder.common.whuTalent:core-flow-domain >----------
+[INFO] Building core-flow-domain 1.0.0                                   [8/12]
+[INFO]   from core-flow-domain\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ core-flow-domain ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\target
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\main\resources
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ core-flow-domain ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug target 1.8] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ core-flow-domain ---
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ core-flow-domain ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ core-flow-domain ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ core-flow-domain ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\target\core-flow-domain-1.0.0.jar
+[INFO] 
+[INFO] >>> source:3.0.1:jar (attach-sources) > generate-sources @ core-flow-domain >>>
+[INFO] 
+[INFO] <<< source:3.0.1:jar (attach-sources) < generate-sources @ core-flow-domain <<<
+[INFO] 
+[INFO] 
+[INFO] --- source:3.0.1:jar (attach-sources) @ core-flow-domain ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow-domain\target\core-flow-domain-1.0.0-sources.jar
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-flow >--------------
+[INFO] Building core-flow 1.0.0                                          [9/12]
+[INFO]   from core-flow\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-flow ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\target
+[INFO] 
+[INFO] --- remote-resources:1.6.0:bundle (default) @ core-flow ---
+[INFO] Writing META-INF/maven/remote-resources.xml descriptor with 25 entries
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-flow ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Copying 25 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-flow ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 36 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-flow ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-flow ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-flow ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-flow ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-flow\target\core-flow-1.0.0.jar
+[INFO] 
+[INFO] --------------< com.horsecoder.common.whuTalent:core-web >--------------
+[INFO] Building core-web 1.0.0                                          [10/12]
+[INFO]   from core-web\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-web ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-web ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-web ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 3 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-web ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-web ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-web ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-web ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-web\target\core-web-1.0.0.jar
+[INFO] 
+[INFO] ------------< com.horsecoder.common.whuTalent:core-starter >------------
+[INFO] Building core-starter 1.0.0                                      [11/12]
+[INFO]   from core-starter\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-starter ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target
+[INFO] 
+[INFO] --- remote-resources:1.6.0:process (default) @ core-starter ---
+[INFO] Preparing remote bundle com.horsecoder.common.whuTalent:core-flow:1.0.0
+[INFO] Preparing remote bundle com.horsecoder.common.whuTalent:core-flow-common:1.0.0
+[INFO] Copying 25 resources from 1 bundle.
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-starter ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 4 resources
+[INFO] Copying 0 resource
+[INFO] Copying 25 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-starter ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 4 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target\classes
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-starter ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\src\test\resources
+[INFO] Copying 25 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-starter ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-starter ---
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-starter ---
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target\core-starter-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:2.1.9.RELEASE:repackage (repackage) @ core-starter ---
+[INFO] Attaching repackaged archive F:\Agent_LAB\RSI\rsi-data-spring-boot\core-starter\target\core-starter-1.0.0-executable.jar with classifier executable
+[INFO] 
+[INFO] -------------< com.horsecoder.common.whuTalent:core-test >--------------
+[INFO] Building core-test 1.0.0                                         [12/12]
+[INFO]   from core-test\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ core-test ---
+[INFO] Deleting F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\target
+[INFO] 
+[INFO] --- resources:3.1.0:resources (default-resources) @ core-test ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\src\main\resources
+[INFO] skip non existing resourceDirectory F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ core-test ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ core-test ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ core-test ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 4 source files to F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\target\test-classes
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[3,31] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[4,31] sun.net.spi.nameservice.NameServiceDescriptor���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[3,31] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[4,31] sun.net.spi.nameservice.NameServiceDescriptor���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[3,31] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[4,31] sun.net.spi.nameservice.NameServiceDescriptor���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[3,31] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[4,31] sun.net.spi.nameservice.NameServiceDescriptor���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[10,40] sun.net.spi.nameservice.NameServiceDescriptor���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[10,63] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[WARNING] /F:/Agent_LAB/RSI/rsi-data-spring-boot/core-test/src/test/java/com/horsecoder/common/whuTalent/core/test/starter/dns/DNSNameService.java:[15,12] sun.net.spi.nameservice.NameService���ڲ�ר�� API, ���ܻ���δ�����а���ɾ��
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ core-test ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+16:51:53.558 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating CacheAwareContextLoaderDelegate from class [org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate]
+16:51:53.589 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating BootstrapContext using constructor [public org.springframework.test.context.support.DefaultBootstrapContext(java.lang.Class,org.springframework.test.context.CacheAwareContextLoaderDelegate)]
+16:51:53.601 [main] DEBUG org.springframework.test.context.BootstrapUtils - Instantiating TestContextBootstrapper for test class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest] from class [org.springframework.boot.test.context.SpringBootTestContextBootstrapper]
+16:51:53.609 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest], using SpringBootContextLoader
+16:51:53.611 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest]: class path resource [com/horsecoder/agentlab/whereprior/WhereScaffoldIntegrationTest-context.xml] does not exist
+16:51:53.611 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Did not detect default resource location for test class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest]: class path resource [com/horsecoder/agentlab/whereprior/WhereScaffoldIntegrationTestContext.groovy] does not exist
+16:51:53.611 [main] INFO org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest]: no resource found for suffixes {-context.xml, Context.groovy}.
+16:51:53.643 [main] DEBUG org.springframework.test.context.support.ActiveProfilesUtils - Could not find an 'annotation declaring class' for annotation type [org.springframework.test.context.ActiveProfiles] and class [com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest]
+16:51:53.743 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using TestExecutionListeners: [org.springframework.test.context.web.ServletTestExecutionListener@20bd8be5, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@730d2164, org.springframework.test.context.support.DependencyInjectionTestExecutionListener@24959ca4, org.springframework.test.context.support.DirtiesContextTestExecutionListener@10289886]
+16:51:53.844 [main] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: context [DefaultTestContext@7a220c9a testClass = WhereScaffoldIntegrationTest, testInstance = [null], testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@2421cc4 testClass = WhereScaffoldIntegrationTest, locations = '{}', classes = '{class com.horsecoder.common.whuTalent.core.AppStarter, class com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest$Infrastructure, class com.horsecoder.common.whuTalent.core.AppStarter, class com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest$Infrastructure}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{server.port=31845, spring.profiles.active=dev, eureka.client.enabled=false, spring.cache.type=none, logging.level.com.horsecoder.common.whuTalent=WARN, org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true}', contextCustomizers = set[org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@6aaceffd, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@3af9c5b7, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@21b2e768, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@65b3f4a4], resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map['org.springframework.test.context.web.ServletTestExecutionListener.activateListener' -> false]], class annotated with @DirtiesContext [false] with mode [null].
+16:51:53.844 [main] DEBUG org.springframework.test.context.support.DependencyInjectionTestExecutionListener - Performing dependency injection for test context [[DefaultTestContext@7a220c9a testClass = WhereScaffoldIntegrationTest, testInstance = com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest@1ae8bcbc, testMethod = [null], testException = [null], mergedContextConfiguration = [WebMergedContextConfiguration@2421cc4 testClass = WhereScaffoldIntegrationTest, locations = '{}', classes = '{class com.horsecoder.common.whuTalent.core.AppStarter, class com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest$Infrastructure, class com.horsecoder.common.whuTalent.core.AppStarter, class com.horsecoder.agentlab.whereprior.WhereScaffoldIntegrationTest$Infrastructure}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{server.port=31845, spring.profiles.active=dev, eureka.client.enabled=false, spring.cache.type=none, logging.level.com.horsecoder.common.whuTalent=WARN, org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true}', contextCustomizers = set[org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@6aaceffd, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@3af9c5b7, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@21b2e768, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@65b3f4a4], resourceBasePath = 'src/main/webapp', contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map['org.springframework.test.context.web.ServletTestExecutionListener.activateListener' -> false]]].
+16:51:53.860 [main] DEBUG org.springframework.test.context.support.TestPropertySourceUtils - Adding inlined properties to environment: {spring.jmx.enabled=false, server.port=31845, spring.profiles.active=dev, eureka.client.enabled=false, spring.cache.type=none, logging.level.com.horsecoder.common.whuTalent=WARN, org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true}
+2026-11-28 16:51:54.468  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$87ce84aa] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::        (v2.1.9.RELEASE)
+
+2026-11-28 16:51:54.817  INFO 38672 --- [           main] c.h.a.w.WhereScaffoldIntegrationTest     : The following profiles are active: dev
+2026-11-28 16:51:55.194  WARN 38672 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core.datainterface]' package. Please check your configuration.
+2026-11-28 16:51:55.274  WARN 38672 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.horsecoder.common.whuTalent.core]' package. Please check your configuration.
+2026-11-28 16:51:55.441  INFO 38672 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=5c7e5059-cf92-340e-9297-9eaf84c003c0
+2026-11-28 16:51:55.476  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'cc.eamon.open.flow.spring.config.FlowAutoConfiguration' of type [cc.eamon.open.flow.spring.config.FlowAutoConfiguration$$EnhancerBySpringCGLIB$$39d1b998] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:51:55.476  INFO 38672 --- [           main] cc.eamon.open.flow.core.utils.LogoUtil   : 
+================================================================================================
+		 _____ _     _____        __
+		|  ___| |   / _ \ \      / /
+		| |_  | |  | | | \ \ /\ / / 
+		|  _| | |__| |_| |\ V  V /  
+		|_|   |_____\___/  \_/\_/   
+
+		(^ v ^) Code hard, play harder.
+================================================================================================
+
+2026-11-28 16:51:55.501  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.horsecoder.common.whuTalent.core.flow.domain.FlowEngineFacade' of type [org.springframework.cloud.openfeign.FeignClientFactoryBean] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:51:55.536  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'authAdvice' of type [com.horsecoder.common.whuTalent.core.config.AuthAdvice] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:51:55.553  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$6bb481ad] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:51:55.604  INFO 38672 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$87ce84aa] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-11-28 16:51:55.822  INFO 38672 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 31845 (http)
+2026-11-28 16:51:55.837  INFO 38672 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28 16:51:55.837  INFO 38672 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.26]
+2026-11-28 16:51:55.926  INFO 38672 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28 16:51:55.926  INFO 38672 --- [           main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1106 ms
+2026-11-28 16:51:56.101  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueNormalize] has been found
+2026-11-28 16:51:56.104  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAbs] has been found
+2026-11-28 16:51:56.104  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeAdd] has been found
+2026-11-28 16:51:56.105  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [wherePriorParseFlow] has been found
+2026-11-28 16:51:56.107  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeConcat] has been found
+2026-11-28 16:51:56.109  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeDivide] has been found
+2026-11-28 16:51:56.109  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeIsBlank] has been found
+2026-11-28 16:51:56.111  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeLength] has been found
+2026-11-28 16:51:56.113  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMax] has been found
+2026-11-28 16:51:56.113  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeMultiply] has been found
+2026-11-28 16:51:56.115  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeRun] has been found
+2026-11-28 16:51:56.116  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeSubtract] has been found
+2026-11-28 16:51:56.116  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereColumnMatch] has been found
+2026-11-28 16:51:56.116  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeTrim] has been found
+2026-11-28 16:51:56.116  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereCompletenessCheck] has been found
+2026-11-28 16:51:56.119  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionAssemble] has been found
+2026-11-28 16:51:56.119  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [flowCodeUppercase] has been found
+2026-11-28 16:51:56.121  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionExtract] has been found
+2026-11-28 16:51:56.122  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereConditionValidate] has been found
+2026-11-28 16:51:56.122  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereMultiConditionExtract] has been found
+2026-11-28 16:51:56.123  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereOperatorRecognize] has been found
+2026-11-28 16:51:56.125  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereRequestMerge] has been found
+2026-11-28 16:51:56.126  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereSchemaValueMatch] has been found
+2026-11-28 16:51:56.126  INFO 38672 --- [           main] c.e.open.flow.spring.ComponentScanner    : FlowComponent [whereValueExtract] has been found
+2026-11-28 16:51:56.524  INFO 38672 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2026-11-28 16:51:56.585  WARN 38672 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 16:51:56.585  INFO 38672 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 16:51:56.590  WARN 38672 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-11-28 16:51:56.590  INFO 38672 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-11-28 16:51:56.816  INFO 38672 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-11-28 16:51:57.893  INFO 38672 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2026-11-28 16:51:57.906  INFO 38672 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-11-28 16:51:57.938  INFO 38672 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-11-28 16:51:58.029  INFO 38672 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: flowEntranceUsingPOST_1
+2026-11-28 16:51:58.080  INFO 38672 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 31845 (http) with context path ''
+2026-11-28 16:51:58.375  INFO 38672 --- [           main] c.h.a.w.WhereScaffoldIntegrationTest     : Started WhereScaffoldIntegrationTest in 4.514 seconds (JVM running for 10.23)
+2026-11-28 16:51:58.380  INFO 38672 --- [           main] c.e.o.f.c.c.pipeline.ConfigLoadPipeline  : ִ��ConfigLoadPipeline��װ����
+2026-11-28 16:51:58.449  INFO 38672 --- [           main] c.e.o.f.c.c.pipeline.CodeLoadPipeline    : ִ��CodeLoadPipeline��װ����
+2026-11-28 16:51:58.476  WARN 38672 --- [           main] org.apache.velocity.deprecation          : configuration key 'runtime.log.invalid.references' has been deprecated in favor of 'runtime.log.log_invalid_references'
+2026-11-28 16:51:58.508  INFO 38672 --- [           main] c.e.o.f.c.c.pipeline.ModelLoadPipeline   : ִ��ModelLoadPipeline��װ����
+2026-11-28 16:51:58.508  INFO 38672 --- [           main] c.e.o.f.m.s.support.load.ResourceLoader  : resource����δ�ҵ���Ϊmodel��model��
+2026-11-28 16:51:58.508  INFO 38672 --- [           main] c.e.o.f.s.c.p.SpringComponentPipeline    : ִ��SpringComponentPipeline��װ����
+2026-11-28 16:51:58.514  INFO 38672 --- [           main] c.e.o.f.c.c.p.FlowAssemblyPipeline       : ִ��FlowAssemblyPipeline��װ����
+2026-11-28 16:51:58.517  INFO 38672 --- [           main] c.e.open.flow.core.context.Initializer   : ����������Ϣװ�����
+2026-11-28 16:51:58.571  INFO 38672 --- [io-31845-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28 16:51:58.571  INFO 38672 --- [io-31845-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28 16:51:58.583  INFO 38672 --- [io-31845-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 12 ms
+2026-11-28 16:51:58.599  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:58 CST 2026
+2026-11-28 16:51:58.599  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:58.599  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 188e495903094c41955b8847f5182e17-START
+2026-11-28 16:51:58.599  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-188e495903094c41955b8847f5182e17::CHAIN-SPAN-ID-188e495903094c41955b8847f5182e17
+2026-11-28 16:51:59.077  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.102  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:51:59.122  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.122  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.122  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 23f10bf26c90405f862957e14499b0b1-START
+2026-11-28 16:51:59.122  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-23f10bf26c90405f862957e14499b0b1::CHAIN-SPAN-ID-23f10bf26c90405f862957e14499b0b1
+2026-11-28 16:51:59.125  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.126  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:51:59.135  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.135  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.135  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 5550ef715eb7488bad0bc771e17c4bf0-START
+2026-11-28 16:51:59.135  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-5550ef715eb7488bad0bc771e17c4bf0::CHAIN-SPAN-ID-5550ef715eb7488bad0bc771e17c4bf0
+2026-11-28 16:51:59.135  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.138  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeSubtract executed 0 ms.
+2026-11-28 16:51:59.149  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.149  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.149  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => f89b0518fb8142faa3afd5299cf6f09a-START
+2026-11-28 16:51:59.149  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-f89b0518fb8142faa3afd5299cf6f09a::CHAIN-SPAN-ID-f89b0518fb8142faa3afd5299cf6f09a
+2026-11-28 16:51:59.151  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.151  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeSubtract executed 0 ms.
+2026-11-28 16:51:59.156  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.156  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.156  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 20d4d7f07bd44e1c8763643c01e7977f-START
+2026-11-28 16:51:59.156  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-20d4d7f07bd44e1c8763643c01e7977f::CHAIN-SPAN-ID-20d4d7f07bd44e1c8763643c01e7977f
+2026-11-28 16:51:59.157  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.157  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeMultiply executed 0 ms.
+2026-11-28 16:51:59.163  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.164  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.164  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 3e5aae3f44a1411ab805e6a85ee29aff-START
+2026-11-28 16:51:59.164  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-3e5aae3f44a1411ab805e6a85ee29aff::CHAIN-SPAN-ID-3e5aae3f44a1411ab805e6a85ee29aff
+2026-11-28 16:51:59.164  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.164  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeMultiply executed 0 ms.
+2026-11-28 16:51:59.166  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.166  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.166  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => be9b0b79d0924c6dbe91f36b28398bb1-START
+2026-11-28 16:51:59.166  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-be9b0b79d0924c6dbe91f36b28398bb1::CHAIN-SPAN-ID-be9b0b79d0924c6dbe91f36b28398bb1
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeDivide executed 0 ms.
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ca893b0ebda34151bb3c7f2c07f3949c-START
+2026-11-28 16:51:59.169  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ca893b0ebda34151bb3c7f2c07f3949c::CHAIN-SPAN-ID-ca893b0ebda34151bb3c7f2c07f3949c
+2026-11-28 16:51:59.173  INFO 38672 --- [io-31845-exec-8] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.174  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeDivide executed 0 ms.
+2026-11-28 16:51:59.176  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.176  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.176  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 11904ceea1f6475385b58e59cf7b4831-START
+2026-11-28 16:51:59.176  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-11904ceea1f6475385b58e59cf7b4831::CHAIN-SPAN-ID-11904ceea1f6475385b58e59cf7b4831
+2026-11-28 16:51:59.176  INFO 38672 --- [o-31845-exec-10] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.178  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeMax executed 0 ms.
+2026-11-28 16:51:59.184  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.184  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.184  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 543a8281ab1a4f36a1b5a293227c433f-START
+2026-11-28 16:51:59.184  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-543a8281ab1a4f36a1b5a293227c433f::CHAIN-SPAN-ID-543a8281ab1a4f36a1b5a293227c433f
+2026-11-28 16:51:59.185  INFO 38672 --- [io-31845-exec-5] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.185  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeMax executed 0 ms.
+2026-11-28 16:51:59.190  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.190  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.190  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 0e10fec1505a4ea7b9458d69457ee34d-START
+2026-11-28 16:51:59.190  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-0e10fec1505a4ea7b9458d69457ee34d::CHAIN-SPAN-ID-0e10fec1505a4ea7b9458d69457ee34d
+2026-11-28 16:51:59.192  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.193  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:51:59.208  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.208  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.208  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 2180d5e183b84460acf461aa7c4ddf2a-START
+2026-11-28 16:51:59.208  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-2180d5e183b84460acf461aa7c4ddf2a::CHAIN-SPAN-ID-2180d5e183b84460acf461aa7c4ddf2a
+2026-11-28 16:51:59.211  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.211  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:51:59.215  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.215  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.215  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 7197be3404814c20a0d86642aa299a28-START
+2026-11-28 16:51:59.215  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-7197be3404814c20a0d86642aa299a28::CHAIN-SPAN-ID-7197be3404814c20a0d86642aa299a28
+2026-11-28 16:51:59.216  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.216  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeConcat executed 0 ms.
+2026-11-28 16:51:59.226  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.226  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.226  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => bfe3b9fa4da04b72ba6a17521e30a38b-START
+2026-11-28 16:51:59.226  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-bfe3b9fa4da04b72ba6a17521e30a38b::CHAIN-SPAN-ID-bfe3b9fa4da04b72ba6a17521e30a38b
+2026-11-28 16:51:59.226  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.227  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeConcat executed 0 ms.
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 9a48f71bb0a14bd5b1f35d6e2286c9b5-START
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-9a48f71bb0a14bd5b1f35d6e2286c9b5::CHAIN-SPAN-ID-9a48f71bb0a14bd5b1f35d6e2286c9b5
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.232  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeTrim executed 0 ms.
+2026-11-28 16:51:59.247  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.247  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.247  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => dd1918b72380458891267be82a92a8d2-START
+2026-11-28 16:51:59.247  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-dd1918b72380458891267be82a92a8d2::CHAIN-SPAN-ID-dd1918b72380458891267be82a92a8d2
+2026-11-28 16:51:59.250  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.250  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeTrim executed 0 ms.
+2026-11-28 16:51:59.254  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.254  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.254  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => dc2e672bacd440aeaea4b1ac7d6319ee-START
+2026-11-28 16:51:59.254  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-dc2e672bacd440aeaea4b1ac7d6319ee::CHAIN-SPAN-ID-dc2e672bacd440aeaea4b1ac7d6319ee
+2026-11-28 16:51:59.255  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.255  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeUppercase executed 0 ms.
+2026-11-28 16:51:59.270  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.270  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.270  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => e50683a8dc4a4f54963b13c701581e75-START
+2026-11-28 16:51:59.270  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-e50683a8dc4a4f54963b13c701581e75::CHAIN-SPAN-ID-e50683a8dc4a4f54963b13c701581e75
+2026-11-28 16:51:59.272  INFO 38672 --- [io-31845-exec-8] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.272  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeUppercase executed 0 ms.
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 6896120f1723425e85e179553d20f879-START
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-6896120f1723425e85e179553d20f879::CHAIN-SPAN-ID-6896120f1723425e85e179553d20f879
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.283  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeLength executed 0 ms.
+2026-11-28 16:51:59.288  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.288  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.288  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 4d3932b5ee0342db970a9338b72fbf81-START
+2026-11-28 16:51:59.288  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-4d3932b5ee0342db970a9338b72fbf81::CHAIN-SPAN-ID-4d3932b5ee0342db970a9338b72fbf81
+2026-11-28 16:51:59.288  INFO 38672 --- [io-31845-exec-5] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.289  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeLength executed 0 ms.
+2026-11-28 16:51:59.291  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.291  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.291  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 265b5fd3be464affa1f05747994cbd04-START
+2026-11-28 16:51:59.291  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-265b5fd3be464affa1f05747994cbd04::CHAIN-SPAN-ID-265b5fd3be464affa1f05747994cbd04
+2026-11-28 16:51:59.291  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.293  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeIsBlank executed 0 ms.
+2026-11-28 16:51:59.296  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.296  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.296  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 2fe5f8ebbcec44b1bbcaf6ec699b62a0-START
+2026-11-28 16:51:59.296  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-2fe5f8ebbcec44b1bbcaf6ec699b62a0::CHAIN-SPAN-ID-2fe5f8ebbcec44b1bbcaf6ec699b62a0
+2026-11-28 16:51:59.297  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.298  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeIsBlank executed 0 ms.
+2026-11-28 16:51:59.313  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.314  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.314  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => f498ce9f367d47fda524aa106d8933f1-START
+2026-11-28 16:51:59.314  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-f498ce9f367d47fda524aa106d8933f1::CHAIN-SPAN-ID-f498ce9f367d47fda524aa106d8933f1
+2026-11-28 16:51:59.314  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.314  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:51:59.316  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:51:59.323  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.323  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.323  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 9ad6279b99ba4896b7c54f9413d1bebf-START
+2026-11-28 16:51:59.323  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-9ad6279b99ba4896b7c54f9413d1bebf::CHAIN-SPAN-ID-9ad6279b99ba4896b7c54f9413d1bebf
+2026-11-28 16:51:59.323  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.325  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:51:59.326  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:51:59.329  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.329  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.329  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => bd480cd9bdd2409fb2b26dc82444cdc1-START
+2026-11-28 16:51:59.329  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-bd480cd9bdd2409fb2b26dc82444cdc1::CHAIN-SPAN-ID-bd480cd9bdd2409fb2b26dc82444cdc1
+2026-11-28 16:51:59.330  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.330  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 0 ms.
+2026-11-28 16:51:59.345  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.345  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.345  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => dcd6490bab2b4420b44579e522133b02-START
+2026-11-28 16:51:59.345  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-dcd6490bab2b4420b44579e522133b02::CHAIN-SPAN-ID-dcd6490bab2b4420b44579e522133b02
+2026-11-28 16:51:59.345  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.349  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAdd executed 0 ms.
+2026-11-28 16:51:59.350  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeAbs executed 0 ms.
+2026-11-28 16:51:59.352  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 7 ms.
+2026-11-28 16:51:59.357  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.357  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.357  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ec6b2ad39e7344789a569cfdb7bd9a2f-START
+2026-11-28 16:51:59.357  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ec6b2ad39e7344789a569cfdb7bd9a2f::CHAIN-SPAN-ID-ec6b2ad39e7344789a569cfdb7bd9a2f
+2026-11-28 16:51:59.358  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.358  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun named flowCodeRun invoke failed
+2026-11-28 16:51:59.358  INFO 38672 --- [io-31845-exec-7] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺FLOW_NODE_RUN ִ�д��󣬴�����ϢΪ:FLOW_RUN cannot dispatch itself
+2026-11-28 16:51:59.360 ERROR 38672 --- [io-31845-exec-7] c.horsecoder.common.status.StatusAdvice  : SPAN-CHAIN-TRACE-ID-ec6b2ad39e7344789a569cfdb7bd9a2f::CHAIN-SPAN-ID-ec6b2ad39e7344789a569cfdb7bd9a2f::CHAIN-PARENT-ID-ec6b2ad39e7344789a569cfdb7bd9a2f
+2026-11-28 16:51:59.361 ERROR 38672 --- [io-31845-exec-7] c.horsecoder.common.status.StatusAdvice  : FLOW_RUN cannot dispatch itself
+2026-11-28 16:51:59.371  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.371  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.372  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 766e01c5dc1a435b924dc166abe04d3e-START
+2026-11-28 16:51:59.372  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-766e01c5dc1a435b924dc166abe04d3e::CHAIN-SPAN-ID-766e01c5dc1a435b924dc166abe04d3e
+2026-11-28 16:51:59.372  INFO 38672 --- [io-31845-exec-8] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.373  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun named flowCodeRun invoke failed
+2026-11-28 16:51:59.373  INFO 38672 --- [io-31845-exec-8] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺FLOW_NODE_RUN ִ�д��󣬴�����ϢΪ:structure must contain canvas elements and links
+2026-11-28 16:51:59.373 ERROR 38672 --- [io-31845-exec-8] c.horsecoder.common.status.StatusAdvice  : SPAN-CHAIN-TRACE-ID-766e01c5dc1a435b924dc166abe04d3e::CHAIN-SPAN-ID-766e01c5dc1a435b924dc166abe04d3e::CHAIN-PARENT-ID-766e01c5dc1a435b924dc166abe04d3e
+2026-11-28 16:51:59.373 ERROR 38672 --- [io-31845-exec-8] c.horsecoder.common.status.StatusAdvice  : structure must contain canvas elements and links
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 5662e57305f64de29031cff337b10738-START
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-5662e57305f64de29031cff337b10738::CHAIN-SPAN-ID-5662e57305f64de29031cff337b10738
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun named flowCodeRun invoke failed
+2026-11-28 16:51:59.378  INFO 38672 --- [o-31845-exec-10] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺FLOW_NODE_RUN ִ�д��󣬴�����ϢΪ:����δ�ҵ�: @missing/FLOW
+2026-11-28 16:51:59.380 ERROR 38672 --- [o-31845-exec-10] c.horsecoder.common.status.StatusAdvice  : SPAN-CHAIN-TRACE-ID-5662e57305f64de29031cff337b10738::CHAIN-SPAN-ID-5662e57305f64de29031cff337b10738::CHAIN-PARENT-ID-5662e57305f64de29031cff337b10738
+2026-11-28 16:51:59.380 ERROR 38672 --- [o-31845-exec-10] c.horsecoder.common.status.StatusAdvice  : ����δ�ҵ�: @missing/FLOW
+2026-11-28 16:51:59.392  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.392  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.392  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 8a092c9eaca44441b48cf29c00b6448d-START
+2026-11-28 16:51:59.392  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-8a092c9eaca44441b48cf29c00b6448d::CHAIN-SPAN-ID-8a092c9eaca44441b48cf29c00b6448d
+2026-11-28 16:51:59.392  INFO 38672 --- [io-31845-exec-5] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.393  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeConcat executed 0 ms.
+2026-11-28 16:51:59.396  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.396  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.396  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 71a023fccf7e49cb9f2e646c91db41fe-START
+2026-11-28 16:51:59.396  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-71a023fccf7e49cb9f2e646c91db41fe::CHAIN-SPAN-ID-71a023fccf7e49cb9f2e646c91db41fe
+2026-11-28 16:51:59.396  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.397  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Skills.code.FlowCodeConcat executed 0 ms.
+2026-11-28 16:51:59.399  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.399  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.399  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => c7c52d09dcd14580b369aeea9e8f7a47-START
+2026-11-28 16:51:59.399  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-c7c52d09dcd14580b369aeea9e8f7a47::CHAIN-SPAN-ID-c7c52d09dcd14580b369aeea9e8f7a47
+2026-11-28 16:51:59.400  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.400  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.405  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 5 ms.
+2026-11-28 16:51:59.408  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.408  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.411  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.411  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.414  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.415  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.417  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.420  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.421  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.424  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 2 ms.
+2026-11-28 16:51:59.425  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.432  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 6 ms.
+2026-11-28 16:51:59.433  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.433  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.433  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.436  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.438  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.438  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.440  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.449  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.449  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.449  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 44222b5a18794e26b51eb4cf2f22bf8d-START
+2026-11-28 16:51:59.449  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-44222b5a18794e26b51eb4cf2f22bf8d::CHAIN-SPAN-ID-44222b5a18794e26b51eb4cf2f22bf8d
+2026-11-28 16:51:59.450  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.452  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.454  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 2 ms.
+2026-11-28 16:51:59.455  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.457  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.459  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.460  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.461  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.462  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 1 ms.
+2026-11-28 16:51:59.463  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.464  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.465  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.469  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 3 ms.
+2026-11-28 16:51:59.469  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.473  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 2 ms.
+2026-11-28 16:51:59.473  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.475  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.476  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.476  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.478  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.478  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.480  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.480  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 30 ms.
+2026-11-28 16:51:59.490  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.490  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.490  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 56c0d05ec92d4fe9ab6f2b3dc2aee3f0-START
+2026-11-28 16:51:59.490  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-56c0d05ec92d4fe9ab6f2b3dc2aee3f0::CHAIN-SPAN-ID-56c0d05ec92d4fe9ab6f2b3dc2aee3f0
+2026-11-28 16:51:59.490  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.491  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.492  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.494  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.496  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.496  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.498  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.499  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.499  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.500  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.500  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.500  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.503  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.503  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.503  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 0 ms.
+2026-11-28 16:51:59.503  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.509  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.509  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.511  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.511  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.511  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.514  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.532  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.532  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.532  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 95147f3f22bb4b80ace0c75a99ce0d51-START
+2026-11-28 16:51:59.532  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-95147f3f22bb4b80ace0c75a99ce0d51::CHAIN-SPAN-ID-95147f3f22bb4b80ace0c75a99ce0d51
+2026-11-28 16:51:59.532  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.534  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.535  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.535  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.535  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.535  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.535  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.541  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.542  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.544  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.544  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.547  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.547  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.547  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.552  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 5 ms.
+2026-11-28 16:51:59.553  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.554  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.555  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.556  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.557  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.559  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.560  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.560  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 26 ms.
+2026-11-28 16:51:59.576  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => b2734d424e874a5eb338b3ae68dddc8b-START
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-b2734d424e874a5eb338b3ae68dddc8b::CHAIN-SPAN-ID-b2734d424e874a5eb338b3ae68dddc8b
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.577  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.581  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 4 ms.
+2026-11-28 16:51:59.581  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.582  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.584  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.584  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.584  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.586  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.586  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.588  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.589  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.590  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 0 ms.
+2026-11-28 16:51:59.590  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.591  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.592  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.593  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.594  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.594  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.595  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.600  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.600  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.600  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 60a97b3a412142b2a3ba58e807f985e6-START
+2026-11-28 16:51:59.600  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-60a97b3a412142b2a3ba58e807f985e6::CHAIN-SPAN-ID-60a97b3a412142b2a3ba58e807f985e6
+2026-11-28 16:51:59.600  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.603  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.603  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.605  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.605  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.607  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.614  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.614  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.615  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 0 ms.
+2026-11-28 16:51:59.618  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.619  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.619  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.621  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.623  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.623  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.624  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.626  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 26 ms.
+2026-11-28 16:51:59.628  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.628  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.628  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 42f1675d434747aeac04a45a60fbdc03-START
+2026-11-28 16:51:59.628  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-42f1675d434747aeac04a45a60fbdc03::CHAIN-SPAN-ID-42f1675d434747aeac04a45a60fbdc03
+2026-11-28 16:51:59.629  INFO 38672 --- [io-31845-exec-8] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.629  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.631  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.632  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.633  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.633  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.634  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.635  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.636  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.636  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.638  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.638  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.640  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.642  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.644  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 2 ms.
+2026-11-28 16:51:59.645  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.645  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.646  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.646  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.648  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.649  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.650  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.656  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.656  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.656  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 0f92dc662c554e3480af0413a235d40b-START
+2026-11-28 16:51:59.656  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-0f92dc662c554e3480af0413a235d40b::CHAIN-SPAN-ID-0f92dc662c554e3480af0413a235d40b
+2026-11-28 16:51:59.657  INFO 38672 --- [o-31845-exec-10] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.658  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.660  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.661  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.662  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.663  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.663  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.663  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.665  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.667  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.667  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.669  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.669  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.669  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.669  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 0 ms.
+2026-11-28 16:51:59.669  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.676  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 7 ms.
+2026-11-28 16:51:59.676  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.677  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.678  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.679  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.679  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.679  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 22 ms.
+2026-11-28 16:51:59.685  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.685  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.685  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 42bf72745cab429093f9b85d1e284af8-START
+2026-11-28 16:51:59.685  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-42bf72745cab429093f9b85d1e284af8::CHAIN-SPAN-ID-42bf72745cab429093f9b85d1e284af8
+2026-11-28 16:51:59.685  INFO 38672 --- [io-31845-exec-5] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.686  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.686  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.688  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.689  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.690  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.693  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.693  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.693  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 90c5bc9ca8ff4fb7bbd95a82bc69684d-START
+2026-11-28 16:51:59.693  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-90c5bc9ca8ff4fb7bbd95a82bc69684d::CHAIN-SPAN-ID-90c5bc9ca8ff4fb7bbd95a82bc69684d
+2026-11-28 16:51:59.694  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.695  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.695  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.696  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.698  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.698  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.700  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 6 ms.
+2026-11-28 16:51:59.706  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.706  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.706  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 9f3c2e21a5c64f99824028fb45fa6939-START
+2026-11-28 16:51:59.706  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-9f3c2e21a5c64f99824028fb45fa6939::CHAIN-SPAN-ID-9f3c2e21a5c64f99824028fb45fa6939
+2026-11-28 16:51:59.706  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.708  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.708  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.710  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.710  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.712  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.712  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.712  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.712  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.712  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.717  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 5 ms.
+2026-11-28 16:51:59.719  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.720  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 1 ms.
+2026-11-28 16:51:59.721  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.723  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 2 ms.
+2026-11-28 16:51:59.724  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.724  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.726  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.726  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.727  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.728  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.728  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.742  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.742  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.742  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 167e9889d1da4059a73119d55b5920e2-START
+2026-11-28 16:51:59.742  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-167e9889d1da4059a73119d55b5920e2::CHAIN-SPAN-ID-167e9889d1da4059a73119d55b5920e2
+2026-11-28 16:51:59.743  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.743  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.747  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 2 ms.
+2026-11-28 16:51:59.748  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.748  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.750  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.750  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.752  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.753  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.754  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.756  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 1 ms.
+2026-11-28 16:51:59.757  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.758  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.759  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.761  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 1 ms.
+2026-11-28 16:51:59.762  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.764  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.765  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.766  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.767  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.767  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.768  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.768  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 25 ms.
+2026-11-28 16:51:59.783  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.783  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.783  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 8e6ad6d834a54a118b9eb293839834ce-START
+2026-11-28 16:51:59.783  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-8e6ad6d834a54a118b9eb293839834ce::CHAIN-SPAN-ID-8e6ad6d834a54a118b9eb293839834ce
+2026-11-28 16:51:59.784  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.785  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.786  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.788  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.789  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.789  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.791  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.791  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.793  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.794  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.795  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.796  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.797  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.798  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.799  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 1 ms.
+2026-11-28 16:51:59.800  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.801  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.801  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.801  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.803  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.805  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.805  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.805  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 21 ms.
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 012e2ce16bf04bbdb2facc3c0d40a18b-START
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-012e2ce16bf04bbdb2facc3c0d40a18b::CHAIN-SPAN-ID-012e2ce16bf04bbdb2facc3c0d40a18b
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun named flowCodeRun invoke failed
+2026-11-28 16:51:59.810  INFO 38672 --- [io-31845-exec-6] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺FLOW_NODE_RUN ִ�д��󣬴�����ϢΪ:table.header and table.headers must agree
+2026-11-28 16:51:59.810 ERROR 38672 --- [io-31845-exec-6] c.horsecoder.common.status.StatusAdvice  : SPAN-CHAIN-TRACE-ID-012e2ce16bf04bbdb2facc3c0d40a18b::CHAIN-SPAN-ID-012e2ce16bf04bbdb2facc3c0d40a18b::CHAIN-PARENT-ID-012e2ce16bf04bbdb2facc3c0d40a18b
+2026-11-28 16:51:59.810 ERROR 38672 --- [io-31845-exec-6] c.horsecoder.common.status.StatusAdvice  : table.header and table.headers must agree
+2026-11-28 16:51:59.816  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.816  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.816  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 592219ed7b3f43f7b79c0a8ef3b68713-START
+2026-11-28 16:51:59.816  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-592219ed7b3f43f7b79c0a8ef3b68713::CHAIN-SPAN-ID-592219ed7b3f43f7b79c0a8ef3b68713
+2026-11-28 16:51:59.818  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.822  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 2 ms.
+2026-11-28 16:51:59.827  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 3 ms.
+2026-11-28 16:51:59.829  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.830  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.832  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.832  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.834  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.836  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 2 ms.
+2026-11-28 16:51:59.836  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.836  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.840  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.842  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.845  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 3 ms.
+2026-11-28 16:51:59.846  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 1 ms.
+2026-11-28 16:51:59.846  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.846  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.850  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 4 ms.
+2026-11-28 16:51:59.851  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.853  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.854  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.855  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.856  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 38 ms.
+2026-11-28 16:51:59.863  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.863  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.863  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 673f7548e0284e0482effdd7afd233c0-START
+2026-11-28 16:51:59.863  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-673f7548e0284e0482effdd7afd233c0::CHAIN-SPAN-ID-673f7548e0284e0482effdd7afd233c0
+2026-11-28 16:51:59.863  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.864  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.adapter.WherePriorParseFlow executed 0 ms.
+2026-11-28 16:51:59.864  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 1 ms.
+2026-11-28 16:51:59.879  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.879  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.879  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => c891c2707ff647d5a22b3b4faf3df784-START
+2026-11-28 16:51:59.879  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-c891c2707ff647d5a22b3b4faf3df784::CHAIN-SPAN-ID-c891c2707ff647d5a22b3b4faf3df784
+2026-11-28 16:51:59.879  INFO 38672 --- [io-31845-exec-8] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.881  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 2 ms.
+2026-11-28 16:51:59.881  INFO 38672 --- [io-31845-exec-8] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.881  INFO 38672 --- [io-31845-exec-8] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 16:51:59.886  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.886  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.886  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 8a2d958d1275439f8a356ebc062c8cee-START
+2026-11-28 16:51:59.886  INFO 38672 --- [o-31845-exec-10] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-8a2d958d1275439f8a356ebc062c8cee::CHAIN-SPAN-ID-8a2d958d1275439f8a356ebc062c8cee
+2026-11-28 16:51:59.886  INFO 38672 --- [o-31845-exec-10] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.887  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.888  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.888  INFO 38672 --- [o-31845-exec-10] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 503: LLM_DISABLED
+2026-11-28 16:51:59.888  INFO 38672 --- [o-31845-exec-10] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 2 ms.
+2026-11-28 16:51:59.893  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.893  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.893  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 9eebbd73020a4628a11df314170d9a25-START
+2026-11-28 16:51:59.893  INFO 38672 --- [io-31845-exec-5] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-9eebbd73020a4628a11df314170d9a25::CHAIN-SPAN-ID-9eebbd73020a4628a11df314170d9a25
+2026-11-28 16:51:59.894  INFO 38672 --- [io-31845-exec-5] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.895  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.896  INFO 38672 --- [io-31845-exec-5] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.897  INFO 38672 --- [io-31845-exec-5] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 502: LLM_PROVIDER_FAILED
+2026-11-28 16:51:59.899  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.899  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.899  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ad2b412dc25448c9bbc792c02d2523bb-START
+2026-11-28 16:51:59.899  INFO 38672 --- [io-31845-exec-1] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ad2b412dc25448c9bbc792c02d2523bb::CHAIN-SPAN-ID-ad2b412dc25448c9bbc792c02d2523bb
+2026-11-28 16:51:59.902  INFO 38672 --- [io-31845-exec-1] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.902  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.902  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.902  INFO 38672 --- [io-31845-exec-1] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 502: LLM_PROVIDER_FAILED
+2026-11-28 16:51:59.902  INFO 38672 --- [io-31845-exec-1] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 0 ms.
+2026-11-28 16:51:59.904  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.904  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.904  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => bf39882499c1418080a8b011c7d782bd-START
+2026-11-28 16:51:59.904  INFO 38672 --- [io-31845-exec-3] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-bf39882499c1418080a8b011c7d782bd::CHAIN-SPAN-ID-bf39882499c1418080a8b011c7d782bd
+2026-11-28 16:51:59.906  INFO 38672 --- [io-31845-exec-3] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.906  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.906  INFO 38672 --- [io-31845-exec-3] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.906  INFO 38672 --- [io-31845-exec-3] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 502: LLM_PROVIDER_FAILED
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 40854719fbc840f090be9933398f847c-START
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-40854719fbc840f090be9933398f847c::CHAIN-SPAN-ID-40854719fbc840f090be9933398f847c
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.915  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.917  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.defination.SpringCode      : Method in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract named run invoke failed
+2026-11-28 16:51:59.917  INFO 38672 --- [io-31845-exec-4] c.e.o.f.c.s.s.execute.EventExecutable    : ���̽ڵ㣺NODE_WHERE_CONDITION_EXTRACT ִ�д��󣬴�����ϢΪ:WHERE model request failed: WHERE model service HTTP 502: LLM_PROVIDER_FAILED
+2026-11-28 16:51:59.917  INFO 38672 --- [io-31845-exec-4] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 2 ms.
+2026-11-28 16:51:59.920  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.920  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.920  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => d5c42783646c41f5a08628d4a41ea42f-START
+2026-11-28 16:51:59.920  INFO 38672 --- [io-31845-exec-9] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-d5c42783646c41f5a08628d4a41ea42f::CHAIN-SPAN-ID-d5c42783646c41f5a08628d4a41ea42f
+2026-11-28 16:51:59.920  INFO 38672 --- [io-31845-exec-9] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.921  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.922  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 1 ms.
+2026-11-28 16:51:59.922  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.923  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.924  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.925  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.926  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.927  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 0 ms.
+2026-11-28 16:51:59.928  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.929  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 0 ms.
+2026-11-28 16:51:59.930  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.930  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.931  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.933  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 2 ms.
+2026-11-28 16:51:59.933  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.933  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.935  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.935  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.935  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.938  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.938  INFO 38672 --- [io-31845-exec-9] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => ddd871f1637449ec8e520ff8cd3c1e42-START
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-ddd871f1637449ec8e520ff8cd3c1e42::CHAIN-SPAN-ID-ddd871f1637449ec8e520ff8cd3c1e42
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionExtract executed 0 ms.
+2026-11-28 16:51:59.949  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.953  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereMultiConditionExtract executed 0 ms.
+2026-11-28 16:51:59.955  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.956  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereCompletenessCheck executed 0 ms.
+2026-11-28 16:51:59.956  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.958  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereColumnMatch executed 1 ms.
+2026-11-28 16:51:59.958  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.961  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereOperatorRecognize executed 1 ms.
+2026-11-28 16:51:59.961  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.963  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueExtract executed 0 ms.
+2026-11-28 16:51:59.964  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.965  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereSchemaValueMatch executed 1 ms.
+2026-11-28 16:51:59.967  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 2 ms.
+2026-11-28 16:51:59.968  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereValueNormalize executed 0 ms.
+2026-11-28 16:51:59.969  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.970  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionValidate executed 0 ms.
+2026-11-28 16:51:59.970  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.972  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named run in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereConditionAssemble executed 0 ms.
+2026-11-28 16:51:59.972  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named merge in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.972  INFO 38672 --- [io-31845-exec-6] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 23 ms.
+2026-11-28 16:51:59.982  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.982  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.982  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => e0c831e7684f48f7b7cafe3cfcda7b1c-START
+2026-11-28 16:51:59.982  INFO 38672 --- [io-31845-exec-2] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-e0c831e7684f48f7b7cafe3cfcda7b1c::CHAIN-SPAN-ID-e0c831e7684f48f7b7cafe3cfcda7b1c
+2026-11-28 16:51:59.983  INFO 38672 --- [io-31845-exec-2] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.984  INFO 38672 --- [io-31845-exec-2] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 1 ms.
+2026-11-28 16:51:59.996  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:51:59 CST 2026
+2026-11-28 16:51:59.996  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:51:59.996  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 2b2aeba3ae8645a2b53e197ec3abcb17-START
+2026-11-28 16:51:59.996  INFO 38672 --- [io-31845-exec-7] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-2b2aeba3ae8645a2b53e197ec3abcb17::CHAIN-SPAN-ID-2b2aeba3ae8645a2b53e197ec3abcb17
+2026-11-28 16:51:59.996  INFO 38672 --- [io-31845-exec-7] cc.eamon.open.flow.core.FlowEngine       : ��ʼ�������������
+2026-11-28 16:51:59.998  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named prepare in com.horsecoder.common.whuTalent.core.flow.Skill.Where.WhereRequestMerge executed 0 ms.
+2026-11-28 16:51:59.998  INFO 38672 --- [io-31845-exec-7] c.e.o.f.s.s.s.d.SpringCodeProxy          : method named flowCodeRun in com.horsecoder.common.whuTalent.core.flow.Run.code.FlowCodeRun executed 0 ms.
+2026-11-28 16:52:00.000  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN_OPEN_TIME => Sat Nov 28 16:52:00 CST 2026
+2026-11-28 16:52:00.000  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : INVOKE => CHAIN_INVOKE_ID-1
+2026-11-28 16:52:00.000  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : CHAIN => 5a47c8ef833e47b2889aa799709e37fe-START
+2026-11-28 16:52:00.000  INFO 38672 --- [io-31845-exec-8] c.h.c.chain.processor.ChainKeyProcessor  : SPAN => CHAIN-TRACE-ID-5a47c8ef833e47b2889aa799709e37fe::CHAIN-SPAN-ID-5a47c8ef833e47b2889aa799709e37fe
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.711 s - in TestSuite
+2026-11-28 16:52:00.091  INFO 38672 --- [       Thread-7] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.1.2:jar (default-jar) @ core-test ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: F:\Agent_LAB\RSI\rsi-data-spring-boot\core-test\target\core-test-1.0.0.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for dataTesting-core 1.0.0:
+[INFO] 
+[INFO] dataTesting-core ................................... SUCCESS [  0.155 s]
+[INFO] core-common ........................................ SUCCESS [  0.583 s]
+[INFO] core-domain ........................................ SUCCESS [  0.695 s]
+[INFO] core-integration ................................... SUCCESS [  1.201 s]
+[INFO] core-dal ........................................... SUCCESS [  0.079 s]
+[INFO] core-core .......................................... SUCCESS [  0.889 s]
+[INFO] core-flow-common ................................... SUCCESS [  0.133 s]
+[INFO] core-flow-domain ................................... SUCCESS [  0.842 s]
+[INFO] core-flow .......................................... SUCCESS [  1.355 s]
+[INFO] core-web ........................................... SUCCESS [  0.754 s]
+[INFO] core-starter ....................................... SUCCESS [  1.377 s]
+[INFO] core-test .......................................... SUCCESS [ 19.789 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.009 s
+[INFO] Finished at: 2026-11-28T16:52:00+08:00
+[INFO] ------------------------------------------------------------------------

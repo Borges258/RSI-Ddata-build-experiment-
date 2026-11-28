@@ -1,0 +1,25 @@
+{
+  "repositories": {
+    "rsi-data-spring-boot": {
+      "readme_lines": 17,
+      "frozen_inputs": 29,
+      "frontend_source_files_unchanged": 0,
+      "credential_checks": "PASS"
+    },
+    "rsi-data-platform": {
+      "readme_lines": 17,
+      "frozen_inputs": 0,
+      "frontend_source_files_unchanged": 98,
+      "credential_checks": "PASS"
+    },
+    "RSI-Ddata-build-experiment-": {
+      "readme_lines": 17,
+      "frozen_inputs": 29,
+      "frontend_source_files_unchanged": 98,
+      "credential_checks": "PASS"
+    }
+  },
+  "real_model_calls": 0,
+  "formal_experiments_started": 0,
+  "historical_files_sha256_verified": 2914
+}

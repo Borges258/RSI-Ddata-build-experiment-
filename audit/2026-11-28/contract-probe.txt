@@ -1,0 +1,56 @@
+15:41:06.306 [main] INFO cc.eamon.open.flow.core.context.pipeline.ConfigLoadPipeline - 执行ConfigLoadPipeline组装过程
+15:41:06.309 [main] INFO cc.eamon.open.flow.core.stereotype.support.load.ResourceLoader - resource包中未找到名为flow的config包
+15:41:06.310 [main] INFO cc.eamon.open.flow.core.stereotype.support.load.JarLoader - jar包中未找到名为flow的config包
+15:41:06.310 [main] INFO cc.eamon.open.flow.core.context.pipeline.CodeLoadPipeline - 执行CodeLoadPipeline组装过程
+15:41:06.373 [main] WARN org.apache.velocity.deprecation - configuration key 'runtime.log.invalid.references' has been deprecated in favor of 'runtime.log.log_invalid_references'
+15:41:06.375 [main] DEBUG org.apache.velocity - Initializing Velocity, Calling init()...
+15:41:06.375 [main] DEBUG org.apache.velocity - Starting Apache Velocity v2.2
+15:41:06.376 [main] DEBUG org.apache.velocity - Default Properties resource: org/apache/velocity/runtime/defaults/velocity.properties
+15:41:06.382 [main] DEBUG org.apache.velocity - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.StringResourceLoader
+15:41:06.382 [main] DEBUG org.apache.velocity.loader.string - Creating string repository using class org.apache.velocity.runtime.resource.util.StringResourceRepositoryImpl...
+15:41:06.382 [main] DEBUG org.apache.velocity.loader.string - Default repository encoding is UTF-8
+15:41:06.382 [main] DEBUG org.apache.velocity - initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+15:41:06.382 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+15:41:06.382 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+15:41:06.382 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+15:41:06.382 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+15:41:06.385 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+15:41:06.386 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+15:41:06.386 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+15:41:06.386 [main] DEBUG org.apache.velocity - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+15:41:06.398 [main] DEBUG org.apache.velocity.parser - Created '20' parsers.
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - "velocimacro.library.path" is not set. Trying default library: velocimacros.vtl
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - Default library velocimacros.vtl not found. Trying old default library: VM_global_library.vm
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - Old default library VM_global_library.vm not found.
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - allowInline = true: VMs can be defined inline in templates
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - allowInlineToOverride = false: VMs defined inline may NOT replace previous VM definitions
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - allowInlineLocal = false: VMs defined inline will be global in scope if allowed.
+15:41:06.406 [main] DEBUG org.apache.velocity.macro - autoload off: VM system will not automatically reload global library macros
+15:41:06.407 [main] INFO cc.eamon.open.flow.core.utils.LogoUtil - 
+================================================================================================
+		 _____ _     _____        __
+		|  ___| |   / _ \ \      / /
+		| |_  | |  | | | \ \ /\ / / 
+		|  _| | |__| |_| |\ V  V /  
+		|_|   |_____\___/  \_/\_/   
+
+		(^ v ^) Code hard, play harder.
+================================================================================================
+
+15:41:06.424 [main] INFO cc.eamon.open.flow.core.context.pipeline.ModelLoadPipeline - 执行ModelLoadPipeline组装过程
+15:41:06.424 [main] INFO cc.eamon.open.flow.model.stereotype.support.load.ResourceLoader - resource包中未找到名为model的model包
+15:41:06.424 [main] INFO cc.eamon.open.flow.model.stereotype.support.load.JarLoader - jar包中未找到名为model的model包
+15:41:06.424 [main] INFO cc.eamon.open.flow.core.context.pipeline.FlowAssemblyPipeline - 执行FlowAssemblyPipeline组装过程
+15:41:06.424 [main] INFO cc.eamon.open.flow.core.context.pipeline.FlowAssemblyPipeline - 未找到flowConfig,无法组装配置
+15:41:06.424 [main] INFO cc.eamon.open.flow.core.context.Initializer - 流程配置信息装配完成
+15:41:06.424 [main] INFO cc.eamon.open.flow.core.FlowEngine - 初始化流程引擎完成
+OBSERVATION generic_FLOW_CODE_RUN_result = null
+15:41:06.464 [main] INFO cc.eamon.open.flow.core.FlowEngine - 初始化流程引擎完成
+OBSERVATION header_only_request_passes_composition_prepare = true
+OBSERVATION same_request_rejected_by_external_skill_HTTP = 422
+OBSERVATION external_skill_error = {status=FAILED, errorCode=INVALID_INPUT, message=Invalid table id, headers, types or rows}
+OBSERVATION standalone_child_hidden_precondition = knowledgeContext is required for WHERE_CONDITION_EXTRACT
+15:41:06.531 [main] INFO cc.eamon.open.flow.core.FlowEngine - 初始化流程引擎完成
+OBSERVATION composition_prepare_initial_context = {"question":"population greater than 100","table":{"id":"t","header":["Population"],"types":["real"],"rows":[[110]]},"structure":"{\"elements\":[],\"links\":[]}","knowledgeContext":{"version":"wikisql-where-prior-v1","activeTableId":"t","atoms":[],"patterns":[],"relations":[]},"_whereStage":0,"stageResults":{},"warnings":[],"execution":{"status":"SUCCEEDED","stage":"WHERE_REQUEST_PREPARE","halt":false,"completed":false,"warnings":[]}}
+15:41:06.532 [main] INFO cc.eamon.open.flow.core.FlowEngine - 初始化流程引擎完成
+OBSERVATION column_scoped_aliases_after_prepare = {"local":"B"}

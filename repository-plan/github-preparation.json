@@ -1,0 +1,22 @@
+{
+  "repositories": {
+    "rsi-data-spring-boot": "https://github.com/Borges258/rsi-data-spring-boot",
+    "rsi-data-platform": "https://github.com/Borges258/rsi-data-platform",
+    "RSI-Ddata-build-experiment-": "https://github.com/Borges258/RSI-Ddata-build-experiment-"
+  },
+  "sanitized_full_source_configs": [
+    "Absolute_Prototype/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+    "Absolute_Prototype/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml",
+    "RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-remote.yaml",
+    "RSI/rsi-data-spring-boot/core-starter/src/main/resources/application-test.yaml"
+  ],
+  "omitted_review_or_old_release_artifacts": [
+    "audit/2026-11-28/merge/obsolete-paths.zip",
+    "delivery/RSI-Source-Base-Windows-x64.zip",
+    "delivery/RSI-WhereTen-Windows-x64.zip",
+    "RSI/rsi-data-spring-boot/core-starter/target/core-starter-1.0.0-executable.jar"
+  ],
+  "real_model_calls": 0,
+  "experiments_started": false,
+  "research_algorithm_or_history_modified": false
+}

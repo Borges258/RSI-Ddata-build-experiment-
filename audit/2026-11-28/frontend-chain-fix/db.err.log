@@ -1,0 +1,27 @@
+2026-11-28 17:41:47 13444 [Note] F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe (mysqld 10.2.11-MariaDB) starting as process 35124 ...
+2026-11-28 17:41:47 13444 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-28 17:41:47 13444 [Note] InnoDB: Uses event mutexes
+2026-11-28 17:41:47 13444 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2026-11-28 17:41:47 13444 [Note] InnoDB: Number of pools: 1
+2026-11-28 17:41:47 13444 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-28 17:41:47 13444 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2026-11-28 17:41:47 13444 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-28 17:41:47 13444 [Note] InnoDB: Highest supported file format is Barracuda.
+2026-11-28 17:41:47 13444 [Note] InnoDB: Starting crash recovery from checkpoint LSN=1620053
+2026-11-28 17:41:47 13444 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-28 17:41:47 13444 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-28 17:41:47 13444 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-28 17:41:47 13444 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-28 17:41:47 13444 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2026-11-28 17:41:47 13444 [Note] InnoDB: Waiting for purge to start
+2026-11-28 17:41:47 13444 [Note] InnoDB: 5.7.20 started; log sequence number 1620062
+2026-11-28 17:41:47 35156 [Note] InnoDB: Loading buffer pool(s) from F:\Agent_LAB\audit\2026-11-28\merge\local-db\data\ib_buffer_pool
+2026-11-28 17:41:47 35156 [Note] InnoDB: Buffer pool(s) load completed at 261128 17:41:47
+2026-11-28 17:41:47 13444 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-28 17:41:47 13444 [Note] Server socket created on IP: '127.0.0.1'.
+2026-11-28 17:41:47 13444 [Note] Reading of all Master_info entries succeded
+2026-11-28 17:41:47 13444 [Note] Added new Master_info '' to hash table
+2026-11-28 17:41:47 13444 [Note] F:\Agent_LAB\audit\2026-11-28\merge\local-db\bin\bin\mysqld.exe: ready for connections.
+Version: '10.2.11-MariaDB'  socket: ''  port: 40846  mariadb.org binary distribution
+2026-11-28 17:50:18 17796 [Warning] Aborted connection 8 to db: 'where_engineering_verify' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2026-11-28 17:50:18 7672 [Warning] Aborted connection 9 to db: 'where_engineering_verify' user: 'root' host: 'localhost' (Got an error reading communication packets)

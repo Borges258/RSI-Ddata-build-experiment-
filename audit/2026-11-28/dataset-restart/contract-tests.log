@@ -1,0 +1,14 @@
+test_all_live_arms_use_the_official_envelope (test_contracts.ScaffoldExperimentContracts.test_all_live_arms_use_the_official_envelope) ... ok
+test_backup_cannot_be_an_output_root (test_contracts.ScaffoldExperimentContracts.test_backup_cannot_be_an_output_root) ... ok
+test_completion_requires_model_identity_and_skill_validation (test_contracts.ScaffoldExperimentContracts.test_completion_requires_model_identity_and_skill_validation) ... ok
+test_failed_baseline_cannot_be_counted_as_safe (test_contracts.ScaffoldExperimentContracts.test_failed_baseline_cannot_be_counted_as_safe) ... ok
+test_interrupted_requests_require_an_explicit_resume_choice (test_contracts.ScaffoldExperimentContracts.test_interrupted_requests_require_an_explicit_resume_choice) ... ok
+test_invalid_conditions_are_rejected (test_contracts.ScaffoldExperimentContracts.test_invalid_conditions_are_rejected) ... ok
+test_metrics_include_failed_samples_and_do_not_claim_full_sql_ex (test_contracts.ScaffoldExperimentContracts.test_metrics_include_failed_samples_and_do_not_claim_full_sql_ex) ... ok
+test_network_is_blocked_without_execute (test_contracts.ScaffoldExperimentContracts.test_network_is_blocked_without_execute) ... ok
+test_only_official_response_envelopes_are_accepted (test_contracts.ScaffoldExperimentContracts.test_only_official_response_envelopes_are_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.027s
+
+OK

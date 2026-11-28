@@ -1,0 +1,3114 @@
+{
+  "date": "2026-11-28 Asia/Shanghai",
+  "scope": "source comparison and offline diagnostics; no application source edits",
+  "exclusions": [
+    ".git",
+    ".idea",
+    "node_modules",
+    "target",
+    ".next",
+    "out",
+    "deploy",
+    ".cache",
+    ".parcel-cache",
+    "dist"
+  ],
+  "repositories": {
+    "rsi-data-platform": {
+      "prototypeHead": "29ecb6c0b3abe32a5df2a649b22085377c86fce7",
+      "rsiHead": "29ecb6c0b3abe32a5df2a649b22085377c86fce7",
+      "prototypeStatus": "",
+      "rsiStatus": "M src/flows/com.horsecoder.common.whuTalent.dataTesting.core/Run/index.ts\n M src/xpages/Login/index.tsx\n?? .idea/\n?? WHERE_PRIOR_BASE_CHANGELOG.md\n?? src/xpages/Login/test/WhereKnowledgeNode.tsx\n?? src/xpages/Login/test/WherePriorWorkbench.tsx\n?? src/xpages/Login/test/where-prior-browser-smoke.cjs\n?? src/xpages/Login/test/where-prior-smoke.cjs\n?? src/xpages/Login/test/wikisql_where_knowledge.tsx",
+      "prototypeAheadOfRsi": ""
+    },
+    "rsi-data-visual": {
+      "prototypeHead": "b80f121c3752f5cb2b566983f0ba664c57c9d13c",
+      "rsiHead": "b80f121c3752f5cb2b566983f0ba664c57c9d13c",
+      "prototypeStatus": "",
+      "rsiStatus": "?? pnpm-lock.yaml\n?? pnpm-workspace.yaml",
+      "prototypeAheadOfRsi": ""
+    },
+    "rsi-data-spring-boot": {
+      "prototypeHead": "f6d6dba8267d1753676b684118de800c4066bf2b",
+      "rsiHead": "58051d9b7e679e9730e0a431fc5229cc01f972dd",
+      "prototypeStatus": "",
+      "rsiStatus": "M core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineService.java\nAM core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Code/FlowCodeAdd.java\nAM core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json\nA  core-flow/src/main/resources/flow/skill/flow-add.json\n M core-web/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineController.java\n?? core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/\n?? core-flow/src/main/resources/flow/Where/\n?? where-prior/",
+      "prototypeAheadOfRsi": "f6d6dba feat: examples"
+    }
+  },
+  "differences": {
+    "rsi-data-platform": {
+      "prototypeCount": 104,
+      "rsiCount": 111,
+      "added": [
+        "WHERE_PRIOR_BASE_CHANGELOG.md",
+        "next-env.d.ts",
+        "src/xpages/Login/test/WhereKnowledgeNode.tsx",
+        "src/xpages/Login/test/WherePriorWorkbench.tsx",
+        "src/xpages/Login/test/where-prior-browser-smoke.cjs",
+        "src/xpages/Login/test/where-prior-smoke.cjs",
+        "src/xpages/Login/test/wikisql_where_knowledge.tsx"
+      ],
+      "absentFromRsi": [],
+      "changed": [
+        "src/flows/com.horsecoder.common.whuTalent.dataTesting.core/Run/index.ts",
+        "src/xpages/Login/index.tsx"
+      ]
+    },
+    "rsi-data-visual": {
+      "prototypeCount": 84,
+      "rsiCount": 87,
+      "added": [
+        "analyze.txt",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml"
+      ],
+      "absentFromRsi": [],
+      "changed": []
+    },
+    "rsi-data-spring-boot": {
+      "prototypeCount": 63,
+      "rsiCount": 77,
+      "added": [
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Code/FlowCodeAdd.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereColumnMatch.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereCompletenessCheck.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionAssemble.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionExtract.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionValidate.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereLlmSkillClient.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereMultiConditionExtract.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereOperatorRecognize.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereRequestMerge.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereSchemaValueMatch.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereSkillSupport.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueExtract.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueNormalize.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereWikiSqlOperatorAdapter.java",
+        "core-flow/src/main/resources/flow/Where/flow-where-column-match.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-completeness-check.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-condition-assemble.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-condition-extract.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-condition-validate.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-multi-condition-extract.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-operator-recognize.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-schema-value-match.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-value-extract.json",
+        "core-flow/src/main/resources/flow/Where/flow-where-value-normalize.json",
+        "core-flow/src/main/resources/flow/Where/flow-wikisql-where-generation.json",
+        "core-flow/src/main/resources/flow/skill/flow-add.json",
+        "where-prior/MINIMAL_VERIFICATION.md",
+        "where-prior/README.md",
+        "where-prior/maven-online-settings.xml",
+        "where-prior/pom.xml",
+        "where-prior/run-where-prior.ps1",
+        "where-prior/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorApplication.java",
+        "where-prior/src/main/java/com/horsecoder/agentlab/whereprior/WherePriorController.java",
+        "where-prior/src/main/resources/application.properties",
+        "where-prior/src/test/java/com/horsecoder/agentlab/whereprior/WherePriorControllerTest.java"
+      ],
+      "absentFromRsi": [
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeAbs.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeAdd.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeConcat.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeDivide.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeIsBlank.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeLength.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeMax.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeMultiply.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeSubtract.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeTrim.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeUppercase.java",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-abs.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-add.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-concat.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-divide.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-is_blank.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-length.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-max.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-multiply.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-subtract.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-trim.json",
+        "core-flow/src/main/resources/flow/Skills/flow-skill-uppercase.json"
+      ],
+      "changed": [
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineService.java",
+        "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Run/code/FlowCodeRun.java",
+        "core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json",
+        "core-flow/src/main/resources/flow/Run/flow-run.json",
+        "core-web/src/main/java/com/horsecoder/common/whuTalent/core/flow/FlowEngineController.java"
+      ]
+    }
+  },
+  "flowContracts": {
+    "prototype": {
+      "count": 13,
+      "events": [
+        {
+          "id": "FLOW_CODE_RUN",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Run/code/FlowCodeRun.java",
+          "line": 29
+        },
+        {
+          "id": "FLOW_CODE_ABS",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeAbs.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_ADD",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeAdd.java",
+          "line": 23
+        },
+        {
+          "id": "FLOW_CODE_CONCAT",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeConcat.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_DIVIDE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeDivide.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_IS_BLANK",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeIsBlank.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_LENGTH",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeLength.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_MAX",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeMax.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_MULTIPLY",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeMultiply.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_SUBTRACT",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeSubtract.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_TRIM",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeTrim.java",
+          "line": 13
+        },
+        {
+          "id": "FLOW_CODE_UPPERCASE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skills/code/FlowCodeUppercase.java",
+          "line": 15
+        }
+      ],
+      "unresolved": [],
+      "routesInvalid": [],
+      "resultBindings": [
+        {
+          "parent": "@cn.edu.whu/FLOW_ADD_ABS",
+          "node": "FLOW_NODE_ADD",
+          "child": "@cn.edu.whu/FLOW_ADD",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "num"
+          ]
+        },
+        {
+          "parent": "@cn.edu.whu/FLOW_ADD_ABS",
+          "node": "FLOW_NODE_ABS",
+          "child": "@cn.edu.whu/FLOW_ABS",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "result"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "file": "core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json",
+          "id": "@cn.edu.whu/FLOW_ADD_ABS",
+          "name": "FLOW_ADD_ABS",
+          "type": "flow",
+          "title": "加法后取绝对值",
+          "description": "先计算两个数的和，再取结果的绝对值",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_ADD",
+              "type": "flow",
+              "title": "加法",
+              "reference": "@cn.edu.whu/FLOW_ADD",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "和",
+                  "name": "num",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "FLOW_NODE_ABS",
+              "type": "flow",
+              "title": "绝对值",
+              "reference": "@cn.edu.whu/FLOW_ABS",
+              "params": [
+                {
+                  "title": "和",
+                  "name": "num",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_ADD",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ADD",
+              "target": "FLOW_NODE_ABS",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ABS",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Run/flow-run.json",
+          "id": "@com.horsecoder.common.whuTalent.skillTesting.core/FLOW_RUN",
+          "name": "FLOW_RUN",
+          "type": "flow",
+          "title": "运行",
+          "params": [
+            {
+              "title": "结构",
+              "name": "structure",
+              "type": "String",
+              "notnull": false
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_RUN",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_RUN",
+              "params": [
+                {
+                  "title": "结构",
+                  "name": "structure",
+                  "type": "String",
+                  "notnull": false
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "String",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_RUN",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_RUN",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-abs.json",
+          "id": "@cn.edu.whu/FLOW_ABS",
+          "name": "FLOW_ABS",
+          "type": "flow",
+          "title": "绝对值",
+          "description": "获取数的绝对值",
+          "params": [
+            {
+              "title": "数",
+              "name": "num",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_ABS",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_ABS",
+              "params": [
+                {
+                  "title": "数",
+                  "name": "num",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_ABS",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ABS",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-add.json",
+          "id": "@cn.edu.whu/FLOW_ADD",
+          "name": "FLOW_ADD",
+          "type": "flow",
+          "title": "加法",
+          "description": "完成两个数的加法",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_ADD",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_ADD",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_ADD",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ADD",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-concat.json",
+          "id": "@cn.edu.whu/FLOW_CONCAT",
+          "name": "FLOW_CONCAT",
+          "type": "flow",
+          "title": "拼接",
+          "description": "拼接两个文本",
+          "params": [
+            {
+              "title": "文本1",
+              "name": "text1",
+              "type": "String",
+              "notnull": true
+            },
+            {
+              "title": "文本2",
+              "name": "text2",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_CONCAT",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_CONCAT",
+              "params": [
+                {
+                  "title": "文本1",
+                  "name": "text1",
+                  "type": "String",
+                  "notnull": true
+                },
+                {
+                  "title": "文本2",
+                  "name": "text2",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "String",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_CONCAT",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_CONCAT",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-divide.json",
+          "id": "@cn.edu.whu/FLOW_DIVIDE",
+          "name": "FLOW_DIVIDE",
+          "type": "flow",
+          "title": "除法",
+          "description": "完成两个数的除法",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_DIVIDE",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_DIVIDE",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_DIVIDE",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_DIVIDE",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-is_blank.json",
+          "id": "@cn.edu.whu/FLOW_IS_BLANK",
+          "name": "FLOW_IS_BLANK",
+          "type": "flow",
+          "title": "是否空白",
+          "description": "判断文本是否空白",
+          "params": [
+            {
+              "title": "文本",
+              "name": "text",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Boolean",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_IS_BLANK",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_IS_BLANK",
+              "params": [
+                {
+                  "title": "文本",
+                  "name": "text",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Boolean",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_IS_BLANK",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_IS_BLANK",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-length.json",
+          "id": "@cn.edu.whu/FLOW_LENGTH",
+          "name": "FLOW_LENGTH",
+          "type": "flow",
+          "title": "长度",
+          "description": "获取文本长度",
+          "params": [
+            {
+              "title": "文本",
+              "name": "text",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Integer",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_LENGTH",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_LENGTH",
+              "params": [
+                {
+                  "title": "文本",
+                  "name": "text",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Integer",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_LENGTH",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_LENGTH",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-max.json",
+          "id": "@cn.edu.whu/FLOW_MAX",
+          "name": "FLOW_MAX",
+          "type": "flow",
+          "title": "最大值",
+          "description": "获取两个数的最大值",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_MAX",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_MAX",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_MAX",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_MAX",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-multiply.json",
+          "id": "@cn.edu.whu/FLOW_MULTIPLY",
+          "name": "FLOW_MULTIPLY",
+          "type": "flow",
+          "title": "乘法",
+          "description": "完成两个数的乘法",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_MULTIPLY",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_MULTIPLY",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_MULTIPLY",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_MULTIPLY",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-subtract.json",
+          "id": "@cn.edu.whu/FLOW_SUBTRACT",
+          "name": "FLOW_SUBTRACT",
+          "type": "flow",
+          "title": "减法",
+          "description": "完成两个数的减法",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_SUBTRACT",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_SUBTRACT",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_SUBTRACT",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_SUBTRACT",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-trim.json",
+          "id": "@cn.edu.whu/FLOW_TRIM",
+          "name": "FLOW_TRIM",
+          "type": "flow",
+          "title": "去除首尾空白",
+          "description": "去除文本首尾空白",
+          "params": [
+            {
+              "title": "文本",
+              "name": "text",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_TRIM",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_TRIM",
+              "params": [
+                {
+                  "title": "文本",
+                  "name": "text",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "String",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_TRIM",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_TRIM",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Skills/flow-skill-uppercase.json",
+          "id": "@cn.edu.whu/FLOW_UPPERCASE",
+          "name": "FLOW_UPPERCASE",
+          "type": "flow",
+          "title": "转大写",
+          "description": "将文本转换为大写",
+          "params": [
+            {
+              "title": "文本",
+              "name": "text",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_UPPERCASE",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_UPPERCASE",
+              "params": [
+                {
+                  "title": "文本",
+                  "name": "text",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "String",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_UPPERCASE",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_UPPERCASE",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        }
+      ]
+    },
+    "rsi": {
+      "count": 14,
+      "events": [
+        {
+          "id": "FLOW_CODE_RUN",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Run/code/FlowCodeRun.java",
+          "line": 27
+        },
+        {
+          "id": "WHERE_COLUMN_MATCH",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereColumnMatch.java",
+          "line": 12
+        },
+        {
+          "id": "WHERE_COMPLETENESS_CHECK",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereCompletenessCheck.java",
+          "line": 19
+        },
+        {
+          "id": "WHERE_CONDITION_ASSEMBLE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionAssemble.java",
+          "line": 11
+        },
+        {
+          "id": "WHERE_CONDITION_EXTRACT",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionExtract.java",
+          "line": 11
+        },
+        {
+          "id": "WHERE_CONDITION_VALIDATE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereConditionValidate.java",
+          "line": 12
+        },
+        {
+          "id": "WHERE_MULTI_CONDITION_EXTRACT",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereMultiConditionExtract.java",
+          "line": 14
+        },
+        {
+          "id": "WHERE_OPERATOR_RECOGNIZE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereOperatorRecognize.java",
+          "line": 21
+        },
+        {
+          "id": "WHERE_REQUEST_PREPARE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereRequestMerge.java",
+          "line": 29
+        },
+        {
+          "id": "WHERE_REQUEST_MERGE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereRequestMerge.java",
+          "line": 110
+        },
+        {
+          "id": "WHERE_SCHEMA_VALUE_MATCH",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereSchemaValueMatch.java",
+          "line": 18
+        },
+        {
+          "id": "WHERE_VALUE_EXTRACT",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueExtract.java",
+          "line": 12
+        },
+        {
+          "id": "WHERE_VALUE_NORMALIZE",
+          "file": "core-flow/src/main/java/com/horsecoder/common/whuTalent/core/flow/Skill/Where/WhereValueNormalize.java",
+          "line": 14
+        }
+      ],
+      "unresolved": [
+        {
+          "flow": "@cn.edu.whu.ymxiong/FLOW_ADD_ABS",
+          "node": "FLOW_NODE_ADD",
+          "type": "flow",
+          "reference": "@cn.edu.whu.ymxiong/FLOW_ADD",
+          "file": "core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json"
+        },
+        {
+          "flow": "@cn.edu.whu.ymxiong/FLOW_ADD_ABS",
+          "node": "FLOW_NODE_ABS",
+          "type": "flow",
+          "reference": "@cn.edu.whu/FLOW_ABS",
+          "file": "core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json"
+        },
+        {
+          "flow": "@cn.edu.whu/FLOW_ADD",
+          "node": "FLOW_NODE_ADD",
+          "type": "event",
+          "reference": "FLOW_CODE_ADD",
+          "file": "core-flow/src/main/resources/flow/skill/flow-add.json"
+        }
+      ],
+      "routesInvalid": [],
+      "resultBindings": [
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_CONDITION_EXTRACT",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_EXTRACT",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_MULTI_CONDITION_EXTRACT",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_COMPLETENESS_CHECK",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COMPLETENESS_CHECK",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_COLUMN_MATCH",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COLUMN_MATCH",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_OPERATOR_RECOGNIZE",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_OPERATOR_RECOGNIZE",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_VALUE_EXTRACT",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_EXTRACT",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_SCHEMA_VALUE_MATCH",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_VALUE_NORMALIZE",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_NORMALIZE",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_CONDITION_VALIDATE",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_VALIDATE",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        },
+        {
+          "parent": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "node": "NODE_WHERE_CONDITION_ASSEMBLE",
+          "child": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_ASSEMBLE",
+          "childResults": [
+            "result"
+          ],
+          "nodeResults": [
+            "stageResult"
+          ]
+        }
+      ],
+      "definitions": [
+        {
+          "file": "core-flow/src/main/resources/flow/Orchestration/flow-add-abs.json",
+          "id": "@cn.edu.whu.ymxiong/FLOW_ADD_ABS",
+          "name": "FLOW_ADD",
+          "type": "flow",
+          "title": "运行",
+          "description": "实现两个数相加",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "Double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "运行结果",
+              "name": "result",
+              "type": "Double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_ADD",
+              "type": "flow",
+              "title": "加法",
+              "reference": "@cn.edu.whu.ymxiong/FLOW_ADD",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "Double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "运行结果",
+                  "name": "num",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "FLOW_NODE_ABS",
+              "type": "flow",
+              "title": "绝对值",
+              "reference": "@cn.edu.whu/FLOW_ABS",
+              "params": [
+                {
+                  "title": "一个数",
+                  "name": "num",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "运行结果",
+                  "name": "result",
+                  "type": "Double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_ADD",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ADD",
+              "target": "FLOW_NODE_ABS",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ABS",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Run/flow-run.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN",
+          "name": "FLOW_RUN",
+          "type": "flow",
+          "title": "运行",
+          "params": [
+            {
+              "title": "结构",
+              "name": "structure",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "String",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_RUN",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_RUN",
+              "params": [
+                {
+                  "title": "结构",
+                  "name": "structure",
+                  "type": "String",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "String",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_RUN",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_RUN",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-column-match.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COLUMN_MATCH",
+          "name": "WHERE_COLUMN_MATCH",
+          "type": "flow",
+          "title": "匹配条件对应的表字段",
+          "description": "匹配条件对应的表字段",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_COLUMN_MATCH",
+              "type": "event",
+              "title": "匹配条件对应的表字段",
+              "reference": "WHERE_COLUMN_MATCH",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_COLUMN_MATCH",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_COLUMN_MATCH"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-completeness-check.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COMPLETENESS_CHECK",
+          "name": "WHERE_COMPLETENESS_CHECK",
+          "type": "flow",
+          "title": "检查遗漏或多加的条件",
+          "description": "检查遗漏或多加的条件",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_COMPLETENESS_CHECK",
+              "type": "event",
+              "title": "检查遗漏或多加的条件",
+              "reference": "WHERE_COMPLETENESS_CHECK",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_COMPLETENESS_CHECK",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_COMPLETENESS_CHECK"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-condition-assemble.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_ASSEMBLE",
+          "name": "WHERE_CONDITION_ASSEMBLE",
+          "type": "flow",
+          "title": "组装WikiSQL标准conds",
+          "description": "组装WikiSQL标准conds",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_CONDITION_ASSEMBLE",
+              "type": "event",
+              "title": "组装WikiSQL标准conds",
+              "reference": "WHERE_CONDITION_ASSEMBLE",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_CONDITION_ASSEMBLE",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_CONDITION_ASSEMBLE"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-condition-extract.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_EXTRACT",
+          "name": "WHERE_CONDITION_EXTRACT",
+          "type": "flow",
+          "title": "提取问题中的条件和值及数量",
+          "description": "提取问题中的条件和值及数量",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_CONDITION_EXTRACT",
+              "type": "event",
+              "title": "提取问题中的条件和值及数量",
+              "reference": "WHERE_CONDITION_EXTRACT",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_CONDITION_EXTRACT",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_CONDITION_EXTRACT"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-condition-validate.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_VALIDATE",
+          "name": "WHERE_CONDITION_VALIDATE",
+          "type": "flow",
+          "title": "验证条件字段运算符和值",
+          "description": "验证条件字段运算符和值",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_CONDITION_VALIDATE",
+              "type": "event",
+              "title": "验证条件字段运算符和值",
+              "reference": "WHERE_CONDITION_VALIDATE",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_CONDITION_VALIDATE",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_CONDITION_VALIDATE"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-multi-condition-extract.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_MULTI_CONDITION_EXTRACT",
+          "name": "WHERE_MULTI_CONDITION_EXTRACT",
+          "type": "flow",
+          "title": "识别多个条件及边界",
+          "description": "识别多个条件及边界",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+              "type": "event",
+              "title": "识别多个条件及边界",
+              "reference": "WHERE_MULTI_CONDITION_EXTRACT",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_MULTI_CONDITION_EXTRACT"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-operator-recognize.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_OPERATOR_RECOGNIZE",
+          "name": "WHERE_OPERATOR_RECOGNIZE",
+          "type": "flow",
+          "title": "识别六种比较运算符",
+          "description": "识别六种比较运算符",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_OPERATOR_RECOGNIZE",
+              "type": "event",
+              "title": "识别六种比较运算符",
+              "reference": "WHERE_OPERATOR_RECOGNIZE",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_OPERATOR_RECOGNIZE",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_OPERATOR_RECOGNIZE"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-schema-value-match.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_SCHEMA_VALUE_MATCH",
+          "name": "WHERE_SCHEMA_VALUE_MATCH",
+          "type": "flow",
+          "title": "用当前表字段值核对并还原条件值",
+          "description": "用当前表字段值核对并还原条件值",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+              "type": "event",
+              "title": "用当前表字段值核对并还原条件值",
+              "reference": "WHERE_SCHEMA_VALUE_MATCH",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_SCHEMA_VALUE_MATCH"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-value-extract.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_EXTRACT",
+          "name": "WHERE_VALUE_EXTRACT",
+          "type": "flow",
+          "title": "提取完整条件值",
+          "description": "提取完整条件值",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_VALUE_EXTRACT",
+              "type": "event",
+              "title": "提取完整条件值",
+              "reference": "WHERE_VALUE_EXTRACT",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_VALUE_EXTRACT",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_VALUE_EXTRACT"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-where-value-normalize.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_NORMALIZE",
+          "name": "WHERE_VALUE_NORMALIZE",
+          "type": "flow",
+          "title": "标准化数字和文本条件值",
+          "description": "标准化数字和文本条件值",
+          "params": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "request",
+              "title": "请求JSON"
+            }
+          ],
+          "results": [
+            {
+              "type": "String",
+              "notnull": true,
+              "name": "result",
+              "title": "结果JSON"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_VALUE_NORMALIZE",
+              "type": "event",
+              "title": "标准化数字和文本条件值",
+              "reference": "WHERE_VALUE_NORMALIZE",
+              "params": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "request",
+                  "title": "请求JSON"
+                }
+              ],
+              "results": [
+                {
+                  "type": "String",
+                  "notnull": true,
+                  "name": "result",
+                  "title": "结果JSON"
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "target": "NODE_WHERE_VALUE_NORMALIZE",
+              "condition": "true",
+              "source": "start"
+            },
+            {
+              "target": "end",
+              "condition": "true",
+              "source": "NODE_WHERE_VALUE_NORMALIZE"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/Where/flow-wikisql-where-generation.json",
+          "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WIKISQL_WHERE_GENERATION",
+          "name": "WIKISQL_WHERE_GENERATION",
+          "type": "flow",
+          "title": "WikiSQL WHERE 条件生成",
+          "description": "顺序调用十个 WHERE 原子 Skill，通过请求合并事件保留上下文、传递条件并处理终止状态。",
+          "params": [
+            {
+              "name": "request",
+              "type": "String",
+              "title": "完整请求JSON",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "name": "result",
+              "type": "String",
+              "title": "执行结果JSON",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "NODE_WHERE_REQUEST_PREPARE",
+              "type": "event",
+              "title": "保留原始上下文并初始化执行状态",
+              "reference": "WHERE_REQUEST_PREPARE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_CONDITION_EXTRACT",
+              "type": "flow",
+              "title": "条件提取",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_EXTRACT",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_CONDITION_EXTRACT",
+              "type": "event",
+              "title": "合并条件提取结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+              "type": "flow",
+              "title": "多条件边界识别",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_MULTI_CONDITION_EXTRACT",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_MULTI_CONDITION_EXTRACT",
+              "type": "event",
+              "title": "合并多条件边界识别结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_COMPLETENESS_CHECK",
+              "type": "flow",
+              "title": "完整性检查",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COMPLETENESS_CHECK",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_COMPLETENESS_CHECK",
+              "type": "event",
+              "title": "合并完整性检查结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_COLUMN_MATCH",
+              "type": "flow",
+              "title": "字段匹配",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_COLUMN_MATCH",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_COLUMN_MATCH",
+              "type": "event",
+              "title": "合并字段匹配结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_OPERATOR_RECOGNIZE",
+              "type": "flow",
+              "title": "运算符识别",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_OPERATOR_RECOGNIZE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_OPERATOR_RECOGNIZE",
+              "type": "event",
+              "title": "合并运算符识别结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_VALUE_EXTRACT",
+              "type": "flow",
+              "title": "条件值提取",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_EXTRACT",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_VALUE_EXTRACT",
+              "type": "event",
+              "title": "合并条件值提取结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+              "type": "flow",
+              "title": "Schema 值匹配",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_SCHEMA_VALUE_MATCH",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_SCHEMA_VALUE_MATCH",
+              "type": "event",
+              "title": "合并Schema 值匹配结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_VALUE_NORMALIZE",
+              "type": "flow",
+              "title": "值标准化",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_VALUE_NORMALIZE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_VALUE_NORMALIZE",
+              "type": "event",
+              "title": "合并值标准化结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_CONDITION_VALIDATE",
+              "type": "flow",
+              "title": "条件校验",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_VALIDATE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_CONDITION_VALIDATE",
+              "type": "event",
+              "title": "合并条件校验结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "NODE_WHERE_CONDITION_ASSEMBLE",
+              "type": "flow",
+              "title": "WikiSQL conds 组装",
+              "reference": "@com.horsecoder.common.whuTalent.dataTesting.core/WHERE_CONDITION_ASSEMBLE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ]
+            },
+            {
+              "id": "MERGE_WHERE_CONDITION_ASSEMBLE",
+              "type": "event",
+              "title": "合并WikiSQL conds 组装结果",
+              "reference": "WHERE_REQUEST_MERGE",
+              "params": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "stageResult",
+                  "type": "String",
+                  "title": "子Flow结果JSON",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "name": "request",
+                  "type": "String",
+                  "title": "完整请求JSON",
+                  "notnull": true
+                },
+                {
+                  "name": "halt",
+                  "type": "Boolean",
+                  "title": "是否终止",
+                  "notnull": true
+                },
+                {
+                  "name": "result",
+                  "type": "String",
+                  "title": "执行结果JSON",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "NODE_WHERE_REQUEST_PREPARE",
+              "condition": "true"
+            },
+            {
+              "source": "NODE_WHERE_REQUEST_PREPARE",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "NODE_WHERE_REQUEST_PREPARE",
+              "target": "NODE_WHERE_CONDITION_EXTRACT",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_CONDITION_EXTRACT",
+              "target": "MERGE_WHERE_CONDITION_EXTRACT",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_CONDITION_EXTRACT",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_CONDITION_EXTRACT",
+              "target": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_MULTI_CONDITION_EXTRACT",
+              "target": "MERGE_WHERE_MULTI_CONDITION_EXTRACT",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_MULTI_CONDITION_EXTRACT",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_MULTI_CONDITION_EXTRACT",
+              "target": "NODE_WHERE_COMPLETENESS_CHECK",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_COMPLETENESS_CHECK",
+              "target": "MERGE_WHERE_COMPLETENESS_CHECK",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_COMPLETENESS_CHECK",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_COMPLETENESS_CHECK",
+              "target": "NODE_WHERE_COLUMN_MATCH",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_COLUMN_MATCH",
+              "target": "MERGE_WHERE_COLUMN_MATCH",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_COLUMN_MATCH",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_COLUMN_MATCH",
+              "target": "NODE_WHERE_OPERATOR_RECOGNIZE",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_OPERATOR_RECOGNIZE",
+              "target": "MERGE_WHERE_OPERATOR_RECOGNIZE",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_OPERATOR_RECOGNIZE",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_OPERATOR_RECOGNIZE",
+              "target": "NODE_WHERE_VALUE_EXTRACT",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_VALUE_EXTRACT",
+              "target": "MERGE_WHERE_VALUE_EXTRACT",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_VALUE_EXTRACT",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_VALUE_EXTRACT",
+              "target": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_SCHEMA_VALUE_MATCH",
+              "target": "MERGE_WHERE_SCHEMA_VALUE_MATCH",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_SCHEMA_VALUE_MATCH",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_SCHEMA_VALUE_MATCH",
+              "target": "NODE_WHERE_VALUE_NORMALIZE",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_VALUE_NORMALIZE",
+              "target": "MERGE_WHERE_VALUE_NORMALIZE",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_VALUE_NORMALIZE",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_VALUE_NORMALIZE",
+              "target": "NODE_WHERE_CONDITION_VALIDATE",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_CONDITION_VALIDATE",
+              "target": "MERGE_WHERE_CONDITION_VALIDATE",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_CONDITION_VALIDATE",
+              "target": "end",
+              "condition": "halt == true"
+            },
+            {
+              "source": "MERGE_WHERE_CONDITION_VALIDATE",
+              "target": "NODE_WHERE_CONDITION_ASSEMBLE",
+              "condition": "halt == false"
+            },
+            {
+              "source": "NODE_WHERE_CONDITION_ASSEMBLE",
+              "target": "MERGE_WHERE_CONDITION_ASSEMBLE",
+              "condition": "true"
+            },
+            {
+              "source": "MERGE_WHERE_CONDITION_ASSEMBLE",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        },
+        {
+          "file": "core-flow/src/main/resources/flow/skill/flow-add.json",
+          "id": "@cn.edu.whu/FLOW_ADD",
+          "name": "FLOW_ADD",
+          "type": "flow",
+          "title": "运行",
+          "description": "实现两数相加",
+          "params": [
+            {
+              "title": "数1",
+              "name": "num1",
+              "type": "double",
+              "notnull": true
+            },
+            {
+              "title": "数2",
+              "name": "num2",
+              "type": "double",
+              "notnull": true
+            }
+          ],
+          "results": [
+            {
+              "title": "结果",
+              "name": "result",
+              "type": "double",
+              "notnull": true
+            }
+          ],
+          "nodes": [
+            {
+              "id": "FLOW_NODE_ADD",
+              "type": "event",
+              "title": "运行",
+              "reference": "FLOW_CODE_ADD",
+              "params": [
+                {
+                  "title": "数1",
+                  "name": "num1",
+                  "type": "double",
+                  "notnull": true
+                },
+                {
+                  "title": "数2",
+                  "name": "num2",
+                  "type": "double",
+                  "notnull": true
+                }
+              ],
+              "results": [
+                {
+                  "title": "结果",
+                  "name": "result",
+                  "type": "double",
+                  "notnull": true
+                }
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "source": "start",
+              "target": "FLOW_NODE_ADD",
+              "condition": "true"
+            },
+            {
+              "source": "FLOW_NODE_ADD",
+              "target": "end",
+              "condition": "true"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "typescript": {
+    "exitCode": 2,
+    "errorCount": 85,
+    "diagnosticFileComparison": [
+      {
+        "file": "src/components/StandardModelEntity/types.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntity/wrapper.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntityContent/setter.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntityContent/types.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntityContent/wrapper.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntitySingleItem/actions/div/index.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntitySingleItem/actions/div/onEndDrawingLine.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntitySingleItem/actions/div/onStartDrawingLine.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntitySingleItem/types.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelEntityTitle/types.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelLink/components/components/Arrow/index.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/components/StandardModelLink/wrapper.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/utils/axios/index.ts",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/utils/design/Point.ts",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/utils/design/Size.ts",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/handleModelCreate.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/handleModelDelete.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/handleRelationCreate.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/handleRelationDelete.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/config.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/handleLockEdit.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/handlePlus.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/handleReuseModel.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/handleUnLockEdit.tsx",
+        "identicalToPrototype": true
+      },
+      {
+        "file": "src/xpages/Login/handler/handler/toolbar/handleUpload.tsx",
+        "identicalToPrototype": true
+      }
+    ]
+  }
+}
