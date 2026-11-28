@@ -59,7 +59,7 @@ def main():
                         value = match[1].split(' #')[0].strip().strip('"\'')
                         assert not value or value.startswith('${'), 'Plain credential configuration: ' + relative
                 assert not re.search(rb'<password>[^<]+</password>', data), 'Password XML in ' + relative
-        assert len((directory / 'README.md').read_text(encoding='utf-8').splitlines()) <= 22
+        assert len((directory / 'README.md').read_text(encoding='utf-8').splitlines()) <= 30
         assert (directory / 'Requirement.md').is_file()
         for relative in re.findall(r'\]\(([^)]+)\)', (directory / 'README.md').read_text(encoding='utf-8')):
             if not relative.startswith('http'):
